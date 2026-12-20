@@ -1,0 +1,143 @@
+{
+ "snssStadiums": 1,
+ "current": "sbmxuni2go",
+ "light": {
+  "lit": 0.4,
+  "spot": 0.5,
+  "glowDrop": 17,
+  "camD": 30
+ },
+ "stadiums": [
+  {
+   "id": "sbmxuni2go",
+   "name": "SNSS Arena",
+   "kind": "built",
+   "opt": {
+    "shape": "round",
+    "dist": 13,
+    "rows": 16,
+    "crowd": 75,
+    "signs": true,
+    "floor": "#15171e",
+    "seat": "#2b303b",
+    "wall": "#0e1016",
+    "accent": "#ff8c00",
+    "ramp": true,
+    "side": "back",
+    "rampLen": 9,
+    "rampAngle": 6,
+    "rampGap": 3,
+    "rampW": 2.6,
+    "rampStyle": "grate",
+    "beams": true,
+    "entr": "balcony",
+    "curtain": "#a31515",
+    "screen": true,
+    "lights": true,
+    "v2": 1,
+    "panels": [
+     {
+      "photo": "phmxv69hth6",
+      "a0": -145,
+      "a1": -20,
+      "row0": 0,
+      "row1": 15,
+      "copies": 3,
+      "flip": "alt",
+      "bright": 0.9,
+      "fade": 0.65,
+      "crop": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "keepCrowd": false
+     },
+     {
+      "photo": "phmxv69hty7",
+      "a0": 20,
+      "a1": 165,
+      "row0": 0,
+      "row1": 15,
+      "copies": 3,
+      "flip": "alt",
+      "bright": 0.9,
+      "fade": 0.35,
+      "crop": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "photos": [
+  {
+   "id": "phmxv69hqr0",
+   "name": "crowdbackfloor2",
+   "w": 1248,
+   "h": 832,
+   "path": "stadium/crowd-phmxv69hqr0.jpg"
+  },
+  {
+   "id": "phmxv69hr71",
+   "name": "crowdup1",
+   "w": 1248,
+   "h": 832,
+   "path": "stadium/crowd-phmxv69hr71.jpg"
+  },
+  {
+   "id": "phmxv69hrk2",
+   "name": "crowdfront",
+   "w": 1248,
+   "h": 832,
+   "path": "stadium/crowd-phmxv69hrk2.jpg"
+  },
+  {
+   "id": "phmxv69hrz3",
+   "name": "crowddark1",
+   "w": 1248,
+   "h": 832,
+   "path": "stadium/crowd-phmxv69hrz3.jpg"
+  },
+  {
+   "id": "phmxv69hsh4",
+   "name": "crowdsky2",
+   "w": 1248,
+   "h": 832,
+   "path": "stadium/crowd-phmxv69hsh4.jpg"
+  },
+  {
+   "id": "phmxv69ht15",
+   "name": "crowdsky1",
+   "w": 1248,
+   "h": 832,
+   "path": "stadium/crowd-phmxv69ht15.jpg"
+  },
+  {
+   "id": "phmxv69hth6",
+   "name": "crowdbackfloor",
+   "w": 1248,
+   "h": 832,
+   "path": "stadium/crowd-phmxv69hth6.jpg"
+  },
+  {
+   "id": "phmxv69hty7",
+   "name": "crowdup2",
+   "w": 1248,
+   "h": 832,
+   "path": "stadium/crowd-phmxv69hty7.jpg"
+  },
+  {
+   "id": "phmxv69hue8",
+   "name": "crowddark2",
+   "w": 1248,
+   "h": 832,
+   "path": "stadium/crowd-phmxv69hue8.jpg"
+  }
+ ]
+}

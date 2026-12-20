@@ -1,0 +1,367 @@
+{
+ "snssSounds": 1,
+ "sounds": [
+  {
+   "id": "snmxvs02cp0",
+   "name": "Crowd - we love yakiko",
+   "path": "sounds/crowd-we-love-yakiko-2cp0.mp3",
+   "a": 0,
+   "b": 1.7849079754601223,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02cr1",
+   "name": "Crowd - quiet clap",
+   "path": "sounds/crowd-quiet-clap-2cr1.mp3",
+   "a": 0,
+   "b": 2.263803680981595,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02cs2",
+   "name": "arena_audience_cheer_#1-1775989566913",
+   "path": "sounds/arena-audience-cheer-1-1775989566913-2cs2.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [
+    "cheer"
+   ]
+  },
+  {
+   "id": "snmxvs02cu3",
+   "name": "stadium_audience_qui_#2-1775989847332",
+   "path": "sounds/stadium-audience-qui-2-1775989847332-2cu3.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [
+    "ambience"
+   ]
+  },
+  {
+   "id": "snmxvs02cv4",
+   "name": "Crowd - ooooh!",
+   "path": "sounds/crowd-ooooh-2cv4.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [
+    "ooh"
+   ]
+  },
+  {
+   "id": "snmxvs02cw5",
+   "name": "woman_grunt_from_hit_#3-1775991031903",
+   "path": "sounds/woman-grunt-from-hit-3-1775991031903-2cw5.mp3",
+   "a": 1.4633128834355826,
+   "b": 1.7900920245398768,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02cx6",
+   "name": "button_click_#4-1775990453098",
+   "path": "sounds/button-click-4-1775990453098-2cx6.mp3",
+   "a": 0,
+   "b": 0.4237218813905931,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02cy7",
+   "name": "running_in_wrestling_#2-1775991189963",
+   "path": "sounds/running-in-wrestling-2-1775991189963-2cy7.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02cz8",
+   "name": "stadium_audience_boo_#1-1775990001294",
+   "path": "sounds/stadium-audience-boo-1-1775990001294-2cz8.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02d09",
+   "name": "man_grunt_from_hit_r_#4-1775991096047",
+   "path": "sounds/man-grunt-from-hit-r-4-1775991096047-2d09.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02d010",
+   "name": "Punch a man",
+   "path": "sounds/punch-a-man-d010.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02d111",
+   "name": "anime_woman_grunt_fr_#1-1775991077767",
+   "path": "sounds/anime-woman-grunt-fr-1-1775991077767-d111.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02d212",
+   "name": "Chair shot",
+   "path": "sounds/chair-shot-d212.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02d213",
+   "name": "stadium_audience_qui_#4-1775989847333",
+   "path": "sounds/stadium-audience-qui-4-1775989847333-d213.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02d314",
+   "name": "Jab a man",
+   "path": "sounds/jab-a-man-d314.mp3",
+   "a": 0,
+   "b": 0.5096114519427403,
+   "vol": 1,
+   "ev": [
+    "pain",
+    "kick",
+    "punch"
+   ]
+  },
+  {
+   "id": "snmxvs02d415",
+   "name": "Crowd - let’s go apple",
+   "path": "sounds/crowd-let-s-go-apple-d415.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02d516",
+   "name": "Crowd - let’s go Apple 2",
+   "path": "sounds/crowd-let-s-go-apple-2-d516.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02d617",
+   "name": "arena_audience_cheer_#4-1775989549323",
+   "path": "sounds/arena-audience-cheer-4-1775989549323-d617.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02d618",
+   "name": "Selection togggle",
+   "path": "sounds/selection-togggle-d618.mp3",
+   "a": 0,
+   "b": 0.6085889570552148,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02d719",
+   "name": "stadium_audience_qui_#1-1775989829859",
+   "path": "sounds/stadium-audience-qui-1-1775989829859-d719.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02d820",
+   "name": "rolling_on_wrestling_#1-1775991563417",
+   "path": "sounds/rolling-on-wrestling-1-1775991563417-d820.mp3",
+   "a": 0,
+   "b": 0.640081799591002,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02d821",
+   "name": "woman_grunt_from_hit_#4-1775991031903",
+   "path": "sounds/woman-grunt-from-hit-4-1775991031903-d821.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02d922",
+   "name": "arena_audience_shock_#4-1775990063369",
+   "path": "sounds/arena-audience-shock-4-1775990063369-d922.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02db23",
+   "name": "Chair shot 2",
+   "path": "sounds/chair-shot-2-db23.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02db24",
+   "name": "Chair shot 3",
+   "path": "sounds/chair-shot-3-db24.mp3",
+   "a": 0,
+   "b": 0.39100204498977503,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02dc25",
+   "name": "Crowd - we love satomi",
+   "path": "sounds/crowd-we-love-satomi-dc25.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02dd26",
+   "name": "man_grunt_from_hit_r_#1-1775991123849",
+   "path": "sounds/man-grunt-from-hit-r-1-1775991123849-dd26.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02dd27",
+   "name": "anime_woman_grunt_fr_#4-1775991065601",
+   "path": "sounds/anime-woman-grunt-fr-4-1775991065601-dd27.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02de28",
+   "name": "arena_audience_erupt_#3-1775989628390",
+   "path": "sounds/arena-audience-erupt-3-1775989628390-de28.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02df29",
+   "name": "button_click_#1-1775990449251",
+   "path": "sounds/button-click-1-1775990449251-df29.mp3",
+   "a": 0,
+   "b": 0.30265848670756645,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02dg30",
+   "name": "Crowd - we love mami",
+   "path": "sounds/crowd-we-love-mami-dg30.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02dg31",
+   "name": "woman_grunt_from_hit_#2-1775991031961",
+   "path": "sounds/woman-grunt-from-hit-2-1775991031961-dg31.mp3",
+   "a": 1.0255521472392637,
+   "b": 1.57840490797546,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02dh32",
+   "name": "running_in_wrestling_#1-1775991183929",
+   "path": "sounds/running-in-wrestling-1-1775991183929-dh32.mp3",
+   "a": 0.5444785276073618,
+   "b": 0.9539877300613495,
+   "vol": 1,
+   "ev": [
+    "falloff",
+    "thud",
+    "stomp"
+   ]
+  },
+  {
+   "id": "snmxvs02di33",
+   "name": "slap_sound_#2-1775991263082",
+   "path": "sounds/slap-sound-2-1775991263082-di33.mp3",
+   "a": 0.25613496932515334,
+   "b": 1,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02di34",
+   "name": "man_grunt_from_hit_r_#2-1775991101523",
+   "path": "sounds/man-grunt-from-hit-r-2-1775991101523-di34.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxvs02dj35",
+   "name": "Bell ding",
+   "path": "sounds/bell-ding-dj35.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [
+    "bell",
+    "bellEnd"
+   ]
+  },
+  {
+   "id": "snmxvs02dk36",
+   "name": "Chair shot 4",
+   "path": "sounds/chair-shot-4-dk36.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [
+    "slam"
+   ]
+  },
+  {
+   "id": "snmxvs02dk37",
+   "name": "Drop on floor",
+   "path": "sounds/drop-on-floor-dk37.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  }
+ ],
+ "moves": {}
+}
