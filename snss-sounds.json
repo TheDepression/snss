@@ -338,8 +338,7 @@
    "b": 0,
    "vol": 1,
    "ev": [
-    "bell",
-    "bellEnd"
+    "bell"
    ]
   },
   {
@@ -357,6 +356,908 @@
    "id": "snmxvs02dk37",
    "name": "Drop on floor",
    "path": "sounds/drop-on-floor-dk37.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx99r4w0",
+   "name": "punch_uppercut",
+   "path": "sounds/punch-uppercut-r4w0.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx99r4z1",
+   "name": "punch_wall",
+   "path": "sounds/punch-wall-r4z1.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx99r512",
+   "name": "punch_heavy_bag",
+   "path": "sounds/punch-heavy-bag-r512.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx99r533",
+   "name": "punch_jab_quick",
+   "path": "sounds/punch-jab-quick-r533.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx99r544",
+   "name": "punch_super",
+   "path": "sounds/punch-super-r544.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx99r555",
+   "name": "punch_jab_light",
+   "path": "sounds/punch-jab-light-r555.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx99r576",
+   "name": "punch_hook",
+   "path": "sounds/punch-hook-r576.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx99r587",
+   "name": "punch_speed_bag",
+   "path": "sounds/punch-speed-bag-r587.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx99r598",
+   "name": "punch_body_blow",
+   "path": "sounds/punch-body-blow-r598.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx99r5a9",
+   "name": "slap_face",
+   "path": "sounds/slap-face-r5a9.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx99r5b10",
+   "name": "slap_backhand",
+   "path": "sounds/slap-backhand-5b10.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx99r5c11",
+   "name": "punch_bare_knuckle",
+   "path": "sounds/punch-bare-knuckle-5c11.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx99r5d12",
+   "name": "punch_flurry",
+   "path": "sounds/punch-flurry-5d12.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx99r5e13",
+   "name": "punch_cross",
+   "path": "sounds/punch-cross-5e13.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx99r5f14",
+   "name": "punch_glove_body",
+   "path": "sounds/punch-glove-body-5f14.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx99r5g15",
+   "name": "punch_glove",
+   "path": "sounds/punch-glove-5g15.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx99r5h16",
+   "name": "punch_haymaker",
+   "path": "sounds/punch-haymaker-5h16.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx99r5i17",
+   "name": "punch_combo_3",
+   "path": "sounds/punch-combo-3-5i17.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx99r5j18",
+   "name": "punch_gut",
+   "path": "sounds/punch-gut-5j18.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx99r5j19",
+   "name": "punch_face_heavy",
+   "path": "sounds/punch-face-heavy-5j19.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9a7pj0",
+   "name": "kick_heavy_bag",
+   "path": "sounds/kick-heavy-bag-7pj0.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9a7pl1",
+   "name": "kick_dropkick",
+   "path": "sounds/kick-dropkick-7pl1.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9a7pm2",
+   "name": "headbutt",
+   "path": "sounds/headbutt-7pm2.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9a7pn3",
+   "name": "kick_light",
+   "path": "sounds/kick-light-7pn3.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9a7po4",
+   "name": "kick_axe",
+   "path": "sounds/kick-axe-7po4.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9a7pq5",
+   "name": "kick_flying",
+   "path": "sounds/kick-flying-7pq5.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9a7pr6",
+   "name": "palm_strike",
+   "path": "sounds/palm-strike-7pr6.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9a7ps7",
+   "name": "elbow_strike",
+   "path": "sounds/elbow-strike-7ps7.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9a7pt8",
+   "name": "knee_strike",
+   "path": "sounds/knee-strike-7pt8.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9a7pv9",
+   "name": "karate_chop",
+   "path": "sounds/karate-chop-7pv9.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9a7pw10",
+   "name": "kick_roundhouse",
+   "path": "sounds/kick-roundhouse-pw10.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9a7px11",
+   "name": "kick_combo",
+   "path": "sounds/kick-combo-px11.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9a7py12",
+   "name": "kick_flurry",
+   "path": "sounds/kick-flurry-py12.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9a7q013",
+   "name": "kick_front",
+   "path": "sounds/kick-front-q013.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9a7q114",
+   "name": "kick_high",
+   "path": "sounds/kick-high-q114.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9a7q115",
+   "name": "kick_low",
+   "path": "sounds/kick-low-q115.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9a7q216",
+   "name": "leg_sweep",
+   "path": "sounds/leg-sweep-q216.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9a7q317",
+   "name": "kick_spinning",
+   "path": "sounds/kick-spinning-q317.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9a7q418",
+   "name": "stomp_ground",
+   "path": "sounds/stomp-ground-q418.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9a7q519",
+   "name": "double_kick",
+   "path": "sounds/double-kick-q519.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9ar2h0",
+   "name": "body_fall",
+   "path": "sounds/body-fall-r2h0.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9ar2k1",
+   "name": "block_heavy",
+   "path": "sounds/block-heavy-r2k1.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9ar2l2",
+   "name": "grab_struggle",
+   "path": "sounds/grab-struggle-r2l2.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9ar2m3",
+   "name": "counter_hit",
+   "path": "sounds/counter-hit-r2m3.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9ar2o4",
+   "name": "ground_pound",
+   "path": "sounds/ground-pound-r2o4.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9ar2q5",
+   "name": "joint_lock",
+   "path": "sounds/joint-lock-r2q5.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9ar2s6",
+   "name": "body_fall_bounce",
+   "path": "sounds/body-fall-bounce-r2s6.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9ar2t7",
+   "name": "ring_ropes",
+   "path": "sounds/ring-ropes-r2t7.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9ar2u8",
+   "name": "table_smash",
+   "path": "sounds/table-smash-r2u8.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9ar2v9",
+   "name": "throw_toss",
+   "path": "sounds/throw-toss-r2v9.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9ar2w10",
+   "name": "block_glove",
+   "path": "sounds/block-glove-2w10.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9ar2x11",
+   "name": "guard_break",
+   "path": "sounds/guard-break-2x11.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9ar2y12",
+   "name": "get_up",
+   "path": "sounds/get-up-2y12.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9ar2z13",
+   "name": "body_slam",
+   "path": "sounds/body-slam-2z13.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9ar2z14",
+   "name": "parry",
+   "path": "sounds/parry-2z14.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9ar3015",
+   "name": "grab",
+   "path": "sounds/grab-3015.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9ar3116",
+   "name": "suplex",
+   "path": "sounds/suplex-3116.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9ar3217",
+   "name": "tech_recovery",
+   "path": "sounds/tech-recovery-3217.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9ar3318",
+   "name": "wall_slam",
+   "path": "sounds/wall-slam-3318.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9ar3419",
+   "name": "block_arms",
+   "path": "sounds/block-arms-3419.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9b6ek0",
+   "name": "land",
+   "path": "sounds/land-6ek0.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9b6em1",
+   "name": "jump",
+   "path": "sounds/jump-6em1.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9b6ep2",
+   "name": "glove_tap",
+   "path": "sounds/glove-tap-6ep2.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9b6er3",
+   "name": "gi_snap",
+   "path": "sounds/gi-snap-6er3.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9b6et4",
+   "name": "knuckles_crack",
+   "path": "sounds/knuckles-crack-6et4.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9b6eu5",
+   "name": "whoosh_punch_heavy",
+   "path": "sounds/whoosh-punch-heavy-6eu5.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9b6ew6",
+   "name": "whoosh_spin",
+   "path": "sounds/whoosh-spin-6ew6.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9b6ex7",
+   "name": "backstep",
+   "path": "sounds/backstep-6ex7.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9b6ex8",
+   "name": "whoosh_miss",
+   "path": "sounds/whoosh-miss-6ex8.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9b6ez9",
+   "name": "whoosh_kick",
+   "path": "sounds/whoosh-kick-6ez9.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9b6f010",
+   "name": "whoosh_punch_light",
+   "path": "sounds/whoosh-punch-light-f010.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9b6f011",
+   "name": "dash_forward",
+   "path": "sounds/dash-forward-f011.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9b6f212",
+   "name": "female_hurt_grunt",
+   "path": "sounds/female-hurt-grunt-f212.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9b6f313",
+   "name": "female_attack_shout",
+   "path": "sounds/female-attack-shout-f313.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9b6f414",
+   "name": "dodge_roll",
+   "path": "sounds/dodge-roll-f414.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9b6f515",
+   "name": "fighter_attack_grunt",
+   "path": "sounds/fighter-attack-grunt-f515.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9b6f616",
+   "name": "fighter_kiai_shout",
+   "path": "sounds/fighter-kiai-shout-f616.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9b6f717",
+   "name": "fighter_hurt_grunt",
+   "path": "sounds/fighter-hurt-grunt-f717.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9b6f718",
+   "name": "fighter_ko_groan",
+   "path": "sounds/fighter-ko-groan-f718.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9b6f819",
+   "name": "footwork_shuffle",
+   "path": "sounds/footwork-shuffle-f819.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9bos40",
+   "name": "combo_hit_ui",
+   "path": "sounds/combo-hit-ui-os40.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9bos61",
+   "name": "defeat_sting",
+   "path": "sounds/defeat-sting-os61.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9bos72",
+   "name": "health_damage",
+   "path": "sounds/health-damage-os72.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9bos93",
+   "name": "ko_stinger",
+   "path": "sounds/ko-stinger-os93.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9bosb4",
+   "name": "menu_back",
+   "path": "sounds/menu-back-osb4.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9bosc5",
+   "name": "menu_select",
+   "path": "sounds/menu-select-osc5.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9bosd6",
+   "name": "super_activate",
+   "path": "sounds/super-activate-osd6.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9bose7",
+   "name": "round_end_bell",
+   "path": "sounds/round-end-bell-ose7.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [
+    "bellEnd"
+   ]
+  },
+  {
+   "id": "snmxx9bosg8",
+   "name": "versus_screen",
+   "path": "sounds/versus-screen-osg8.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9bosh9",
+   "name": "combo_counter",
+   "path": "sounds/combo-counter-osh9.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9bosi10",
+   "name": "critical_hit",
+   "path": "sounds/critical-hit-si10.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9bosj11",
+   "name": "ko_impact",
+   "path": "sounds/ko-impact-sj11.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9bosk12",
+   "name": "low_health_warning",
+   "path": "sounds/low-health-warning-sk12.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9bosl13",
+   "name": "fight_start_gong",
+   "path": "sounds/fight-start-gong-sl13.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9bosm14",
+   "name": "menu_hover",
+   "path": "sounds/menu-hover-sm14.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9bosn15",
+   "name": "super_charge",
+   "path": "sounds/super-charge-sn15.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9boso16",
+   "name": "perfect_round",
+   "path": "sounds/perfect-round-so16.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9bosp17",
+   "name": "character_select",
+   "path": "sounds/character-select-sp17.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9bosq18",
+   "name": "victory_sting",
+   "path": "sounds/victory-sting-sq18.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": []
+  },
+  {
+   "id": "snmxx9bosr19",
+   "name": "round_start_bell",
+   "path": "sounds/round-start-bell-sr19.mp3",
    "a": 0,
    "b": 0,
    "vol": 1,
