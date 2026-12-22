@@ -42,13 +42,16 @@
    "pushDown": "cmxsn754d277",
    "trainPush": "cmxt78kofy3e",
    "trainSquat": "cmxsvht6jgsh",
-   "trainSit": "cmxsvzfmxj5p"
+   "trainSit": "cmxsvzfmxj5p",
+   "special2": "cmxt7x0kjbh9",
+   "special3": "cmxt7wylbprj"
   },
   "pair": {
    "cmxt78me3gar": "cmxt78ler89r",
-   "cmxt7wylbprj": "cmxt7wydiip9",
    "cmxwo49o9": "cmxsxgfjfmxx",
-   "cmxt7x0kjbh9": "cmxt7wyjz3fs"
+   "cmxt7x0kjbh9": "cmxt7wyjz3fs",
+   "cmxt7wylbprj": "cmxt7wydiip9",
+   "cmxt78l0d8ho": "cmxsyp1bp2kr"
   },
   "pairPos": {
    "cmxt78me3gar>cmxt78ler89r": {
@@ -71,12 +74,6 @@
     "lockV": "head",
     "lockT": 0.342,
     "lockR": 0.801
-   },
-   "cmxt7wylbprj>cmxt7wydiip9": {
-    "dist": 0.8,
-    "side": 0,
-    "turn": 0,
-    "dt": 0
    },
    "cmxwo49o9>cmxsxgfjfmxx": {
     "dist": -0.08,
@@ -102,8 +99,56 @@
     "aE": 1,
     "vS": 0,
     "vE": 1
+   },
+   "cmxt7wylbprj>cmxt7wydiip9": {
+    "dist": 0.44,
+    "side": 0.01,
+    "turn": 0,
+    "dt": 0,
+    "aS": 0,
+    "aE": 1,
+    "vS": 0,
+    "vE": 0.78,
+    "lockR": 1.667,
+    "lockT": 0.707,
+    "lockA": "lhand",
+    "lockV": "neck",
+    "edge": "allow",
+    "vEnd": "up",
+    "parts": [
+     {
+      "a": "cmxt7x057xx0",
+      "b": "cmxt7wzld234",
+      "hold": true
+     }
+    ]
+   },
+   "cmxt78l0d8ho>cmxsyp1bp2kr": {
+    "dist": 2,
+    "side": 0.38,
+    "turn": 175,
+    "dt": 0,
+    "aS": 0.32,
+    "aE": 1,
+    "vS": 0,
+    "vE": 0.81,
+    "parts": [
+     {
+      "a": "cmxt78l0i618",
+      "b": "cmxt78m1iazy"
+     }
+    ],
+    "lockA": "rhand",
+    "lockV": "head",
+    "lockT": 0.498
    }
-  }
+  },
+  "pairName": {
+   "cmxwo49o9>cmxsxgfjfmxx": "Get Up Boy!",
+   "cmxt7x0kjbh9>cmxt7wyjz3fs": "Ding Dong Dinger",
+   "cmxt7wylbprj>cmxt7wydiip9": "Monster Choke"
+  },
+  "scene": {}
  },
  "fighters": [
   {

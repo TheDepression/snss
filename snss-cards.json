@@ -35,7 +35,41 @@
    "theme": "https://music.hirakatajin.com/satomarutheme.mp3",
    "quote": "https://music.hirakatajin.com/satomaruquote.mp3",
    "sec": "men",
-   "fid": "fmxtsw8523yg"
+   "fid": "fmxtsw8523yg",
+   "injury": {
+    "sev": "moderate",
+    "name": "sprained knee",
+    "out": 2,
+    "txt": "out 2 events",
+    "date": "2026-12-22",
+    "match": "Cliff Match"
+   },
+   "injuries": [
+    {
+     "sev": "moderate",
+     "name": "torn hamstring",
+     "out": 1,
+     "txt": "out 1 event",
+     "date": "2026-12-22",
+     "match": "Cliff Match"
+    },
+    {
+     "sev": "moderate",
+     "name": "torn hamstring",
+     "out": 2,
+     "txt": "out 2 events",
+     "date": "2026-12-22",
+     "match": "Cliff Match"
+    },
+    {
+     "sev": "moderate",
+     "name": "sprained knee",
+     "out": 2,
+     "txt": "out 2 events",
+     "date": "2026-12-22",
+     "match": "Cliff Match"
+    }
+   ]
   },
   {
    "nameEn": "Frigid Barricade",
@@ -59,7 +93,25 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/frigidquote.mp3",
    "id": "c1",
    "fid": "fmxt33ftc6gm",
-   "sec": "men"
+   "sec": "men",
+   "injury": {
+    "sev": "moderate",
+    "name": "separated shoulder",
+    "out": 4,
+    "txt": "out 4 events",
+    "date": "2026-12-22",
+    "match": "Cliff Match"
+   },
+   "injuries": [
+    {
+     "sev": "moderate",
+     "name": "separated shoulder",
+     "out": 4,
+     "txt": "out 4 events",
+     "date": "2026-12-22",
+     "match": "Cliff Match"
+    }
+   ]
   },
   {
    "nameEn": "Viper Hyper",
@@ -83,7 +135,33 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/viperhyperquote.mp3",
    "id": "c2",
    "fid": "fmxt33gpy3gm",
-   "sec": "men"
+   "sec": "men",
+   "injury": {
+    "sev": "moderate",
+    "name": "cracked ribs",
+    "out": 2,
+    "txt": "out 2 events",
+    "date": "2026-12-22",
+    "match": "Cliff Match"
+   },
+   "injuries": [
+    {
+     "sev": "minor",
+     "name": "sprained wrist",
+     "out": 0,
+     "txt": "misses no time",
+     "date": "2026-12-22",
+     "match": "Cliff Match"
+    },
+    {
+     "sev": "moderate",
+     "name": "cracked ribs",
+     "out": 2,
+     "txt": "out 2 events",
+     "date": "2026-12-22",
+     "match": "Cliff Match"
+    }
+   ]
   },
   {
    "nameEn": "Apple Johnson",
@@ -155,7 +233,33 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/drbearquote2.mp3",
    "id": "c5",
    "fid": "fmxt33f6b5i6",
-   "sec": "men"
+   "sec": "men",
+   "injury": {
+    "sev": "moderate",
+    "name": "cracked ribs",
+    "out": 1,
+    "txt": "out 1 event",
+    "date": "2026-12-22",
+    "match": "Cliff Match"
+   },
+   "injuries": [
+    {
+     "sev": "minor",
+     "name": "bruised ribs",
+     "out": 0,
+     "txt": "misses no time",
+     "date": "2026-12-22",
+     "match": "Cliff Match"
+    },
+    {
+     "sev": "moderate",
+     "name": "cracked ribs",
+     "out": 1,
+     "txt": "out 1 event",
+     "date": "2026-12-22",
+     "match": "Cliff Match"
+    }
+   ]
   },
   {
    "nameEn": "Broccoli",
@@ -179,7 +283,27 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/broccoliquote.mp3",
    "id": "c6",
    "fid": "fmxtsw7zw4na",
-   "sec": "men"
+   "sec": "men",
+   "injury": {
+    "sev": "severe",
+    "name": "torn knee ligament",
+    "months": 3,
+    "career": false,
+    "txt": "out 3 months",
+    "date": "2026-12-22",
+    "match": "Cliff Match"
+   },
+   "injuries": [
+    {
+     "sev": "severe",
+     "name": "torn knee ligament",
+     "months": 3,
+     "career": false,
+     "txt": "out 3 months",
+     "date": "2026-12-22",
+     "match": "Cliff Match"
+    }
+   ]
   },
   {
    "nameEn": "Rick Heaven",
@@ -754,7 +878,33 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/satomiquote2.mp3",
    "id": "c30",
    "fid": "fmxt7zspp44a",
-   "sec": "women"
+   "sec": "women",
+   "injury": {
+    "sev": "moderate",
+    "name": "torn hamstring",
+    "out": 2,
+    "txt": "out 2 events",
+    "date": "2026-12-22",
+    "match": "Cliff Match"
+   },
+   "injuries": [
+    {
+     "sev": "moderate",
+     "name": "separated shoulder",
+     "out": 1,
+     "txt": "out 1 event",
+     "date": "2026-12-22",
+     "match": "Cliff Match"
+    },
+    {
+     "sev": "moderate",
+     "name": "torn hamstring",
+     "out": 2,
+     "txt": "out 2 events",
+     "date": "2026-12-22",
+     "match": "Cliff Match"
+    }
+   ]
   },
   {
    "nameEn": "Satoko",
@@ -778,7 +928,27 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/satokoquote2.mp3",
    "id": "c31",
    "fid": "fmxt33fmt6ru",
-   "sec": "women"
+   "sec": "women",
+   "injury": {
+    "sev": "severe",
+    "name": "broken leg",
+    "months": 3,
+    "career": false,
+    "txt": "out 3 months",
+    "date": "2026-12-22",
+    "match": "Cliff Match"
+   },
+   "injuries": [
+    {
+     "sev": "severe",
+     "name": "broken leg",
+     "months": 3,
+     "career": false,
+     "txt": "out 3 months",
+     "date": "2026-12-22",
+     "match": "Cliff Match"
+    }
+   ]
   },
   {
    "nameEn": "Nurse Vaxxina",
@@ -946,7 +1116,27 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/satonosukequote.mp3",
    "id": "c38",
    "fid": "fmxt33gmk1",
-   "sec": "men"
+   "sec": "men",
+   "injury": {
+    "sev": "severe",
+    "name": "torn knee ligament",
+    "months": 3,
+    "career": false,
+    "txt": "out 3 months",
+    "date": "2026-12-22",
+    "match": "Cliff Match"
+   },
+   "injuries": [
+    {
+     "sev": "severe",
+     "name": "torn knee ligament",
+     "months": 3,
+     "career": false,
+     "txt": "out 3 months",
+     "date": "2026-12-22",
+     "match": "Cliff Match"
+    }
+   ]
   },
   {
    "nameEn": "Satoshi",
