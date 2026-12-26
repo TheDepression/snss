@@ -39,10 +39,10 @@
    "hand": "R",
    "holder": "fmxtsw8725v2",
    "id": "prmxtta34b2",
-   "key": "prop:pmxtta34b2",
+   "key": "prop:pmy4ref8k6",
    "kind": "item",
    "name": "a gold walking stick with a black rubber",
-   "path": "props/a-gold-walking-stick-with-a-black-rubber-pmxtta34b2.snprop",
+   "path": "props/a-gold-walking-stick-with-a-black-rubber-pmy4ref8k6.snprop",
    "rot": [
     0,
     180,
@@ -90,10 +90,10 @@
    "hand": "H",
    "holder": "fmxt33gsx1wx",
    "id": "prmxvdb53n4",
-   "key": "prop:pmxvdb53b4",
+   "key": "prop:pmy4rd5ij3",
    "kind": "item",
    "name": "A tall brown top hat with a black strap",
-   "path": "props/a-tall-brown-top-hat-with-a-black-strap-pmxvdb53b4.snprop",
+   "path": "props/a-tall-brown-top-hat-with-a-black-strap-pmy4rd5ij3.snprop",
    "rot": [
     0,
     0,
@@ -102,6 +102,82 @@
    "size": 49,
    "src": "Meshy_AI_A_tall_brown_top_hat_with_a_black_strap_20261220_texture.glb",
    "timing": {}
+  },
+  {
+   "grip": {
+    "rx": 90,
+    "ry": 0,
+    "rz": 0,
+    "x": -0.08,
+    "y": -0.02,
+    "z": 0
+   },
+   "hand": "R",
+   "holder": "",
+   "id": "prmy4nwfn32",
+   "key": "prop:pmy4nwfn32",
+   "kind": "item",
+   "name": "Silver Laptop on White Background",
+   "path": "props/silver-laptop-on-white-background-pmy4nwfn32.snprop",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "size": 120,
+   "src": "Meshy_AI_Silver_Laptop_on_White_Background_20261001_texture.glb",
+   "timing": {}
+  },
+  {
+   "grip": {
+    "rx": 90,
+    "ry": 0,
+    "rz": 0,
+    "x": -0.08,
+    "y": -0.02,
+    "z": 0
+   },
+   "hand": "R",
+   "holder": "",
+   "id": "prmy4nwfru3",
+   "key": "prop:pmy4ram81k",
+   "kind": "item",
+   "name": "Black with Orange Lining",
+   "path": "props/black-with-orange-lining-pmy4ram81k.snprop",
+   "rot": [
+    180,
+    0,
+    0
+   ],
+   "size": 120,
+   "src": "Meshy_AI_Black_with_Orange_Lining_20261226_texture.glb",
+   "timing": {}
+  },
+  {
+   "grip": {
+    "rx": 75,
+    "ry": 45,
+    "rz": 55,
+    "x": -0.265,
+    "y": -0.05,
+    "z": -0.16
+   },
+   "hand": "R",
+   "holder": "fmxt33gmk1",
+   "id": "prmy4nwfsx4",
+   "key": "prop:pmy4rdu2w9",
+   "kind": "item",
+   "name": "Trident",
+   "path": "props/trident-pmy4rdu2w9.snprop",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "size": 139,
+   "src": "Meshy_AI_Trident_20261226_texture.glb",
+   "timing": {},
+   "when": "entrance"
   }
  ],
  "files": [

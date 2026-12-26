@@ -7,6 +7,15 @@
   "blend": 0.3,
   "blendMove": 0.6,
   "climbLift": 1,
+  "cmb": {
+   "keys": [
+    "P",
+    "P",
+    "K"
+   ],
+   "name": "",
+   "on": false
+  },
   "dmg": 1,
   "entAnim": 1,
   "entSpd": 1,
@@ -19,9 +28,12 @@
   "mash": 1.1,
   "pace": 0.9,
   "pickDz": 1,
+  "refStart": true,
   "run": 1.5,
   "runAnim": 1,
+  "sizeG": 1,
   "spd": 0.2,
+  "tapHelp": 1,
   "tips": false,
   "tough": 1,
   "walk": 0.75
@@ -29,7 +41,7 @@
  "master": 1,
  "match": {
   "cpu": "7.5",
-  "falls": "1",
+  "falls": "3",
   "type": "normal"
  },
  "music": {
