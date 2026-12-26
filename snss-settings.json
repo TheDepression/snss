@@ -1,0 +1,70 @@
+{
+ "snssSettings": 1,
+ "feel": {
+  "adv": true,
+  "anim": 1,
+  "autoLock": false,
+  "blend": 0.3,
+  "blendMove": 0.6,
+  "climbLift": 1,
+  "dmg": 1,
+  "entAnim": 1,
+  "entSpd": 1,
+  "entr": true,
+  "getMash": 1,
+  "getup": 1.2,
+  "guess": false,
+  "knock": 0.7,
+  "koUp": 1,
+  "mash": 1.1,
+  "pace": 0.9,
+  "pickDz": 1,
+  "run": 1.5,
+  "runAnim": 1,
+  "spd": 0.2,
+  "tips": false,
+  "tough": 1,
+  "walk": 0.75
+ },
+ "master": 1,
+ "match": {
+  "cpu": "7.5",
+  "falls": "1",
+  "type": "normal"
+ },
+ "music": {
+  "mode": "theme",
+  "off": {},
+  "on": 1,
+  "vol": 0.35
+ },
+ "stage": {
+  "bg": "#0b0c10",
+  "bgOp": 1,
+  "cx": 479,
+  "cy": 381,
+  "dia": 8.22,
+  "diaZ": 14.14,
+  "edge": 0.95,
+  "floor": "#262a35",
+  "fs": 1.01,
+  "gloss": 0.6,
+  "glow": 1.9,
+  "hm": 1.5,
+  "lineup": [
+   "fmxt8wy8x6af",
+   "fmxt33fh31z5",
+   "fmxt7zspp44a",
+   "fmxt33fh31z5"
+  ],
+  "rim": "#ffab01",
+  "ring": "#000000",
+  "rx": 314,
+  "ry": 94,
+  "side": "#000000",
+  "tawara": true,
+  "th": 113,
+  "turn": 0,
+  "walk": 187
+ }
+}

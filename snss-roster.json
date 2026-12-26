@@ -148,7 +148,8 @@
   "pairName": {
    "cmxwo49o9>cmxsxgfjfmxx": "Get Up Boy!",
    "cmxt7x0kjbh9>cmxt7wyjz3fs": "Ding Dong Dinger",
-   "cmxt7wylbprj>cmxt7wydiip9": "Monster Choke"
+   "cmxt7wylbprj>cmxt7wydiip9": "Monster Choke",
+   "cmxt78l0d8ho>cmxsyp1bp2kr": "Heavy Rain"
   },
   "scene": {
    "cmxt7x0kjbh9>cmxt7wyjz3fs": {
@@ -507,13 +508,6 @@
        "r": 0
       },
       {
-       "t": 3.114,
-       "x": -0.2422004891725811,
-       "y": -0.373255813953488,
-       "z": 1.3923755564345885,
-       "r": 0
-      },
-      {
        "t": 0.711,
        "x": 0.435501502866828,
        "y": 0.4151162790697682,
@@ -526,6 +520,15 @@
        "y": 0.4151162790697682,
        "z": 1.0036794720647666,
        "r": 0
+      },
+      {
+       "t": 2.155,
+       "x": -0.043780890082000055,
+       "y": 0.24767441860465197,
+       "z": 0.6599738381511302,
+       "r": 0,
+       "p": 0,
+       "l": 0
       }
      ],
      "V": [
@@ -547,26 +550,10 @@
       "t0": 0.192,
       "t1": 1.738,
       "end": false
-     },
-     {
-      "ba": "lhand",
-      "bv": "neck",
-      "m": "V",
-      "t0": 1.974,
-      "t1": 2.597,
-      "end": false
-     },
-     {
-      "ba": "lhand",
-      "bv": "neck",
-      "m": "V",
-      "t0": 1.974,
-      "t1": 3.091,
-      "end": false
      }
     ],
     "loop": null,
-    "hit": null,
+    "hit": 2.843,
     "vEnd": "",
     "aEnd": "",
     "v0": {

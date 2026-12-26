@@ -65,8 +65,10 @@
    "a": 1.4633128834355826,
    "b": 1.7900920245398768,
    "vol": 1,
-   "ev": [],
-   "who": null
+   "ev": [
+    "pain"
+   ],
+   "who": "f"
   },
   {
    "id": "snmxvs02cx6",
@@ -95,7 +97,9 @@
    "a": 0,
    "b": 0,
    "vol": 1,
-   "ev": [],
+   "ev": [
+    "boo"
+   ],
    "who": null
   },
   {
@@ -105,18 +109,20 @@
    "a": 0,
    "b": 0,
    "vol": 1,
-   "ev": [],
-   "who": null
+   "ev": [
+    "pain"
+   ],
+   "who": "m"
   },
   {
    "id": "snmxvs02d010",
    "name": "Punch a man",
    "path": "sounds/punch-a-man-d010.mp3",
-   "a": 0,
-   "b": 0,
+   "a": 0.10638297872340426,
+   "b": 0.4992907801418439,
    "vol": 1,
    "ev": [],
-   "who": null
+   "who": "m"
   },
   {
    "id": "snmxvs02d111",
@@ -155,12 +161,8 @@
    "a": 0,
    "b": 0.5096114519427403,
    "vol": 1,
-   "ev": [
-    "pain",
-    "kick",
-    "punch"
-   ],
-   "who": null
+   "ev": [],
+   "who": "m"
   },
   {
    "id": "snmxvs02d415",
@@ -226,11 +228,13 @@
    "id": "snmxvs02d821",
    "name": "woman_grunt_from_hit_#4-1775991031903",
    "path": "sounds/woman-grunt-from-hit-4-1775991031903-d821.mp3",
-   "a": 0,
+   "a": 1.5467021276595743,
    "b": 0,
    "vol": 1,
-   "ev": [],
-   "who": null
+   "ev": [
+    "grunt"
+   ],
+   "who": "f"
   },
   {
    "id": "snmxvs02d922",
@@ -240,7 +244,8 @@
    "b": 0,
    "vol": 1,
    "ev": [
-    "bigfall"
+    "bigfall",
+    "ooh"
    ],
    "who": null
   },
@@ -282,7 +287,7 @@
    "b": 0,
    "vol": 1,
    "ev": [],
-   "who": null
+   "who": "m"
   },
   {
    "id": "snmxvs02dd27",
@@ -292,7 +297,7 @@
    "b": 0,
    "vol": 1,
    "ev": [],
-   "who": null
+   "who": "f"
   },
   {
    "id": "snmxvs02de28",
@@ -301,7 +306,9 @@
    "a": 0,
    "b": 0,
    "vol": 1,
-   "ev": [],
+   "ev": [
+    "cheer"
+   ],
    "who": null
   },
   {
@@ -328,11 +335,11 @@
    "id": "snmxvs02dg31",
    "name": "woman_grunt_from_hit_#2-1775991031961",
    "path": "sounds/woman-grunt-from-hit-2-1775991031961-dg31.mp3",
-   "a": 1.0255521472392637,
+   "a": 1.1297340425531912,
    "b": 1.57840490797546,
    "vol": 1,
    "ev": [],
-   "who": null
+   "who": "f"
   },
   {
    "id": "snmxvs02dh32",
@@ -342,8 +349,7 @@
    "b": 0.9539877300613495,
    "vol": 1,
    "ev": [
-    "thud",
-    "stomp"
+    "thud"
    ],
    "who": null
   },
@@ -365,7 +371,7 @@
    "b": 0,
    "vol": 1,
    "ev": [],
-   "who": null
+   "who": "m"
   },
   {
    "id": "snmxvs02dj35",
@@ -418,7 +424,9 @@
    "a": 0,
    "b": 0,
    "vol": 1,
-   "ev": [],
+   "ev": [
+    "slam"
+   ],
    "who": null
   },
   {
@@ -458,7 +466,9 @@
    "a": 0,
    "b": 0,
    "vol": 1,
-   "ev": [],
+   "ev": [
+    "punch"
+   ],
    "who": null
   },
   {
@@ -488,7 +498,9 @@
    "a": 0,
    "b": 0,
    "vol": 1,
-   "ev": [],
+   "ev": [
+    "punch"
+   ],
    "who": null
   },
   {
@@ -558,7 +570,9 @@
    "a": 0,
    "b": 0,
    "vol": 1,
-   "ev": [],
+   "ev": [
+    "punch"
+   ],
    "who": null
   },
   {
@@ -568,7 +582,9 @@
    "a": 0,
    "b": 0,
    "vol": 1,
-   "ev": [],
+   "ev": [
+    "kick"
+   ],
    "who": null
   },
   {
@@ -628,7 +644,9 @@
    "a": 0,
    "b": 0,
    "vol": 1,
-   "ev": [],
+   "ev": [
+    "kick"
+   ],
    "who": null
   },
   {
@@ -688,7 +706,9 @@
    "a": 0,
    "b": 0,
    "vol": 1,
-   "ev": [],
+   "ev": [
+    "stomp"
+   ],
    "who": null
   },
   {
@@ -830,7 +850,9 @@
    "a": 0,
    "b": 0,
    "vol": 1,
-   "ev": [],
+   "ev": [
+    "lockup"
+   ],
    "who": null
   },
   {
@@ -1010,7 +1032,9 @@
    "a": 0,
    "b": 0,
    "vol": 1,
-   "ev": [],
+   "ev": [
+    "block"
+   ],
    "who": null
   },
   {
@@ -1130,8 +1154,10 @@
    "a": 0,
    "b": 0,
    "vol": 1,
-   "ev": [],
-   "who": null
+   "ev": [
+    "pain"
+   ],
+   "who": "f"
   },
   {
    "id": "snmxx9b6f313",
@@ -1140,8 +1166,10 @@
    "a": 0,
    "b": 0,
    "vol": 1,
-   "ev": [],
-   "who": null
+   "ev": [
+    "grunt"
+   ],
+   "who": "f"
   },
   {
    "id": "snmxx9b6f414",
@@ -1155,43 +1183,49 @@
   },
   {
    "id": "snmxx9b6f515",
-   "name": "fighter_attack_grunt",
+   "name": "Guy_attack_grunt",
    "path": "sounds/fighter-attack-grunt-f515.mp3",
    "a": 0,
    "b": 0,
    "vol": 1,
-   "ev": [],
-   "who": null
+   "ev": [
+    "grunt"
+   ],
+   "who": "m"
   },
   {
    "id": "snmxx9b6f616",
-   "name": "fighter_kiai_shout",
+   "name": "Guy_kiai_shout",
    "path": "sounds/fighter-kiai-shout-f616.mp3",
    "a": 0,
    "b": 0,
    "vol": 1,
-   "ev": [],
-   "who": null
+   "ev": [
+    "grunt"
+   ],
+   "who": "m"
   },
   {
    "id": "snmxx9b6f717",
-   "name": "fighter_hurt_grunt",
+   "name": "Guy_hurt_grunt",
    "path": "sounds/fighter-hurt-grunt-f717.mp3",
    "a": 0,
    "b": 0,
    "vol": 1,
    "ev": [],
-   "who": null
+   "who": "m"
   },
   {
    "id": "snmxx9b6f718",
-   "name": "fighter_ko_groan",
+   "name": "Guy_ko_groan",
    "path": "sounds/fighter-ko-groan-f718.mp3",
    "a": 0,
    "b": 0,
    "vol": 1,
-   "ev": [],
-   "who": null
+   "ev": [
+    "pain"
+   ],
+   "who": "m"
   },
   {
    "id": "snmxx9b6f819",
@@ -1332,7 +1366,9 @@
    "a": 0,
    "b": 0,
    "vol": 1,
-   "ev": [],
+   "ev": [
+    "whistle"
+   ],
    "who": null
   },
   {
@@ -1389,9 +1425,9 @@
   },
   {
    "id": "snmxx9bosq18",
-   "name": "victory_sting",
+   "name": "Warning",
    "path": "sounds/victory-sting-sq18.mp3",
-   "a": 0,
+   "a": 0.5304125110815602,
    "b": 0,
    "vol": 1,
    "ev": [],

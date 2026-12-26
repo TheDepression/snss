@@ -1,0 +1,122 @@
+{
+ "snssProps": 1,
+ "props": [
+  {
+   "grip": {
+    "rx": 90,
+    "ry": 105,
+    "rz": 0,
+    "x": -0.105,
+    "y": -0.035,
+    "z": -0.055
+   },
+   "hand": "R",
+   "holder": "fmxt33ex5vo",
+   "id": "prmxtta31s0",
+   "key": "prop:pmxtta31s0",
+   "kind": "item",
+   "name": "a black dumbbell",
+   "path": "props/a-black-dumbbell-pmxtta31s0.snprop",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "size": 42,
+   "src": "Meshy_AI_a_black_dumbbell_20260415_texture.glb",
+   "timing": {},
+   "when": "entrance"
+  },
+  {
+   "grip": {
+    "rx": 55,
+    "ry": 5,
+    "rz": 0,
+    "x": -0.4,
+    "y": -0.005,
+    "z": -0.04
+   },
+   "hand": "R",
+   "holder": "fmxtsw8725v2",
+   "id": "prmxtta34b2",
+   "key": "prop:pmxtta34b2",
+   "kind": "item",
+   "name": "a gold walking stick with a black rubber",
+   "path": "props/a-gold-walking-stick-with-a-black-rubber-pmxtta34b2.snprop",
+   "rot": [
+    0,
+    180,
+    90
+   ],
+   "size": 115,
+   "src": "Meshy_AI_a_gold_walking_stick_with_a_black_rubber_20260421_texture.glb",
+   "timing": {},
+   "when": "entrance"
+  },
+  {
+   "grip": {
+    "rx": 90,
+    "ry": 0,
+    "rz": 0,
+    "x": -0.08,
+    "y": -0.02,
+    "z": 0
+   },
+   "hand": "R",
+   "holder": "",
+   "id": "prmxvdb50b2",
+   "key": "prop:pmxvdb50b2",
+   "kind": "item",
+   "name": "simple black office chair",
+   "path": "props/simple-black-office-chair-pmxvdb50b2.snprop",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "size": 120,
+   "src": "Meshy_AI_simple_black_office_chair_20261220_texture.glb",
+   "timing": {}
+  },
+  {
+   "grip": {
+    "rx": 30,
+    "ry": 180,
+    "rz": 15,
+    "x": 0.035,
+    "y": 0.415,
+    "z": -0.135
+   },
+   "hand": "H",
+   "holder": "fmxt33gsx1wx",
+   "id": "prmxvdb53n4",
+   "key": "prop:pmxvdb53b4",
+   "kind": "item",
+   "name": "A tall brown top hat with a black strap",
+   "path": "props/a-tall-brown-top-hat-with-a-black-strap-pmxvdb53b4.snprop",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "size": 49,
+   "src": "Meshy_AI_A_tall_brown_top_hat_with_a_black_strap_20261220_texture.glb",
+   "timing": {}
+  }
+ ],
+ "files": [
+  {
+   "id": "stmxuna6by",
+   "kind": "file",
+   "lift": 0,
+   "name": "SSNSstadiumdone",
+   "path": "stadium/ssnsstadiumdone-stmxuna6by.glb",
+   "size": 100,
+   "turn": 0
+  }
+ ],
+ "ref": {
+  "path": "media/referee.png",
+  "sig": "572970.15gyxp4"
+ }
+}
