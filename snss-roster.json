@@ -46,7 +46,9 @@
    "special2": "cmxt7x0kjbh9",
    "special3": "cmxt7wylbprj",
    "special4": "cmxt78l0d8ho",
-   "runAtk": "cmxt78kkhsnc"
+   "runAtk": "cmxt78kkhsnc",
+   "choke": "cmxt78mpquhb",
+   "chokeDown": "cmxt78mpquhb~vmy4rslsr"
   },
   "pair": {
    "cmxt78me3gar": "cmxt78ler89r",
@@ -55,7 +57,8 @@
    "cmxt7wylbprj": "cmxt7wydiip9",
    "cmxt78l0d8ho": "cmxsyp1bp2kr",
    "cmxsyp1bpnzd": "cmxsyp1efehp",
-   "cmxt78mpquhb": "cmxt78l3ee0p"
+   "cmxt78mpquhb": "cmxt78l3ee0p",
+   "cmxt78mpquhb~vmy4rslsr": "cmxt78l3ee0p"
   },
   "pairPos": {
    "cmxt78me3gar>cmxt78ler89r": {
@@ -165,6 +168,16 @@
     "aE": 1,
     "vS": 0,
     "vE": 1
+   },
+   "cmxt78mpquhb~vmy4rslsr>cmxt78l3ee0p": {
+    "dist": 0.8,
+    "side": 0,
+    "turn": 0,
+    "dt": 0,
+    "aS": 0,
+    "aE": 1,
+    "vS": 0,
+    "vE": 1
    }
   },
   "pairName": {
@@ -173,7 +186,8 @@
    "cmxt7wylbprj>cmxt7wydiip9": "Monster Choke",
    "cmxt78l0d8ho>cmxsyp1bp2kr": "Heavy Rain",
    "cmxsyp1bpnzd>cmxsyp1efehp": "Twister Slam",
-   "cmxt78mpquhb>cmxt78l3ee0p": "Face up Choke"
+   "cmxt78mpquhb>cmxt78l3ee0p": "Face up Choke",
+   "cmxt78mpquhb~vmy4rslsr>cmxt78l3ee0p": "Face down Choke"
   },
   "scene": {
    "cmxt7x0kjbh9>cmxt7wyjz3fs": {
@@ -775,6 +789,84 @@
      "r": 180
     },
     "hitS": "none"
+   },
+   "cmxt78mpquhb~vmy4rslsr>cmxt78l3ee0p": {
+    "v": 1,
+    "A": [
+     {
+      "c": "cmxt78mpquhb",
+      "at": 0,
+      "i": 0,
+      "o": 3.35,
+      "sp": 1
+     }
+    ],
+    "V": [
+     {
+      "c": "cmxt78l3ee0p",
+      "at": 0,
+      "i": 0,
+      "o": 3.372,
+      "sp": 1
+     }
+    ],
+    "K": {
+     "A": [
+      {
+       "t": 0,
+       "x": 0.1255170489563866,
+       "y": 0,
+       "z": 0.7997841458087942,
+       "r": 0,
+       "p": 0,
+       "l": 0
+      },
+      {
+       "t": 0.731,
+       "x": 0.04060499508229472,
+       "y": 0.18627034370793216,
+       "z": 0.7230028517561685,
+       "r": 0,
+       "p": 0,
+       "l": 0
+      }
+     ],
+     "V": [
+      {
+       "t": 0,
+       "x": -0.0016223383315308486,
+       "y": 0,
+       "z": 0.7999048412827796,
+       "r": 177.53208973714322,
+       "p": 0,
+       "l": 180
+      }
+     ]
+    },
+    "L": [
+     {
+      "ba": "rhand",
+      "bv": "neck",
+      "m": "V",
+      "t0": 0.851,
+      "t1": 2.639,
+      "end": false
+     }
+    ],
+    "loop": {
+     "t0": 0.919,
+     "t1": 2.563
+    },
+    "hit": null,
+    "vEnd": "down",
+    "aEnd": "up",
+    "v0": {
+     "x": 0,
+     "z": 0.8,
+     "r": 180
+    },
+    "hitS": "none",
+    "of": "cmxt78mpquhb>cmxt78l3ee0p"
    }
   },
   "liftM": {}
