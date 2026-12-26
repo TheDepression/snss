@@ -1366,9 +1366,7 @@
    "a": 0,
    "b": 0,
    "vol": 1,
-   "ev": [
-    "whistle"
-   ],
+   "ev": [],
    "who": null
   },
   {
@@ -1441,6 +1439,119 @@
    "b": 0,
    "vol": 1,
    "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy4rhb900",
+   "name": "Buzzer_#1-1798308912009",
+   "path": "sounds/buzzer-1-1798308912009-b900.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [
+    "whistle"
+   ],
+   "who": null
+  },
+  {
+   "id": "snmy4rhb911",
+   "name": "Man_horror_scream_#3-1798309132732",
+   "path": "sounds/man-horror-scream-3-1798309132732-b911.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": "m"
+  },
+  {
+   "id": "snmy4rhb922",
+   "name": "Angry_crowd_at_event_#1-1798309472931",
+   "path": "sounds/angry-crowd-at-event-1-1798309472931-b922.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [
+    "boo",
+    "ooh"
+   ],
+   "who": null
+  },
+  {
+   "id": "snmy4rhb933",
+   "name": "Man_horror_scream_#2-1798309132732",
+   "path": "sounds/man-horror-scream-2-1798309132732-b933.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [
+    "tapout"
+   ],
+   "who": "m"
+  },
+  {
+   "id": "snmy4rhb944",
+   "name": "T._rex_growl_#2-1798309222968",
+   "path": "sounds/t-rex-growl-2-1798309222968-b944.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy4rhb945",
+   "name": "T._rex_growl_#3-1798309222968",
+   "path": "sounds/t-rex-growl-3-1798309222968-b945.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy4rhb956",
+   "name": "Single_clear_Beep_#4-1798309730620",
+   "path": "sounds/single-clear-beep-4-1798309730620-b956.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [
+    "count"
+   ],
+   "who": null
+  },
+  {
+   "id": "snmy4rhb967",
+   "name": "Woman_horror_scream_#3-1798309091793",
+   "path": "sounds/woman-horror-scream-3-1798309091793-b967.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [
+    "tapout"
+   ],
+   "who": "f"
+  },
+  {
+   "id": "snmy4rhb968",
+   "name": "Angry_crowd_at_event_#1-1798309451241",
+   "path": "sounds/angry-crowd-at-event-1-1798309451241-b968.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy4rhb979",
+   "name": "Idle_crowd_at_event_#3-1798309324346",
+   "path": "sounds/idle-crowd-at-event-3-1798309324346-b979.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [
+    "ambience"
+   ],
    "who": null
   }
  ],
