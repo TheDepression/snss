@@ -178,6 +178,106 @@
    "src": "Meshy_AI_Trident_20261226_texture.glb",
    "timing": {},
    "when": "entrance"
+  },
+  {
+   "grip": {
+    "rx": 90,
+    "ry": 0,
+    "rz": 0,
+    "x": -0.08,
+    "y": -0.02,
+    "z": 0
+   },
+   "hand": "R",
+   "holder": "",
+   "id": "prmy5om5eo0",
+   "key": "prop:pmy5om5en0",
+   "kind": "item",
+   "name": "THEapple",
+   "path": "props/theapple-pmy5om5en0.snprop",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "size": 120,
+   "src": "THEapple.fbx",
+   "timing": {}
+  },
+  {
+   "grip": {
+    "rx": 90,
+    "ry": 0,
+    "rz": 0,
+    "x": -0.08,
+    "y": -0.02,
+    "z": 0
+   },
+   "hand": "R",
+   "holder": "",
+   "id": "prmy5om5fo1",
+   "key": "prop:pmy5om5fo1",
+   "kind": "item",
+   "name": "THEbrick",
+   "path": "props/thebrick-pmy5om5fo1.snprop",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "size": 120,
+   "src": "THEbrick.fbx",
+   "timing": {}
+  },
+  {
+   "grip": {
+    "rx": 90,
+    "ry": 0,
+    "rz": 0,
+    "x": -0.08,
+    "y": -0.02,
+    "z": 0
+   },
+   "hand": "R",
+   "holder": "",
+   "id": "prmy5om5g12",
+   "key": "prop:pmy5om5g02",
+   "kind": "item",
+   "name": "TheTrident",
+   "path": "props/thetrident-pmy5om5g02.snprop",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "size": 120,
+   "src": "TheTrident.fbx",
+   "timing": {}
+  },
+  {
+   "grip": {
+    "rx": 90,
+    "ry": 0,
+    "rz": 0,
+    "x": -0.08,
+    "y": -0.02,
+    "z": 0
+   },
+   "hand": "R",
+   "holder": "",
+   "id": "prmy5om5gq3",
+   "key": "prop:pmy5om5gq3",
+   "kind": "item",
+   "name": "THEdumbell",
+   "path": "props/thedumbell-pmy5om5gq3.snprop",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "size": 120,
+   "src": "THEdumbell.fbx",
+   "timing": {}
   }
  ],
  "files": [
