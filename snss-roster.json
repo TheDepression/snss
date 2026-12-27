@@ -255,7 +255,22 @@
      "x": 0,
      "z": 0.6,
      "r": 180
-    }
+    },
+    "hitS": "none",
+    "snd": [
+     {
+      "t": 0.975,
+      "s": "snmxx9a7pm2"
+     },
+     {
+      "t": 1.375,
+      "s": "snmy4rhb911"
+     },
+     {
+      "t": 1.263,
+      "s": "snmxvs02cw5"
+     }
+    ]
    },
    "cmxwo49o9>cmxsxgfjfmxx": {
     "v": 1,
