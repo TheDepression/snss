@@ -1555,6 +1555,123 @@
     "ambience"
    ],
    "who": null
+  },
+  {
+   "id": "snmy5xs8z00",
+   "name": "SNSSyakikonew",
+   "path": "sounds/snssyakikonew-8z00.aac",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null,
+   "song": 1
+  },
+  {
+   "id": "snmy5xs8z31",
+   "name": "SNSSdesertwrestler",
+   "path": "sounds/snssdesertwrestler-8z31.aac",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null,
+   "song": 1
+  },
+  {
+   "id": "snmy5xs8z42",
+   "name": "SNSScoolwrestler",
+   "path": "sounds/snsscoolwrestler-8z42.aac",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null,
+   "song": 1
+  },
+  {
+   "id": "snmy5xs8z63",
+   "name": "SNSSflamboyant",
+   "path": "sounds/snssflamboyant-8z63.aac",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null,
+   "song": 1
+  },
+  {
+   "id": "snmy5xs8z84",
+   "name": "SNSSseriouswrestler",
+   "path": "sounds/snssseriouswrestler-8z84.aac",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null,
+   "song": 1
+  },
+  {
+   "id": "snmy5y35c454",
+   "name": "satomitheme (my version)",
+   "path": null,
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null,
+   "song": 1,
+   "url": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/satomitheme.mp3"
+  },
+  {
+   "id": "snmy5y8equ48",
+   "name": "SNSSyakikonew Loopy",
+   "path": "sounds/snssyakikonew-loopy-qu48.aac",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null,
+   "song": 1,
+   "parts": [
+    [
+     10.31,
+     29.515
+    ],
+    [
+     95.091,
+     129.355
+    ],
+    [
+     257.096,
+     300.413
+    ]
+   ]
+  },
+  {
+   "id": "snmy614de10",
+   "name": "supermkp",
+   "path": "sounds/supermkp-de10.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null,
+   "song": 1,
+   "rate": 1.29,
+   "key": 1
+  },
+  {
+   "id": "snmy6189zt90",
+   "name": "farmerjoetheme (my version)",
+   "path": null,
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null,
+   "song": 1,
+   "url": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/farmerjoetheme.mp3"
   }
  ],
  "moves": {}

@@ -1,7 +1,7 @@
 {
  "snssSettings": 1,
  "feel": {
-  "adv": false,
+  "adv": true,
   "anim": 1,
   "autoLock": false,
   "blend": 0.3,
@@ -42,8 +42,8 @@
  "master": 1,
  "match": {
   "cpu": "7.5",
-  "falls": "1",
-  "type": "cliff"
+  "falls": "3",
+  "type": "normal"
  },
  "music": {
   "mode": "theme",
