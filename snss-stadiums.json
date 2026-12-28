@@ -129,7 +129,25 @@
       "gap": 1,
       "lift": 1.08
      }
-    ]
+    ],
+    "ann": [
+     "fmxt33giz2kp",
+     "fmxt33fjy43t"
+    ],
+    "annP": {
+     "fmxt33giz2kp": {
+      "ang": 21.33,
+      "dist": 12.521,
+      "turn": 0,
+      "lift": -0.16
+     },
+     "fmxt33fjy43t": {
+      "ang": 26.27,
+      "dist": 12.364,
+      "turn": 0,
+      "lift": 0.79
+     }
+    }
    }
   }
  ],

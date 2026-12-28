@@ -35,7 +35,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/satonosukequote.mp3",
    "id": "c38",
    "fid": "fmxt33gmk1",
-   "sec": "men"
+   "sec": "men",
+   "yo": 1
   },
   {
    "id": "c0",
@@ -59,7 +60,8 @@
    "theme": "https://music.hirakatajin.com/satomarutheme.mp3",
    "quote": "https://music.hirakatajin.com/satomaruquote.mp3",
    "sec": "men",
-   "fid": "fmxtsw8523yg"
+   "fid": "fmxtsw8523yg",
+   "yo": 2
   },
   {
    "nameEn": "Gorilla",
@@ -83,7 +85,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/gorillaquote.mp3",
    "id": "c11",
    "fid": "fmxt33er53ww",
-   "sec": "men"
+   "sec": "men",
+   "yo": 3
   },
   {
    "nameEn": "Broccoli",
@@ -107,7 +110,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/broccoliquote.mp3",
    "id": "c6",
    "fid": "fmxtsw7zw4na",
-   "sec": "men"
+   "sec": "men",
+   "yo": 25
   },
   {
    "nameEn": "Frigid Barricade",
@@ -131,7 +135,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/frigidquote.mp3",
    "id": "c1",
    "fid": "fmxt33ftc6gm",
-   "sec": "men"
+   "sec": "men",
+   "yo": 4
   },
   {
    "nameEn": "Viper Hyper",
@@ -155,7 +160,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/viperhyperquote.mp3",
    "id": "c2",
    "fid": "fmxt33gpy3gm",
-   "sec": "men"
+   "sec": "men",
+   "yo": 5
   },
   {
    "nameEn": "Apple Johnson",
@@ -179,7 +185,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/applequote.mp3",
    "id": "c3",
    "fid": "fmxt33g9eqz",
-   "sec": "men"
+   "sec": "men",
+   "yo": 7
   },
   {
    "nameEn": "Satoshi",
@@ -192,8 +199,8 @@
    "homeJp": "大阪府枚方市東部",
    "finEn": "Charge Attack",
    "finJp": "チャージアタック",
-   "quoteEn": "Yakiko broke my spirit..",
-   "quoteJp": "ヤキコに心を折られた…",
+   "quoteEn": "Master Frog taught me patience",
+   "quoteJp": "マスターフロッグのおかげで我慢強い",
    "debut": "Jan 2026",
    "bg": "#F5F0E8",
    "text": "#111111",
@@ -203,7 +210,9 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/satoshiquote.mp3",
    "id": "c39",
    "fid": "fmxt33gfp4vi",
-   "sec": "men"
+   "sec": "men",
+   "gender": "m",
+   "yo": 8
   },
   {
    "nameEn": "Zeus Grover",
@@ -227,7 +236,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/zeusquote.mp3",
    "id": "c10",
    "fid": "fmxt33hba4zl",
-   "sec": "men"
+   "sec": "men",
+   "yo": 9
   },
   {
    "nameEn": "BadBad Grover",
@@ -251,7 +261,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/borisquote.mp3",
    "id": "c15",
    "sec": "men",
-   "fid": "fmxvd6dp21mp"
+   "fid": "fmxvd6dp21mp",
+   "yo": 10
   },
   {
    "nameEn": "Queen Grover",
@@ -275,7 +286,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/queenquote.mp3",
    "id": "c22",
    "sec": "men",
-   "fid": "fmxvd6e4x700"
+   "fid": "fmxvd6e4x700",
+   "yo": 11
   },
   {
    "nameEn": "Ronny Grover",
@@ -299,7 +311,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/ronnyquote.mp3",
    "id": "c16",
    "sec": "men",
-   "fid": "fmxvd6dt720v"
+   "fid": "fmxvd6dt720v",
+   "yo": 12
   },
   {
    "nameEn": "Herman 💗💗",
@@ -323,7 +336,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/hermanquote.mp3",
    "id": "c14",
    "fid": "fmxt33f0c7gq",
-   "sec": "men"
+   "sec": "men",
+   "yo": 13
   },
   {
    "nameEn": "Prince 💗💗",
@@ -347,7 +361,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/princequote.mp3",
    "id": "c18",
    "sec": "men",
-   "fid": "fmxvd6dr47ip"
+   "fid": "fmxvd6dr47ip",
+   "yo": 14
   },
   {
    "nameEn": "Tiger 💗💗",
@@ -371,7 +386,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/tigerquote.mp3",
    "id": "c24",
    "sec": "men",
-   "fid": "fmxvd6dx58i"
+   "fid": "fmxvd6dx58i",
+   "yo": 15
   },
   {
    "nameEn": "Albert 💗💗",
@@ -395,7 +411,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/albertquote.mp3",
    "id": "c17",
    "sec": "men",
-   "fid": "fmxvd6dz36q8"
+   "fid": "fmxvd6dz36q8",
+   "yo": 16
   },
   {
    "nameEn": "Bumpy",
@@ -419,7 +436,9 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/bumpyquote3.mp3",
    "id": "c4",
    "fid": "fmxt33h7l3qq",
-   "sec": "men"
+   "sec": "men",
+   "yo": 33,
+   "fut": 1
   },
   {
    "nameEn": "Dr. Bear",
@@ -443,7 +462,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/drbearquote2.mp3",
    "id": "c5",
    "fid": "fmxt33f6b5i6",
-   "sec": "men"
+   "sec": "men",
+   "yo": 17
   },
   {
    "nameEn": "Rick Heaven",
@@ -467,7 +487,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/rickheavenquote2.mp3",
    "id": "c7",
    "fid": "fmxt33g045sb",
-   "sec": "men"
+   "sec": "men",
+   "yo": 18
   },
   {
    "nameEn": "Demon Man",
@@ -491,7 +512,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/demonmanquote.mp3",
    "id": "c8",
    "fid": "fmxt33fh31z5",
-   "sec": "men"
+   "sec": "men",
+   "yo": 19
   },
   {
    "nameEn": "Cheddar Charles",
@@ -515,7 +537,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/cheddarquote.mp3",
    "id": "c19",
    "fid": "fmxtsw8725v2",
-   "sec": "men"
+   "sec": "men",
+   "yo": 20
   },
   {
    "nameEn": "Shave",
@@ -539,7 +562,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/shavequote.mp3",
    "id": "c9",
    "sec": "men",
-   "fid": "fmxvd6e963pv"
+   "fid": "fmxvd6e963pv",
+   "yo": 29
   },
   {
    "nameEn": "Farmer Joe",
@@ -563,7 +587,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/farmerjoequote.mp3",
    "id": "c12",
    "fid": "fmxt6iwxamf",
-   "sec": "men"
+   "sec": "men",
+   "yo": 21
   },
   {
    "nameEn": "Alex",
@@ -587,7 +612,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/alexquote.mp3",
    "id": "c13",
    "fid": "fmxt33h4j2q6",
-   "sec": "men"
+   "sec": "men",
+   "yo": 22
   },
   {
    "nameEn": "Nine One One",
@@ -611,7 +637,9 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/911quote.mp3",
    "id": "c20",
    "sec": "men",
-   "fid": "fmxtsw83f6rc"
+   "fid": "fmxtsw83f6rc",
+   "yo": 34,
+   "fut": 1
   },
   {
    "nameEn": "Big Daddy",
@@ -635,7 +663,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/bigdaddyquote.mp3",
    "id": "c21",
    "fid": "fmxt33fx02sr",
-   "sec": "men"
+   "sec": "men",
+   "yo": 23
   },
   {
    "nameEn": "Craig",
@@ -659,7 +688,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/craigquote.mp3",
    "id": "c23",
    "fid": "fmxt33gsx1wx",
-   "sec": "men"
+   "sec": "men",
+   "yo": 24
   },
   {
    "nameEn": "Yakiko",
@@ -683,7 +713,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/yakikoquote.mp3",
    "id": "c27",
    "fid": "fmxt33gct437",
-   "sec": "women"
+   "sec": "women",
+   "yo": 1
   },
   {
    "nameEn": "Big Mama",
@@ -707,7 +738,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/bigmamaquote.mp3",
    "id": "c28",
    "fid": "fmxt33fph1y2",
-   "sec": "women"
+   "sec": "women",
+   "yo": 2
   },
   {
    "nameEn": "Keiko Onimura",
@@ -731,7 +763,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/keikoquote.mp3",
    "id": "c29",
    "sec": "women",
-   "fid": "fmxvd6emj1w0"
+   "fid": "fmxvd6emj1w0",
+   "yo": 7
   },
   {
    "nameEn": "Satomi",
@@ -755,7 +788,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/satomiquote2.mp3",
    "id": "c30",
    "fid": "fmxt7zspp44a",
-   "sec": "women"
+   "sec": "women",
+   "yo": 3
   },
   {
    "nameEn": "Satoko",
@@ -779,7 +813,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/satokoquote2.mp3",
    "id": "c31",
    "fid": "fmxt33fmt6ru",
-   "sec": "women"
+   "sec": "women",
+   "yo": 4
   },
   {
    "nameEn": "Nurse Vaxxina",
@@ -803,7 +838,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/vaxxinaquote.mp3",
    "id": "c32",
    "fid": "fmxt8wy8x6af",
-   "sec": "women"
+   "sec": "women",
+   "yo": 5
   },
   {
    "nameEn": "Mummy Power",
@@ -827,7 +863,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/mummyquote.mp3",
    "id": "c25",
    "fid": "fmxt33ex5vo",
-   "sec": "men"
+   "sec": "men",
+   "yo": 26
   },
   {
    "nameEn": "Chad Flippy",
@@ -851,7 +888,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/chadquote.mp3",
    "id": "c26",
    "sec": "men",
-   "fid": "fmxvd6ep564s"
+   "fid": "fmxvd6ep564s",
+   "yo": 27
   },
   {
    "nameEn": "T-Rex",
@@ -875,7 +913,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/trexquote.mp3",
    "id": "c34",
    "sec": "men",
-   "fid": "fmxv7akv07l0"
+   "fid": "fmxv7akv07l0",
+   "yo": 30
   },
   {
    "nameEn": "Dan",
@@ -899,7 +938,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/danquote.mp3",
    "id": "c37",
    "sec": "men",
-   "fid": "fmxvd6ee610c"
+   "fid": "fmxvd6ee610c",
+   "yo": 31
   },
   {
    "nameEn": "Howard Stripeman",
@@ -923,7 +963,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/howardquote.mp3",
    "id": "c35",
    "fid": "fmxt33fa21w9",
-   "sec": "men"
+   "sec": "men",
+   "yo": 28
   },
   {
    "nameEn": "Master Frog",
@@ -947,7 +988,8 @@
    "quote": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/masterfrogquote.mp3",
    "id": "c36",
    "fid": "fmxtsw8am5lg",
-   "sec": "men"
+   "sec": "men",
+   "yo": 6
   },
   {
    "id": "cxfmxt33g612so",
@@ -971,7 +1013,8 @@
    "fid": "fmxt33g612so",
    "gender": "m",
    "auto": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 32
   },
   {
    "id": "cxfmxtq2qoh6lb",
@@ -995,7 +1038,9 @@
    "fid": "fmxtq2qoh6lb",
    "gender": "m",
    "auto": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 35,
+   "fut": 1
   },
   {
    "id": "cxfmxtq2qb514l",
@@ -1021,7 +1066,8 @@
    "auto": 1,
    "dv1": 1,
    "light": "disco",
-   "entWait": 2.5
+   "entWait": 2.5,
+   "yo": 6
   },
   {
    "nameEn": "Ban",
@@ -1069,7 +1115,8 @@
    "fid": "fmxvd6ej3oi",
    "gender": "f",
    "auto": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 8
   },
   {
    "id": "cxfmxvd6ebh1",
@@ -1144,7 +1191,8 @@
    "gender": "m",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 36
   },
   {
    "id": "cxfmy0us21ty9",
@@ -1169,7 +1217,8 @@
    "gender": "m",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 37
   },
   {
    "id": "cxfmy0us2783gn",
@@ -1194,7 +1243,8 @@
    "gender": "m",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 40
   },
   {
    "id": "cxfmy0us2iumf",
@@ -1219,7 +1269,8 @@
    "gender": "m",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 38
   },
   {
    "id": "cxfmy0us2gs1h8",
@@ -1244,7 +1295,8 @@
    "gender": "f",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 9
   },
   {
    "id": "cxfmy0us2to7jv",
@@ -1269,7 +1321,8 @@
    "gender": "m",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 41
   },
   {
    "id": "cxfmy0us3fe5wq",
@@ -1294,7 +1347,8 @@
    "gender": "m",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 39
   },
   {
    "id": "cxfmy0us2kx3eq",
@@ -1319,7 +1373,8 @@
    "gender": "f",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 10
   },
   {
    "id": "cxfmy0us29h6zd",
@@ -1344,7 +1399,8 @@
    "gender": "m",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 42
   },
   {
    "id": "cxfmy0us2n83d9",
@@ -1369,7 +1425,8 @@
    "gender": "m",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 52
   },
   {
    "id": "cxfmy0us3k86ck",
@@ -1394,7 +1451,8 @@
    "gender": "m",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 44
   },
   {
    "id": "cxfmy0us2pc2st",
@@ -1419,7 +1477,8 @@
    "gender": "f",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 13
   },
   {
    "id": "cxfmy0us3b06x6",
@@ -1444,7 +1503,8 @@
    "gender": "m",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 45
   },
   {
    "id": "cxfmy0us2xfmx",
@@ -1469,7 +1529,8 @@
    "gender": "m",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 49
   },
   {
    "id": "cxfmy0us3v029n",
@@ -1494,7 +1555,8 @@
    "gender": "f",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 12
   },
   {
    "id": "cxfmy0us2vf6fb",
@@ -1519,7 +1581,8 @@
    "gender": "m",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 46
   },
   {
    "id": "cxfmy0us3yz4o2",
@@ -1544,7 +1607,8 @@
    "gender": "m",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 53
   },
   {
    "id": "cxfmy0us34058",
@@ -1569,7 +1633,8 @@
    "gender": "m",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 47
   },
   {
    "id": "cxfmy0us3934vw",
@@ -1594,7 +1659,8 @@
    "gender": "f",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 11
   },
   {
    "id": "cxfmy0us3t17fk",
@@ -1619,7 +1685,8 @@
    "gender": "m",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 50
   },
   {
    "id": "cxfmy0us43n7eh",
@@ -1644,7 +1711,8 @@
    "gender": "m",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 43
   },
   {
    "id": "cxfmy0us324711",
@@ -1669,7 +1737,8 @@
    "gender": "m",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 48
   },
   {
    "id": "cxfmy0us3wz1iu",
@@ -1694,7 +1763,8 @@
    "gender": "m",
    "auto": 1,
    "fut": 1,
-   "dv1": 1
+   "dv1": 1,
+   "yo": 51
   }
  ]
 }
