@@ -1797,6 +1797,7 @@
    "ms": {
     "cheap": "cmxt75ydp8of"
    },
+   "noGrab": true,
    "model": "yakiko.glb"
   },
   {
