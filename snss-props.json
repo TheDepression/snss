@@ -315,56 +315,6 @@
    },
    "hand": "R",
    "holder": "",
-   "id": "prmy78ogmf1",
-   "key": "prop:pmy78ogm61",
-   "kind": "item",
-   "name": "Brass Knuckles",
-   "path": "props/brass-knuckles-pmy78ogm61.snprop",
-   "rot": [
-    0,
-    0,
-    0
-   ],
-   "size": 120,
-   "src": "Meshy_AI_Brass_Knuckles_20261205_texture.glb",
-   "timing": {}
-  },
-  {
-   "grip": {
-    "rx": -30,
-    "ry": -35,
-    "rz": 10,
-    "x": 0.01,
-    "y": 0.24,
-    "z": 0.085
-   },
-   "hand": "B",
-   "holder": "fmxt33gct437",
-   "id": "prmy78ognf2",
-   "key": "prop:pmy78ognc2",
-   "kind": "item",
-   "name": "ArmSlingCast",
-   "path": "props/armslingcast-pmy78ognc2.snprop",
-   "rot": [
-    0,
-    0,
-    0
-   ],
-   "size": 69,
-   "src": "Meshy_AI_ArmSlingCast_20261228_image-to-3d-texture.glb",
-   "timing": {}
-  },
-  {
-   "grip": {
-    "rx": 90,
-    "ry": 0,
-    "rz": 0,
-    "x": -0.08,
-    "y": -0.02,
-    "z": 0
-   },
-   "hand": "R",
-   "holder": "",
    "id": "prmy78ogo53",
    "key": "prop:pmy78ogo53",
    "kind": "item",
