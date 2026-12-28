@@ -1208,11 +1208,16 @@
     "name": "Grover Tamer",
     "type": "hold",
     "combo": [
-     "X"
+     "U",
+     "G"
     ],
     "req": 40,
-    "pass": 75,
-    "holdT": 15
+    "pass": 50,
+    "holdT": 15,
+    "rel": 80
+   },
+   "ms": {
+    "finisher": "cmy71ry2y0td"
    },
    "model": "herman.glb"
   },
@@ -3009,6 +3014,32 @@
     "spS": 3.3,
     "blP": 3.4,
     "blE": 1.7
+   },
+   "ms": {
+    "pose1": "cmxt78l0aak2",
+    "pose2": "cmxt78l0aak2",
+    "pose3": "cmxt78l0aak2",
+    "pose4": "cmxt78l0aak2",
+    "dance": "cmxt78l0aak2",
+    "poseTop": "cmxt78l0aak2",
+    "idle": "cmxt7x057xx0",
+    "walk": "cmxsyp1efgwx",
+    "punch": "cmxt78lfifrd",
+    "kick": "cmxt78lfifrd"
+   },
+   "cut": {
+    "punch": [
+     0,
+     0.32
+    ],
+    "kickS": [
+     0,
+     0.3
+    ],
+    "kick": [
+     0,
+     0.28
+    ]
    },
    "model": "t-rex.glb"
   },

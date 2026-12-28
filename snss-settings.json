@@ -41,7 +41,7 @@
  },
  "master": 1,
  "match": {
-  "cpu": "5",
+  "cpu": "7.5",
   "falls": "3",
   "type": "normal"
  },
