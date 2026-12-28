@@ -1764,6 +1764,806 @@
     "anNC"
    ],
    "who": null
+  },
+  {
+   "id": "snmy7mvbxu0",
+   "name": "IntronameBan",
+   "path": "sounds/intronameban-bxu0.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbxw1",
+   "name": "IntronamePauly",
+   "path": "sounds/intronamepauly-bxw1.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbxx2",
+   "name": "IntronameDemon",
+   "path": "sounds/intronamedemon-bxx2.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbxx3",
+   "name": "IntronameDaiki",
+   "path": "sounds/intronamedaiki-bxx3.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbxy4",
+   "name": "IntronameTom",
+   "path": "sounds/intronametom-bxy4.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbxz5",
+   "name": "IntronameQueen",
+   "path": "sounds/intronamequeen-bxz5.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbxz6",
+   "name": "Drbear1",
+   "path": "sounds/drbear1-bxz6.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvby07",
+   "name": "IntronameCraig",
+   "path": "sounds/intronamecraig-by07.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvby18",
+   "name": "Satoshi1",
+   "path": "sounds/satoshi1-by18.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvby19",
+   "name": "IntronamePalace",
+   "path": "sounds/intronamepalace-by19.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvby210",
+   "name": "IntronameDok",
+   "path": "sounds/intronamedok-y210.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvby211",
+   "name": "IntronameCylinderra",
+   "path": "sounds/intronamecylinderra-y211.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvby312",
+   "name": "IntronameBumpy",
+   "path": "sounds/intronamebumpy-y312.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvby413",
+   "name": "IntronameBrad",
+   "path": "sounds/intronamebrad-y413.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvby414",
+   "name": "Truck",
+   "path": "sounds/truck-y414.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvby515",
+   "name": "IntronameNoGood",
+   "path": "sounds/intronamenogood-y515.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvby516",
+   "name": "IntronameQlip",
+   "path": "sounds/intronameqlip-y516.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvby617",
+   "name": "IntronameGreg",
+   "path": "sounds/intronamegreg-y617.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvby618",
+   "name": "IntronameChuck",
+   "path": "sounds/intronamechuck-y618.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvby719",
+   "name": "IntronameDirt2",
+   "path": "sounds/intronamedirt2-y719.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvby720",
+   "name": "IntronameDirt",
+   "path": "sounds/intronamedirt-y720.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvby821",
+   "name": "IntronameBilly",
+   "path": "sounds/intronamebilly-y821.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvby822",
+   "name": "IntronameDrAwesome",
+   "path": "sounds/intronamedrawesome-y822.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvby923",
+   "name": "IntronameRobert",
+   "path": "sounds/intronamerobert-y923.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvby924",
+   "name": "IntronameMrsH",
+   "path": "sounds/intronamemrsh-y924.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbya25",
+   "name": "IntronameBlue",
+   "path": "sounds/intronameblue-ya25.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbya26",
+   "name": "IntronameGorilla",
+   "path": "sounds/intronamegorilla-ya26.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyb27",
+   "name": "IntronameSimon",
+   "path": "sounds/intronamesimon-yb27.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyb28",
+   "name": "IntronameGus",
+   "path": "sounds/intronamegus-yb28.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyc29",
+   "name": "IntronameJelinda",
+   "path": "sounds/intronamejelinda-yc29.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyd30",
+   "name": "IntronameBurt",
+   "path": "sounds/intronameburt-yd30.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyd31",
+   "name": "IntronameTheAlfred",
+   "path": "sounds/intronamethealfred-yd31.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbye32",
+   "name": "IntronameAlSayid",
+   "path": "sounds/intronamealsayid-ye32.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbye33",
+   "name": "IntronameRawr",
+   "path": "sounds/intronamerawr-ye33.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyf34",
+   "name": "IntronameChuck2",
+   "path": "sounds/intronamechuck2-yf34.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyf35",
+   "name": "IntronamePatty",
+   "path": "sounds/intronamepatty-yf35.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyg36",
+   "name": "IntronameSmiley",
+   "path": "sounds/intronamesmiley-yg36.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyg37",
+   "name": "IntronameJerisa",
+   "path": "sounds/intronamejerisa-yg37.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyh38",
+   "name": "IntronameSatomi",
+   "path": "sounds/intronamesatomi-yh38.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyh39",
+   "name": "IntronameDarkBully",
+   "path": "sounds/intronamedarkbully-yh39.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyi40",
+   "name": "IntronameHaruto",
+   "path": "sounds/intronameharuto-yi40.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyi41",
+   "name": "IntronameHoward",
+   "path": "sounds/intronamehoward-yi41.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyj42",
+   "name": "IntronameHoward2",
+   "path": "sounds/intronamehoward2-yj42.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyj43",
+   "name": "IntronamePig",
+   "path": "sounds/intronamepig-yj43.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyk44",
+   "name": "IntronameMasterF",
+   "path": "sounds/intronamemasterf-yk44.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyk45",
+   "name": "IntronameDan",
+   "path": "sounds/intronamedan-yk45.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyl46",
+   "name": "IntronameTRex",
+   "path": "sounds/intronametrex-yl46.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyl47",
+   "name": "IntronameChad",
+   "path": "sounds/intronamechad-yl47.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbym48",
+   "name": "IntronameMummy",
+   "path": "sounds/intronamemummy-ym48.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbym49",
+   "name": "IntronameFarmer",
+   "path": "sounds/intronamefarmer-ym49.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyn50",
+   "name": "IntronameAlex",
+   "path": "sounds/intronamealex-yn50.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyn51",
+   "name": "IntronameViper",
+   "path": "sounds/intronameviper-yn51.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyn52",
+   "name": "IntronameShave",
+   "path": "sounds/intronameshave-yn52.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyo53",
+   "name": "IntronameApple",
+   "path": "sounds/intronameapple-yo53.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyo54",
+   "name": "IntronameNurseVax",
+   "path": "sounds/intronamenursevax-yo54.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyp55",
+   "name": "IntronameBigM",
+   "path": "sounds/intronamebigm-yp55.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyq56",
+   "name": "IntronameCheddar",
+   "path": "sounds/intronamecheddar-yq56.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyr57",
+   "name": "IntronameBigD",
+   "path": "sounds/intronamebigd-yr57.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbys58",
+   "name": "IntronamePumpkin",
+   "path": "sounds/intronamepumpkin-ys58.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbys59",
+   "name": "IntronameBroccoli",
+   "path": "sounds/intronamebroccoli-ys59.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyt60",
+   "name": "IntronameRick",
+   "path": "sounds/intronamerick-yt60.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyu61",
+   "name": "IntronameFrigid",
+   "path": "sounds/intronamefrigid-yu61.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyu62",
+   "name": "IntronameAlbert",
+   "path": "sounds/intronamealbert-yu62.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyv63",
+   "name": "IntronameDrBear",
+   "path": "sounds/intronamedrbear-yv63.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyw64",
+   "name": "IntronameTiger",
+   "path": "sounds/intronametiger-yw64.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyw65",
+   "name": "IntronamePrince",
+   "path": "sounds/intronameprince-yw65.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyx66",
+   "name": "IntronameHerman",
+   "path": "sounds/intronameherman-yx66.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyx67",
+   "name": "IntronameRonnie",
+   "path": "sounds/intronameronnie-yx67.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyy68",
+   "name": "IntronameBadBad",
+   "path": "sounds/intronamebadbad-yy68.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyy69",
+   "name": "IntronameZeus",
+   "path": "sounds/intronamezeus-yy69.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyz70",
+   "name": "IntronameKeiko",
+   "path": "sounds/intronamekeiko-yz70.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbyz71",
+   "name": "IntronameYakiko",
+   "path": "sounds/intronameyakiko-yz71.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbz072",
+   "name": "IntronameSatoko",
+   "path": "sounds/intronamesatoko-z072.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbz073",
+   "name": "IntronameSatonosuke",
+   "path": "sounds/intronamesatonosuke-z073.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbz174",
+   "name": "IntronameSatomaru",
+   "path": "sounds/intronamesatomaru-z174.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbz175",
+   "name": "IntronameSatoshi",
+   "path": "sounds/intronamesatoshi-z175.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbz276",
+   "name": "IntronameBroccoli2",
+   "path": "sounds/intronamebroccoli2-z276.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mvbz277",
+   "name": "IntronameSatomi2",
+   "path": "sounds/intronamesatomi2-z277.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mzz460",
+   "name": "Introname911",
+   "path": "sounds/introname911-z460.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7mzz481",
+   "name": "IntronameAPuppet",
+   "path": "sounds/intronameapuppet-z481.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
   }
  ],
  "moves": {}
