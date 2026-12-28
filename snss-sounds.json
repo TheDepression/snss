@@ -1672,6 +1672,98 @@
    "who": null,
    "song": 1,
    "url": "https://raw.githubusercontent.com/TheDepression/Sounds/main/snss/farmerjoetheme.mp3"
+  },
+  {
+   "id": "snmy7hprit0",
+   "name": "ElevenLabs_2026-12-28T12_44_14_Nasal man _ivc_s50_sim75_v4",
+   "path": "sounds/elevenlabs-2026-12-28t12-44-14-nasal-man-ivc-s50-sim75-v4-rit0.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [
+    "anWN"
+   ],
+   "who": null
+  },
+  {
+   "id": "snmy7hpriv1",
+   "name": "ElevenLabs_2026-12-28T12_35_30_Nasal man _ivc_s50_sim75_v4",
+   "path": "sounds/elevenlabs-2026-12-28t12-35-30-nasal-man-ivc-s50-sim75-v4-riv1.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [
+    "anFH"
+   ],
+   "who": null
+  },
+  {
+   "id": "snmy7hpriw2",
+   "name": "ElevenLabs_2026-12-28T12_39_18_Nasal man _ivc_s50_sim75_v4",
+   "path": "sounds/elevenlabs-2026-12-28t12-39-18-nasal-man-ivc-s50-sim75-v4-riw2.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [
+    "anNH"
+   ],
+   "who": null
+  },
+  {
+   "id": "snmy7hprix3",
+   "name": "ElevenLabs_2026-12-28T12_45_04_Nasal man _ivc_s50_sim75_v4",
+   "path": "sounds/elevenlabs-2026-12-28t12-45-04-nasal-man-ivc-s50-sim75-v4-rix3.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [
+    "anWS"
+   ],
+   "who": null
+  },
+  {
+   "id": "snmy7hpriy4",
+   "name": "ElevenLabs_2026-12-28T12_42_00_Nasal man _ivc_s50_sim75_v4",
+   "path": "sounds/elevenlabs-2026-12-28t12-42-00-nasal-man-ivc-s50-sim75-v4-riy4.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7hpriz5",
+   "name": "ElevenLabs_2026-12-28T12_32_03_Nasal man _ivc_s50_sim75_v4",
+   "path": "sounds/elevenlabs-2026-12-28t12-32-03-nasal-man-ivc-s50-sim75-v4-riz5.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [
+    "anFC"
+   ],
+   "who": null
+  },
+  {
+   "id": "snmy7hprj06",
+   "name": "ElevenLabs_2026-12-28T12_43_02_Nasal man _ivc_s50_sim75_v4",
+   "path": "sounds/elevenlabs-2026-12-28t12-43-02-nasal-man-ivc-s50-sim75-v4-rj06.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy7hprj17",
+   "name": "ElevenLabs_2026-12-28T12_38_36_Nasal man _ivc_s50_sim75_v4",
+   "path": "sounds/elevenlabs-2026-12-28t12-38-36-nasal-man-ivc-s50-sim75-v4-rj17.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [
+    "anNC"
+   ],
+   "who": null
   }
  ],
  "moves": {}

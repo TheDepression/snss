@@ -29,6 +29,7 @@
   "mgTrip": "t",
   "pace": 0.9,
   "pickDz": 1,
+  "raTxt": false,
   "refStart": true,
   "run": 1.5,
   "runAnim": 1,
@@ -41,7 +42,7 @@
  },
  "master": 1,
  "match": {
-  "cpu": "7.5",
+  "cpu": "5",
   "falls": "3",
   "type": "normal"
  },
