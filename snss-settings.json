@@ -7,6 +7,7 @@
   "blend": 0.3,
   "blendMove": 0.6,
   "c2Mix": 1,
+  "c3Mix": 1,
   "climbLift": 1,
   "cmb": {
    "keys": [
@@ -47,7 +48,8 @@
   "tapHelp": 1,
   "tips": false,
   "tough": 1,
-  "walk": 0.75
+  "walk": 0.75,
+  "x5Mix": 1
  },
  "master": 1,
  "match": {

@@ -2,13 +2,14 @@
  "snssExtras": 1,
  "files": [
   {
-   "ext": "heic",
-   "id": "xmy8utpu910",
+   "ext": "jpg",
+   "id": "xmy8xbihfs",
    "name": "rabbithybridsmall_still 3",
    "note": "",
-   "path": "extras/rabbithybridsmall-still-3-xmy8utpu910.heic",
-   "size": 88604,
-   "type": "image/heic",
+   "path": "extras/rabbithybridsmall-still-3-xmy8xbihfs.jpg",
+   "size": 106396,
+   "sm": 1,
+   "type": "image/jpeg",
    "use": ""
   },
   {
@@ -116,13 +117,14 @@
    "use": "montage"
   },
   {
-   "ext": "heic",
-   "id": "xmy8utpqt1",
+   "ext": "jpg",
+   "id": "xmy8xbihys",
    "name": "rabbithybridsmall_still",
    "note": "",
-   "path": "extras/rabbithybridsmall-still-xmy8utpqt1.heic",
-   "size": 118522,
-   "type": "image/heic",
+   "path": "extras/rabbithybridsmall-still-xmy8xbihys.jpg",
+   "size": 136356,
+   "sm": 1,
+   "type": "image/jpeg",
    "use": ""
   },
   {
@@ -148,38 +150,41 @@
    "size": 2124232,
    "sm": 1,
    "type": "video/quicktime",
-   "use": ""
+   "use": "gortrash"
   },
   {
-   "ext": "heic",
-   "id": "xmy8ujnca0",
+   "ext": "jpg",
+   "id": "xmy8xbiibs",
    "name": "rabbithybridsmall_still 2",
    "note": "Dr bear publicly releases an old photo of his surgical work on Satoko at his underground clinic -    To rant Craig before a match. ",
-   "path": "extras/rabbithybridsmall-still-2-xmy8ujnca0.heic",
-   "size": 104230,
-   "type": "image/heic",
-   "use": ""
+   "path": "extras/rabbithybridsmall-still-2-xmy8xbiibs.jpg",
+   "size": 116160,
+   "sm": 1,
+   "type": "image/jpeg",
+   "use": "bearphoto"
   },
   {
-   "ext": "heic",
-   "id": "xmy8u9vvh0",
+   "ext": "jpg",
+   "id": "xmy8xbiils",
    "name": "rabbithybridsmall_still",
    "note": "A pic of a fan from SNSS audience - looking at himself in the mirror in dr bears underground clinic, shocked to see he is a rabbit hybrid.  Dr bear and nurse Vaxxina look on.    Photo captured by paparazzi spy.   Funny enough, Satonosuke does not provide any meaningful punishment.  A “warning” only.  ",
-   "path": "extras/rabbithybridsmall-still-xmy8u9vvh0.heic",
-   "size": 118522,
-   "type": "image/heic",
-   "use": ""
+   "path": "extras/rabbithybridsmall-still-xmy8xbiils.jpg",
+   "size": 136356,
+   "sm": 1,
+   "type": "image/jpeg",
+   "use": "fanrabbit"
   },
   {
    "ext": "mp4",
    "id": "xmy8udqe8s",
+   "mute": 1,
    "name": "Demon trouble ",
    "note": "Short clip of demon man attacking a fan before a match (he has a short temper).  Hopefully the audio can be removed from it.     He gets himself suspended 4 months.    Even if player controlled, it happens anyway - at a random event match during year 3,4 or 5 once.  (Fifty percent chance).   The match never starts.  This breaking news runs instead.   And provides the clip of the attack. ",
    "path": "extras/demon-trouble-xmy8udqe8s.mp4",
    "size": 1492426,
    "sm": 1,
    "type": "video/mp4",
-   "use": ""
+   "use": "demonfan"
   },
   {
    "ext": "jpg",
@@ -189,7 +194,7 @@
    "path": "extras/img-1081-xmy8s21gl0.jpg",
    "size": 101162,
    "type": "image/jpeg",
-   "use": ""
+   "use": "m:theyre-getting-married"
   },
   {
    "ext": "mov",
@@ -200,7 +205,7 @@
    "size": 22194414,
    "sm": 1,
    "type": "video/quicktime",
-   "use": ""
+   "use": "craigsong"
   },
   {
    "ext": "jpg",
@@ -210,7 +215,7 @@
    "path": "extras/img-1082-xmy8r51ad0.jpg",
    "size": 100077,
    "type": "image/jpeg",
-   "use": ""
+   "use": "craigtoko"
   },
   {
    "ext": "jpg",
@@ -220,7 +225,7 @@
    "path": "extras/img-1093-xmy8qq6e30.jpg",
    "size": 72495,
    "type": "image/jpeg",
-   "use": ""
+   "use": "yaksing"
   },
   {
    "ext": "jpg",
@@ -230,7 +235,7 @@
    "path": "extras/img-1083-xmy8qnji20.jpg",
    "size": 84996,
    "type": "image/jpeg",
-   "use": ""
+   "use": "howdisco"
   },
   {
    "ext": "jpg",
@@ -240,7 +245,7 @@
    "path": "extras/img-1096-xmy8qe01f0.jpg",
    "size": 62380,
    "type": "image/jpeg",
-   "use": ""
+   "use": "washing"
   },
   {
    "cut": [
@@ -801,7 +806,7 @@
    "size": 291609,
    "sm": 1,
    "type": "image/jpeg",
-   "use": ""
+   "use": "backdrop"
   },
   {
    "ext": "png",
