@@ -29,6 +29,11 @@
   "mgTrip": "t",
   "pace": 0.9,
   "pickDz": 1,
+  "raP": {
+   "d": "snip05",
+   "en": "From parts unknown…",
+   "jp": "出身地は不明…"
+  },
   "raTxt": false,
   "refStart": true,
   "run": 1.5,

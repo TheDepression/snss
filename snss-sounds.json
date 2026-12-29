@@ -2578,6 +2578,306 @@
    "vol": 1,
    "ev": [],
    "who": null
+  },
+  {
+   "id": "snip01",
+   "name": "Intro: Tokyo Jungle",
+   "path": "sounds/intro-tokyo-jungle-ip01.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 0.94,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip02",
+   "name": "Intro: Japan",
+   "path": "sounds/intro-japan-ip02.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1.1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip03",
+   "name": "Intro: Hirakata",
+   "path": "sounds/intro-hirakata-ip03.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1.01,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip04",
+   "name": "Intro: Ikoma",
+   "path": "sounds/intro-ikoma-ip04.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1.54,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip05",
+   "name": "Intro: parts unknown",
+   "path": "sounds/intro-parts-unknown-ip05.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 2.24,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip06",
+   "name": "Intro: Los Angeles",
+   "path": "sounds/intro-los-angeles-ip06.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 0.99,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip07",
+   "name": "Intro: Florida",
+   "path": "sounds/intro-florida-ip07.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1.14,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip08",
+   "name": "Intro: microwave",
+   "path": "sounds/intro-microwave-ip08.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1.08,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip09",
+   "name": "Intro: da hood",
+   "path": "sounds/intro-da-hood-ip09.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1.77,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip10",
+   "name": "Intro: HeartHeart",
+   "path": "sounds/intro-heartheart-ip10.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1.01,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip11",
+   "name": "Intro: Chicago",
+   "path": "sounds/intro-chicago-ip11.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1.26,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip12",
+   "name": "Intro: Antarctica",
+   "path": "sounds/intro-antarctica-ip12.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1.02,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip13",
+   "name": "Intro: ancient Europe",
+   "path": "sounds/intro-ancient-europe-ip13.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1.66,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip14",
+   "name": "Intro: London",
+   "path": "sounds/intro-london-ip14.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 0.96,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip15",
+   "name": "Intro: Side-Earth",
+   "path": "sounds/intro-side-earth-ip15.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 0.94,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip16",
+   "name": "Intro: Texas",
+   "path": "sounds/intro-texas-ip16.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1.2,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip17",
+   "name": "Intro: Tasmania",
+   "path": "sounds/intro-tasmania-ip17.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 2.6,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip18",
+   "name": "Intro: Ancient Egypt",
+   "path": "sounds/intro-ancient-egypt-ip18.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1.51,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip19",
+   "name": "Intro: the OWNER",
+   "path": "sounds/intro-the-owner-ip19.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 0.93,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip20",
+   "name": "Intro: Hakodate",
+   "path": "sounds/intro-hakodate-ip20.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1.01,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip21",
+   "name": "Intro: South Osaka",
+   "path": "sounds/intro-south-osaka-ip21.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1.03,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip22",
+   "name": "Intro: DEEP forest",
+   "path": "sounds/intro-deep-forest-ip22.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1.01,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip23",
+   "name": "Intro: DARK SIDE",
+   "path": "sounds/intro-dark-side-ip23.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1.58,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip24",
+   "name": "Intro: Europe",
+   "path": "sounds/intro-europe-ip24.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 0.75,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip25",
+   "name": "Intro: Middle East",
+   "path": "sounds/intro-middle-east-ip25.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip26",
+   "name": "Intro: Asia",
+   "path": "sounds/intro-asia-ip26.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 2.5,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip27",
+   "name": "Intro: Cuba",
+   "path": "sounds/intro-cuba-ip27.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1.01,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip28",
+   "name": "Intro: Africa",
+   "path": "sounds/intro-africa-ip28.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1.09,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip29",
+   "name": "Intro: the Americas",
+   "path": "sounds/intro-the-americas-ip29.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 0.98,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip30",
+   "name": "Intro: Planet Q",
+   "path": "sounds/intro-planet-q-ip30.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 2.36,
+   "ev": [],
+   "who": null
   }
  ],
  "moves": {}
