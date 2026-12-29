@@ -87,7 +87,8 @@
    "gen_eye": "gen_eyeV",
    "gen_toe": "gen_toeV",
    "gen_ear": "gen_earV",
-   "gen_crabL": "gen_crabLV"
+   "gen_crabL": "gen_crabLV",
+   "gen_dna": "gen_dnaV"
   },
   "pairPos": {
    "cmxt78me3gar>cmxt78ler89r": {
@@ -2919,7 +2920,7 @@
     "special6": "gen_back",
     "special7": "gen_ankle",
     "special8": "gen_buster",
-    "cheap": "gen_eye",
+    "cheap": "gen_dna",
     "finisher": "gen_scis"
    },
    "cmb": {
@@ -2936,6 +2937,19 @@
      "cx_high_m",
      "cx_round"
     ]
+   },
+   "cheap": {
+    "on": true,
+    "combo": [
+     "D",
+     "P"
+    ],
+    "name": "Rabbit DNA",
+    "prop": {
+     "id": "prmy78ogib0",
+     "a": 11,
+     "b": 44
+    }
    },
    "model": "vaxxina-clean.glb"
   },
@@ -2998,7 +3012,7 @@
     "special6": "gen_scis",
     "special7": "gen_ankle",
     "special8": "cmxt78l0d8ho",
-    "cheap": "gen_eye",
+    "cheap": "gen_dna",
     "finisher": "gen_drag"
    },
    "cmb": {
@@ -3015,6 +3029,19 @@
      "cx_palm_m",
      "cx_backk"
     ]
+   },
+   "cheap": {
+    "on": true,
+    "combo": [
+     "D",
+     "P"
+    ],
+    "name": "Rabbit DNA",
+    "prop": {
+     "id": "prmy78ogib0",
+     "a": 11,
+     "b": 44
+    }
    },
    "model": "vaxxina-goth.glb"
   },
@@ -3077,7 +3104,7 @@
     "special6": "gen_ankle",
     "special7": "gen_scis",
     "special8": "gen_buster",
-    "cheap": "gen_ear",
+    "cheap": "gen_dna",
     "finisher": "gen_sweep"
    },
    "cmb": {
@@ -3094,6 +3121,19 @@
      "cx_front_m",
      "gen_sweep"
     ]
+   },
+   "cheap": {
+    "on": true,
+    "combo": [
+     "D",
+     "P"
+    ],
+    "name": "Rabbit DNA",
+    "prop": {
+     "id": "prmy78ogib0",
+     "a": 11,
+     "b": 44
+    }
    },
    "model": "vaxxina-friendly.glb"
   },
@@ -3166,7 +3206,7 @@
     "special6": "gen_scis",
     "special7": "gen_ankle",
     "special8": "gen_buster",
-    "cheap": "gen_toe",
+    "cheap": "gen_dna",
     "finisher": "gen_sweep"
    },
    "cmb": {
@@ -3183,6 +3223,19 @@
      "cx_elbow_m",
      "cx_knee"
     ]
+   },
+   "cheap": {
+    "on": true,
+    "combo": [
+     "D",
+     "P"
+    ],
+    "name": "Rabbit DNA",
+    "prop": {
+     "id": "prmy78ogib0",
+     "a": 11,
+     "b": 44
+    }
    },
    "model": "nurse-vaxxina.glb"
   },
@@ -3665,7 +3718,7 @@
     "special6": "gen_suplex",
     "special7": "cmxsyp1bpnzd",
     "special8": "cmxt78me3gar",
-    "cheap": "gen_toe",
+    "cheap": "gen_dna",
     "finisher": "gen_back"
    },
    "cmb": {
@@ -3682,6 +3735,19 @@
      "cx_bodyL_m",
      "gen_buster"
     ]
+   },
+   "cheap": {
+    "on": true,
+    "combo": [
+     "D",
+     "P"
+    ],
+    "name": "Rabbit DNA",
+    "prop": {
+     "id": "prmy78ogib0",
+     "a": 11,
+     "b": 44
+    }
    },
    "model": "dr-bear.glb"
   },
@@ -3741,7 +3807,7 @@
     "special6": "cmxt78l0d8ho",
     "special7": "gen_bomb",
     "special8": "cmxt78me3gar",
-    "cheap": "gen_eye",
+    "cheap": "gen_dna",
     "finisher": "gen_buster"
    },
    "cmb": {
@@ -3758,6 +3824,19 @@
      "cx_bodyL_m",
      "gen_buster"
     ]
+   },
+   "cheap": {
+    "on": true,
+    "combo": [
+     "D",
+     "P"
+    ],
+    "name": "Rabbit DNA",
+    "prop": {
+     "id": "prmy78ogib0",
+     "a": 11,
+     "b": 44
+    }
    },
    "model": "dr-bear-classic.glb"
   },
@@ -3817,7 +3896,7 @@
     "special6": "gen_bomb",
     "special7": "cmxt78l0d8ho",
     "special8": "gen_sweep",
-    "cheap": "gen_ear",
+    "cheap": "gen_dna",
     "finisher": "gen_buster"
    },
    "cmb": {
@@ -3834,6 +3913,19 @@
      "cx_bodyL_m",
      "gen_buster"
     ]
+   },
+   "cheap": {
+    "on": true,
+    "combo": [
+     "D",
+     "P"
+    ],
+    "name": "Rabbit DNA",
+    "prop": {
+     "id": "prmy78ogib0",
+     "a": 11,
+     "b": 44
+    }
    },
    "model": "dr-bear-cute.glb"
   },

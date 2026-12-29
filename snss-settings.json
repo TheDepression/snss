@@ -19,6 +19,7 @@
    "on": false
   },
   "dmg": 1,
+  "dnMix": 1,
   "entAnim": 1,
   "entSpd": 1,
   "entr": true,

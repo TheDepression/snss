@@ -292,7 +292,7 @@
    "holder": "",
    "id": "prmy78ogib0",
    "key": "prop:pmy78ogia0",
-   "kind": "stage",
+   "kind": "item",
    "name": "Blue Syringe",
    "path": "props/blue-syringe-pmy78ogia0.snprop",
    "rot": [
@@ -300,7 +300,7 @@
     0,
     0
    ],
-   "size": 120,
+   "size": 30,
    "src": "Meshy_AI_Blue_Syringe_20261019_texture.glb",
    "timing": {}
   },
@@ -350,7 +350,7 @@
     0,
     0
    ],
-   "size": 120,
+   "size": 36,
    "src": "Meshy_AI_Rusty_Syringe_20260919_texture.glb",
    "timing": {}
   },
