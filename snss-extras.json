@@ -2,6 +2,16 @@
  "snssExtras": 1,
  "files": [
   {
+   "ext": "mov",
+   "id": "xmy91b0310",
+   "name": "Svb (compressed by happyscribe.com)",
+   "note": "Satomaru vs broccoli tribute music video",
+   "path": "extras/svb-compressed-by-happyscribe-com-xmy91b0310.mov",
+   "size": 4494984,
+   "type": "video/quicktime",
+   "use": ""
+  },
+  {
    "ext": "mp4",
    "id": "xmy8y8n1e0",
    "name": "rabbithybridsmall (compressed by happyscribe.com)",
@@ -776,21 +786,6 @@
    "sm": 1,
    "type": "video/mp4",
    "use": "montage"
-  },
-  {
-   "cut": [
-    3.95,
-    7.35
-   ],
-   "ext": "mp4",
-   "id": "xmy8ijw1as",
-   "name": "Hailuo_Video_The Armored wrestler sees a ha_496809110982496264",
-   "note": "",
-   "path": "extras/hailuo-video-the-armored-wrestler-sees-a-ha-496809110982496264-xmy8ijw1as.mp4",
-   "size": 3127214,
-   "sm": 1,
-   "type": "video/mp4",
-   "use": ""
   },
   {
    "ext": "jpg",
