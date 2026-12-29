@@ -1,0 +1,55 @@
+{
+ "snssExtras": 1,
+ "files": [
+  {
+   "ext": "png",
+   "id": "xmy80sz531",
+   "name": "bigger platform",
+   "note": "",
+   "path": "extras/bigger-platform-xmy80sz531.png",
+   "size": 2741189,
+   "type": "image/png",
+   "use": ""
+  },
+  {
+   "ext": "png",
+   "id": "xmy80sz420",
+   "name": "the curtain",
+   "note": "",
+   "path": "extras/the-curtain-xmy80sz420.png",
+   "size": 1110539,
+   "type": "image/png",
+   "use": ""
+  },
+  {
+   "ext": "png",
+   "id": "xmy80rgvc0",
+   "name": "zeussickgood",
+   "note": "News of Zeus with food poisoning ",
+   "path": "extras/zeussickgood-xmy80rgvc0.png",
+   "size": 1962749,
+   "type": "image/png",
+   "use": ""
+  },
+  {
+   "ext": "jpg",
+   "id": "xmy80q6go1",
+   "name": "IMG_7015",
+   "note": "Pre fight - face off promo - backdrop",
+   "path": "extras/img-7015-xmy80q6go1.jpg",
+   "size": 909489,
+   "type": "image/jpeg",
+   "use": ""
+  },
+  {
+   "ext": "png",
+   "id": "xmy80q6gj0",
+   "name": "snssperfect",
+   "note": "",
+   "path": "extras/snssperfect-xmy80q6gj0.png",
+   "size": 1028362,
+   "type": "image/png",
+   "use": "logo"
+  }
+ ]
+}

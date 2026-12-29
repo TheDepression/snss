@@ -1728,7 +1728,9 @@
    "a": 0,
    "b": 0,
    "vol": 1,
-   "ev": [],
+   "ev": [
+    "anFV"
+   ],
    "who": null
   },
   {
@@ -1750,7 +1752,9 @@
    "a": 0,
    "b": 0,
    "vol": 1,
-   "ev": [],
+   "ev": [
+    "anNV"
+   ],
    "who": null
   },
   {
@@ -2559,6 +2563,16 @@
    "id": "snmy7mzz481",
    "name": "IntronameAPuppet",
    "path": "sounds/intronameapuppet-z481.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmy81rziv0",
+   "name": "IntronameTruck",
+   "path": "sounds/intronametruck-ziv0.mp3",
    "a": 0,
    "b": 0,
    "vol": 1,
