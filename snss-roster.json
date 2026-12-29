@@ -43,7 +43,7 @@
    "trainPush": "cmxt78kofy3e",
    "trainSquat": "cmxsvht6jgsh",
    "trainSit": "cmxsvzfmxj5p",
-   "special2": "cmxt7x0kjbh9",
+   "special2": "gen_belly",
    "special3": "cmxt7wylbprj",
    "special4": "cmxt78l0d8ho",
    "runAtk": "cmxt78kkhsnc",
@@ -68,7 +68,26 @@
    "cmxsyp1bpnzd": "cmxsyp1efehp",
    "cmxt78mpquhb": "cmxt78l3ee0p",
    "cmxt78mpquhb~vmy4rslsr": "cmxt78l3ee0p",
-   "cmy71ry2y0td": "cmxt78mdyzh7"
+   "cmy71ry2y0td": "cmxt78mdyzh7",
+   "gen_press": "gen_pressV",
+   "gen_belly": "gen_bellyV",
+   "gen_suplex": "gen_suplexV",
+   "gen_bomb": "gen_bombV",
+   "gen_sweep": "gen_sweepV",
+   "gen_crab": "gen_crabV",
+   "gen_crabU": "gen_crabUV",
+   "gen_crabD": "gen_crabDV",
+   "gen_slam": "gen_slamV",
+   "gen_drag": "gen_dragV",
+   "gen_dive": "gen_diveV",
+   "gen_buster": "gen_busterV",
+   "gen_back": "gen_backV",
+   "gen_ankle": "gen_ankleV",
+   "gen_scis": "gen_scisV",
+   "gen_eye": "gen_eyeV",
+   "gen_toe": "gen_toeV",
+   "gen_ear": "gen_earV",
+   "gen_crabL": "gen_crabLV"
   },
   "pairPos": {
    "cmxt78me3gar>cmxt78ler89r": {
@@ -1120,6 +1139,14 @@
     "en": "From the Tokyo Jungle…",
     "jp": "東京ジャングルから来ました…"
    },
+   "ms": {
+    "runDown": "gen_splash",
+    "special5": "gen_buster",
+    "special6": "gen_sweep",
+    "special7": "gen_back",
+    "special8": "gen_press",
+    "cheap": "gen_ear"
+   },
    "model": "gorilla-boss.glb"
   },
   {
@@ -1173,6 +1200,18 @@
     "d": "snip18",
     "en": "From Ancient Egypt…",
     "jp": "古代エジプトから来ました…"
+   },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_sweep",
+    "special3": "gen_bomb",
+    "special4": "gen_crab",
+    "runDown": "gen_splash",
+    "special5": "gen_back",
+    "special6": "gen_slam",
+    "special7": "gen_suplex",
+    "special8": "cmxsyp1bpnzd",
+    "cheap": "gen_toe"
    },
    "model": "mummy-power.glb"
   },
@@ -1232,7 +1271,13 @@
     "rel": 80
    },
    "ms": {
-    "finisher": "cmy71ry2y0td"
+    "finisher": "cmy71ry2y0td",
+    "runDown": "gen_splash",
+    "special5": "gen_suplex",
+    "special6": "gen_sweep",
+    "special7": "gen_slam",
+    "special8": "gen_buster",
+    "cheap": "gen_toe"
    },
    "ann": {
     "n": "snmy7mvbyx66",
@@ -1295,6 +1340,18 @@
     "en": "From Chicago, Illinois…",
     "jp": "イリノイ州シカゴから来ました…"
    },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_sweep",
+    "special3": "gen_drag",
+    "special4": "cmxt78l0d8ho",
+    "runDown": "gen_splash",
+    "special5": "gen_buster",
+    "special6": "gen_suplex",
+    "special7": "gen_crab",
+    "special8": "gen_bomb",
+    "cheap": "gen_toe"
+   },
    "model": "howard.glb"
   },
   {
@@ -1344,6 +1401,18 @@
     "d": "snip17",
     "en": "From Tasmania…",
     "jp": "タスマニアから来ました…"
+   },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_suplex",
+    "special3": "gen_slam",
+    "special4": "gen_crab",
+    "runDown": "gen_splash",
+    "special5": "gen_bomb",
+    "special6": "cmxsyp1bpnzd",
+    "special7": "gen_back",
+    "special8": "gen_sweep",
+    "cheap": "gen_ear"
    },
    "model": "demon-man.glb"
   },
@@ -1395,6 +1464,17 @@
     "en": "From Japan…",
     "jp": "日本から来ました…"
    },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_drag",
+    "special3": "gen_slam",
+    "special4": "gen_crab",
+    "special5": "cmxt78l0d8ho",
+    "special6": "gen_sweep",
+    "special7": "gen_buster",
+    "special8": "gen_ankle",
+    "cheap": "gen_toe"
+   },
    "model": "daiki-daikon.glb"
   },
   {
@@ -1444,6 +1524,17 @@
     "d": "snip03",
     "en": "From Hirakata, Japan…",
     "jp": "大阪府枚方市から来ました…"
+   },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_drag",
+    "special3": "gen_slam",
+    "special4": "gen_crab",
+    "special5": "gen_sweep",
+    "special6": "cmxt78l0d8ho",
+    "special7": "gen_ankle",
+    "special8": "gen_buster",
+    "cheap": "gen_toe"
    },
    "model": "satoko-robe.glb"
   },
@@ -1517,6 +1608,16 @@
     "en": "From the hood y’all,..",
     "jp": "フッドから来たぜ…"
    },
+   "ms": {
+    "special1": "gen_drag",
+    "special2": "gen_suplex",
+    "special3": "gen_bomb",
+    "special4": "gen_crab",
+    "special5": "gen_ankle",
+    "special6": "gen_scis",
+    "special7": "cmxsyp1bpnzd",
+    "special8": "gen_slam"
+   },
    "model": "big-mama.glb"
   },
   {
@@ -1568,6 +1669,18 @@
     "en": "From the depths of Antarctica…",
     "jp": "南極の奥地から来ました…"
    },
+   "ms": {
+    "special1": "gen_slam",
+    "special2": "gen_suplex",
+    "special3": "cmxt7wylbprj",
+    "special4": "cmxt78l0d8ho",
+    "runDown": "gen_splash",
+    "special5": "gen_back",
+    "special6": "cmxsyp1bpnzd",
+    "special7": "cmxt78me3gar",
+    "special8": "gen_press",
+    "cheap": "gen_ear"
+   },
    "model": "frigid-barricade.glb"
   },
   {
@@ -1617,6 +1730,14 @@
     "d": "snip09",
     "en": "From da hood y’all,..",
     "jp": "フッドから来たぜ…"
+   },
+   "ms": {
+    "runDown": "gen_splash",
+    "special5": "gen_back",
+    "special6": "gen_sweep",
+    "special7": "gen_suplex",
+    "special8": "gen_press",
+    "cheap": "gen_toe"
    },
    "model": "big-daddy.glb"
   },
@@ -1669,6 +1790,17 @@
     "en": "From Los Angeles, California…",
     "jp": "カリフォルニア州ロサンゼルスから来ました…"
    },
+   "ms": {
+    "special1": "gen_suplex",
+    "special2": "gen_sweep",
+    "special3": "gen_bomb",
+    "special4": "cmxt78l0d8ho",
+    "special5": "gen_crab",
+    "special6": "cmxt78me3gar",
+    "special7": "gen_back",
+    "special8": "gen_drag",
+    "cheap": "gen_eye"
+   },
    "model": "rick-heaven.glb"
   },
   {
@@ -1717,6 +1849,17 @@
     "d": "snip03",
     "en": "From Hirakata, Japan…",
     "jp": "大阪府枚方市から来ました…"
+   },
+   "ms": {
+    "special1": "gen_drag",
+    "special2": "gen_sweep",
+    "special3": "gen_suplex",
+    "special4": "gen_crab",
+    "special5": "cmxt78me3gar",
+    "special6": "gen_buster",
+    "special7": "gen_ankle",
+    "special8": "gen_scis",
+    "cheap": "gen_ear"
    },
    "model": "satoko-fight.glb"
   },
@@ -1769,6 +1912,17 @@
     "en": "From the DARK SIDE…",
     "jp": "ダークサイドから来ました…"
    },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_sweep",
+    "special3": "gen_slam",
+    "special4": "gen_drag",
+    "special5": "gen_buster",
+    "special6": "gen_crab",
+    "special7": "gen_scis",
+    "special8": "cmxt78l0d8ho",
+    "cheap": "gen_eye"
+   },
    "model": "dark-bully-knight.glb"
   },
   {
@@ -1819,6 +1973,18 @@
     "d": "snip29",
     "en": "From the Americas…",
     "jp": "アメリカ大陸から来ました…"
+   },
+   "ms": {
+    "special1": "gen_slam",
+    "special2": "gen_suplex",
+    "special3": "cmxt7wylbprj",
+    "special4": "cmxt78l0d8ho",
+    "runDown": "gen_splash",
+    "special5": "cmxsyp1bpnzd",
+    "special6": "gen_belly",
+    "special7": "cmxt78me3gar",
+    "special8": "gen_back",
+    "cheap": "gen_eye"
    },
    "model": "apple-johnson.glb"
   },
@@ -1881,7 +2047,14 @@
     "cd": 25
    },
    "ms": {
-    "cheap": "cmxt75ydp8of"
+    "cheap": "cmxt75ydp8of",
+    "special1": "cmxt78me3gar",
+    "special2": "gen_sweep",
+    "special3": "gen_drag",
+    "special4": "cmxt78l0d8ho",
+    "special5": "gen_crab",
+    "special6": "gen_ankle",
+    "special7": "gen_scis"
    },
    "noGrab": true,
    "ann": {
@@ -1948,6 +2121,17 @@
     "en": "From Hirakata, Japan…",
     "jp": "大阪府枚方市から来ました…"
    },
+   "ms": {
+    "special1": "cmxsyp1bpnzd",
+    "special2": "gen_sweep",
+    "special3": "gen_slam",
+    "special4": "gen_crab",
+    "special5": "cmxt78me3gar",
+    "special6": "gen_back",
+    "special7": "cmxt78l0d8ho",
+    "special8": "gen_buster",
+    "cheap": "gen_eye"
+   },
    "model": "satoshi.glb"
   },
   {
@@ -1999,6 +2183,17 @@
     "en": "From the Americas…",
     "jp": "アメリカ大陸から来ました…"
    },
+   "ms": {
+    "special1": "gen_drag",
+    "special2": "gen_sweep",
+    "special3": "gen_suplex",
+    "special4": "gen_crab",
+    "special5": "gen_scis",
+    "special6": "cmxt78me3gar",
+    "special7": "cmxt78l0d8ho",
+    "special8": "gen_buster",
+    "cheap": "gen_eye"
+   },
    "model": "ban-banana.glb"
   },
   {
@@ -2049,6 +2244,17 @@
     "en": "From Japan, and the OWNER of SNSS, please welcome…",
     "jp": "日本出身、そしてSNSSのオーナー！どうぞお迎えください…"
    },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_belly",
+    "special3": "gen_slam",
+    "special4": "cmxt78l0d8ho",
+    "special5": "gen_back",
+    "special6": "gen_drag",
+    "special7": "gen_suplex",
+    "special8": "cmxsyp1bpnzd",
+    "cheap": "gen_eye"
+   },
    "model": "satonosuke.glb"
   },
   {
@@ -2098,6 +2304,17 @@
     "d": "snip27",
     "en": "From Cuba…",
     "jp": "キューバから来ました…"
+   },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_suplex",
+    "special3": "gen_slam",
+    "special4": "gen_crab",
+    "special5": "gen_sweep",
+    "special6": "gen_buster",
+    "special7": "gen_bomb",
+    "special8": "gen_drag",
+    "cheap": "gen_eye"
    },
    "model": "viper-hyper.glb"
   },
@@ -2150,6 +2367,17 @@
     "en": "From London, England…",
     "jp": "イギリス、ロンドンから来ました…"
    },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_drag",
+    "special3": "gen_bomb",
+    "special4": "gen_crab",
+    "special5": "gen_sweep",
+    "special6": "gen_belly",
+    "special7": "gen_buster",
+    "special8": "gen_suplex",
+    "cheap": "gen_ear"
+   },
    "model": "alex.glb"
   },
   {
@@ -2200,6 +2428,18 @@
     "d": "snip07",
     "en": "From Florida, U.S.A.…",
     "jp": "アメリカ、フロリダ州から来ました…"
+   },
+   "ms": {
+    "special1": "gen_suplex",
+    "special2": "gen_belly",
+    "special3": "cmxt7wylbprj",
+    "special4": "gen_crab",
+    "runDown": "gen_splash",
+    "special5": "gen_slam",
+    "special6": "gen_sweep",
+    "special7": "cmxsyp1bpnzd",
+    "special8": "cmxt78me3gar",
+    "cheap": "gen_toe"
    },
    "model": "zeus-gr.glb"
   },
@@ -2254,6 +2494,17 @@
     "en": "From SunnyLuck City, Texas…",
     "jp": "テキサス州サニーラック・シティから来ました…"
    },
+   "ms": {
+    "special1": "gen_belly",
+    "special2": "gen_drag",
+    "special3": "gen_slam",
+    "special4": "gen_crab",
+    "special5": "gen_bomb",
+    "special6": "cmxt78me3gar",
+    "special7": "cmxt78l0d8ho",
+    "special8": "gen_back",
+    "cheap": "gen_toe"
+   },
    "model": "farmer-joe.glb"
   },
   {
@@ -2305,6 +2556,17 @@
     "d": "snip21",
     "en": "From South Osaka, Japan, now residing underground…",
     "jp": "大阪南部出身、今は地下に住んでいます…"
+   },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_sweep",
+    "special3": "gen_slam",
+    "special4": "gen_drag",
+    "special5": "cmxt78l0d8ho",
+    "special6": "gen_back",
+    "special7": "gen_ankle",
+    "special8": "gen_buster",
+    "cheap": "gen_eye"
    },
    "model": "vaxxina-clean.glb"
   },
@@ -2358,6 +2620,17 @@
     "en": "From South Osaka, Japan, now residing underground…",
     "jp": "大阪南部出身、今は地下に住んでいます…"
    },
+   "ms": {
+    "special1": "gen_sweep",
+    "special2": "cmxt78me3gar",
+    "special3": "gen_slam",
+    "special4": "gen_crab",
+    "special5": "gen_back",
+    "special6": "gen_scis",
+    "special7": "gen_ankle",
+    "special8": "cmxt78l0d8ho",
+    "cheap": "gen_eye"
+   },
    "model": "vaxxina-goth.glb"
   },
   {
@@ -2409,6 +2682,17 @@
     "d": "snip21",
     "en": "From South Osaka, Japan, now residing underground…",
     "jp": "大阪南部出身、今は地下に住んでいます…"
+   },
+   "ms": {
+    "special1": "gen_drag",
+    "special2": "cmxt78me3gar",
+    "special3": "gen_slam",
+    "special4": "cmxt78l0d8ho",
+    "special5": "gen_crab",
+    "special6": "gen_ankle",
+    "special7": "gen_scis",
+    "special8": "gen_buster",
+    "cheap": "gen_ear"
    },
    "model": "vaxxina-friendly.glb"
   },
@@ -2472,6 +2756,17 @@
     "en": "From South Osaka, Japan, now residing underground…",
     "jp": "大阪南部出身、今は地下に住んでいます…"
    },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_drag",
+    "special3": "gen_slam",
+    "special4": "gen_crab",
+    "special5": "gen_back",
+    "special6": "gen_scis",
+    "special7": "gen_ankle",
+    "special8": "gen_buster",
+    "cheap": "gen_toe"
+   },
    "model": "nurse-vaxxina.glb"
   },
   {
@@ -2533,6 +2828,16 @@
     "en": "From Hakodate, Hokkaido, Japan… and the princess of fashion…",
     "jp": "北海道函館市から来た、ファッションのプリンセス…"
    },
+   "ms": {
+    "special1": "gen_sweep",
+    "special2": "cmxt78me3gar",
+    "special3": "gen_drag",
+    "special4": "cmxt78l0d8ho",
+    "special5": "gen_buster",
+    "special6": "gen_ankle",
+    "special7": "gen_back",
+    "special8": "gen_slam"
+   },
    "model": "satomi.glb"
   },
   {
@@ -2582,6 +2887,17 @@
     "d": "snip29",
     "en": "From the Americas…",
     "jp": "アメリカ大陸から来ました…"
+   },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_drag",
+    "special3": "gen_slam",
+    "special4": "gen_crab",
+    "special5": "gen_scis",
+    "special6": "gen_sweep",
+    "special7": "cmxt78l0d8ho",
+    "special8": "gen_back",
+    "cheap": "gen_eye"
    },
    "model": "craig.glb"
   },
@@ -2640,6 +2956,17 @@
     "en": "From parts unknown…",
     "jp": "出身地は不明…"
    },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_sweep",
+    "special3": "gen_slam",
+    "special4": "gen_drag",
+    "special5": "gen_ankle",
+    "special6": "gen_scis",
+    "special7": "gen_crab",
+    "special8": "gen_buster",
+    "cheap": "gen_eye"
+   },
    "model": "pumpkin.glb"
   },
   {
@@ -2690,7 +3017,16 @@
     "pose1": "cmxt78kofy3e",
     "pose2": "cmxt78l0aak2",
     "pose3": "cmxt78mgooex",
-    "pose4": "cmxt78kjrlxe"
+    "pose4": "cmxt78kjrlxe",
+    "special1": "cmxt78me3gar",
+    "special2": "gen_slam",
+    "special3": "gen_press",
+    "special4": "gen_crab",
+    "runDown": "gen_splash",
+    "special5": "gen_suplex",
+    "special6": "cmxsyp1bpnzd",
+    "special7": "gen_back",
+    "special8": "gen_sweep"
    },
    "ann": {
     "n": "snmy7mvbys59",
@@ -2750,6 +3086,17 @@
     "d": "snip05",
     "en": "From parts unknown…",
     "jp": "出身地は不明…"
+   },
+   "ms": {
+    "special1": "gen_drag",
+    "special2": "cmxt78me3gar",
+    "special3": "gen_suplex",
+    "special4": "cmxt78l0d8ho",
+    "special5": "gen_sweep",
+    "special6": "gen_slam",
+    "special7": "gen_crab",
+    "special8": "gen_back",
+    "cheap": "gen_toe"
    },
    "model": "smiley.glb"
   },
@@ -2812,6 +3159,17 @@
      }
     ]
    },
+   "ms": {
+    "special1": "gen_slam",
+    "special2": "gen_belly",
+    "special3": "cmxt7wylbprj",
+    "special4": "gen_crab",
+    "special5": "gen_bomb",
+    "special6": "gen_suplex",
+    "special7": "cmxsyp1bpnzd",
+    "special8": "cmxt78me3gar",
+    "cheap": "gen_toe"
+   },
    "model": "dr-bear.glb"
   },
   {
@@ -2861,6 +3219,17 @@
    "ann": {
     "d": "snmy7mvbxz6"
    },
+   "ms": {
+    "special1": "gen_slam",
+    "special2": "gen_belly",
+    "special3": "cmxt7wylbprj",
+    "special4": "gen_crab",
+    "special5": "gen_suplex",
+    "special6": "cmxt78l0d8ho",
+    "special7": "gen_bomb",
+    "special8": "cmxt78me3gar",
+    "cheap": "gen_eye"
+   },
    "model": "dr-bear-classic.glb"
   },
   {
@@ -2909,6 +3278,17 @@
    "thumb": "data:image/jpeg;base64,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",
    "ann": {
     "d": "snmy7mvbxz6"
+   },
+   "ms": {
+    "special1": "gen_slam",
+    "special2": "gen_belly",
+    "special3": "cmxt7wylbprj",
+    "special4": "gen_crab",
+    "special5": "gen_back",
+    "special6": "gen_bomb",
+    "special7": "cmxt78l0d8ho",
+    "special8": "gen_sweep",
+    "cheap": "gen_ear"
    },
    "model": "dr-bear-cute.glb"
   },
@@ -2962,6 +3342,17 @@
     "d": "snip29",
     "en": "From the Americas…",
     "jp": "アメリカ大陸から来ました…"
+   },
+   "ms": {
+    "special1": "cmxsyp1bpnzd",
+    "special2": "gen_sweep",
+    "special3": "gen_slam",
+    "special4": "gen_crab",
+    "special5": "gen_back",
+    "special6": "gen_drag",
+    "special7": "gen_buster",
+    "special8": "cmxt78l0d8ho",
+    "cheap": "gen_ear"
    },
    "model": "9-1-1.glb"
   },
@@ -3029,6 +3420,18 @@
     "en": "From Ikoma, Japan…",
     "jp": "奈良県生駒市から来ました…"
    },
+   "ms": {
+    "special1": "gen_slam",
+    "special2": "gen_belly",
+    "special3": "gen_bomb",
+    "special4": "gen_crab",
+    "finisher": "gen_press",
+    "runDown": "gen_splash",
+    "special5": "gen_sweep",
+    "special6": "gen_back",
+    "special7": "gen_buster",
+    "special8": "gen_suplex"
+   },
    "model": "satomaru.glb"
   },
   {
@@ -3082,6 +3485,18 @@
     "en": "From da hood, y’all…",
     "jp": "フッドから来たぜ…"
    },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_sweep",
+    "special3": "gen_bomb",
+    "special4": "gen_crab",
+    "runDown": "gen_splash",
+    "special5": "gen_back",
+    "special6": "gen_press",
+    "special7": "gen_suplex",
+    "special8": "cmxsyp1bpnzd",
+    "cheap": "gen_toe"
+   },
    "model": "cheddar-charles.glb"
   },
   {
@@ -3134,6 +3549,17 @@
     "d": "snip22",
     "en": "From the DEEP forest, and a second degree black belt in karate…",
     "jp": "森の奥深くから来た、空手二段…"
+   },
+   "ms": {
+    "special1": "gen_sweep",
+    "special2": "gen_drag",
+    "special3": "cmxt78me3gar",
+    "special4": "gen_crab",
+    "special5": "gen_slam",
+    "special6": "gen_back",
+    "special7": "gen_ankle",
+    "special8": "gen_scis",
+    "cheap": "gen_toe"
    },
    "model": "master-frog.glb"
   },
@@ -3193,6 +3619,18 @@
     "d": "snip03",
     "en": "From Hirakata Japan..",
     "jp": "日本の枚方市から来ました、"
+   },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_sweep",
+    "special3": "gen_bomb",
+    "special4": "gen_crab",
+    "runDown": "gen_splash",
+    "special5": "gen_belly",
+    "special6": "gen_back",
+    "special7": "gen_suplex",
+    "special8": "gen_slam",
+    "cheap": "gen_toe"
    },
    "model": "bumpy.glb"
   },
@@ -3263,7 +3701,17 @@
     "idle": "cmxt7x057xx0",
     "walk": "cmxsyp1efgwx",
     "punch": "cmxt78lfifrd",
-    "kick": "cmxt78lfifrd"
+    "kick": "cmxt78lfifrd",
+    "special1": "gen_belly",
+    "special2": "gen_slam",
+    "special3": "gen_bomb",
+    "special4": "cmxt78l0d8ho",
+    "runDown": "gen_splash",
+    "special5": "gen_sweep",
+    "special6": "gen_buster",
+    "special7": "gen_back",
+    "special8": "gen_press",
+    "cheap": "gen_eye"
    },
    "cut": {
     "punch": [
@@ -3337,6 +3785,17 @@
     "en": "From Florida, U.S.A.…",
     "jp": "アメリカ、フロリダ州から来ました…"
    },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_belly",
+    "special3": "gen_slam",
+    "special4": "cmxt78l0d8ho",
+    "special5": "gen_suplex",
+    "special6": "gen_bomb",
+    "special7": "gen_sweep",
+    "special8": "gen_drag",
+    "cheap": "gen_eye"
+   },
    "model": "badbad-gr.glb"
   },
   {
@@ -3388,6 +3847,17 @@
     "d": "snip10",
     "en": "From HeartHeart Headquarters, in Canada…",
     "jp": "カナダのハートハート本部から来ました…"
+   },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_suplex",
+    "special3": "gen_slam",
+    "special4": "gen_crab",
+    "special5": "cmxt78l0d8ho",
+    "special6": "gen_bomb",
+    "special7": "gen_sweep",
+    "special8": "gen_back",
+    "cheap": "gen_toe"
    },
    "model": "prince.glb"
   },
@@ -3441,6 +3911,14 @@
     "en": "From Florida, U.S.A.…",
     "jp": "アメリカ、フロリダ州から来ました…"
    },
+   "ms": {
+    "runDown": "gen_splash",
+    "special5": "gen_back",
+    "special6": "gen_sweep",
+    "special7": "gen_suplex",
+    "special8": "gen_crab",
+    "cheap": "gen_eye"
+   },
    "model": "ronny-gr.glb"
   },
   {
@@ -3492,6 +3970,17 @@
     "d": "snip10",
     "en": "From HeartHeart Headquarters, in Canada…",
     "jp": "カナダのハートハート本部から来ました…"
+   },
+   "ms": {
+    "special1": "cmxsyp1bpnzd",
+    "special2": "gen_sweep",
+    "special3": "gen_suplex",
+    "special4": "cmxt78l0d8ho",
+    "special5": "gen_crab",
+    "special6": "cmxt78me3gar",
+    "special7": "gen_back",
+    "special8": "gen_belly",
+    "cheap": "gen_ear"
    },
    "model": "tiger.glb"
   },
@@ -3545,6 +4034,17 @@
     "en": "From HeartHeart Headquarters, in Canada…",
     "jp": "カナダのハートハート本部から来ました…"
    },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_drag",
+    "special3": "gen_bomb",
+    "special4": "gen_crab",
+    "special5": "gen_buster",
+    "special6": "cmxt78l0d8ho",
+    "special7": "gen_back",
+    "special8": "cmxsyp1bpnzd",
+    "cheap": "gen_toe"
+   },
    "model": "albert.glb"
   },
   {
@@ -3596,6 +4096,17 @@
     "d": "snip07",
     "en": "From Florida, U.S.A.…",
     "jp": "アメリカ、フロリダ州から来ました…"
+   },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_drag",
+    "special3": "gen_bomb",
+    "special4": "gen_crab",
+    "special5": "gen_buster",
+    "special6": "gen_suplex",
+    "special7": "gen_belly",
+    "special8": "gen_sweep",
+    "cheap": "gen_toe"
    },
    "model": "queen-gr.glb"
   },
@@ -3649,6 +4160,17 @@
     "en": "From the Americas…",
     "jp": "アメリカ大陸から来ました…"
    },
+   "ms": {
+    "special1": "gen_drag",
+    "special2": "gen_sweep",
+    "special3": "gen_suplex",
+    "special4": "gen_crab",
+    "special5": "gen_slam",
+    "special6": "gen_scis",
+    "special7": "gen_back",
+    "special8": "gen_buster",
+    "cheap": "gen_eye"
+   },
    "model": "shave.glb"
   },
   {
@@ -3697,6 +4219,16 @@
    "thumb": "data:image/jpeg;base64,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",
    "ann": {
     "n": "snmy7mvbxy4"
+   },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_drag",
+    "special3": "gen_bomb",
+    "special4": "gen_crab",
+    "special5": "gen_sweep",
+    "special6": "gen_slam",
+    "special7": "gen_buster",
+    "special8": "cmxsyp1bpnzd"
    },
    "model": "tom-tomato.glb"
   },
@@ -3749,6 +4281,17 @@
     "d": "snip29",
     "en": "From the Americas…",
     "jp": "アメリカ大陸から来ました…"
+   },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_sweep",
+    "special3": "gen_slam",
+    "special4": "gen_drag",
+    "special5": "gen_crab",
+    "special6": "cmxt78l0d8ho",
+    "special7": "gen_back",
+    "special8": "gen_scis",
+    "cheap": "gen_eye"
    },
    "model": "dan.glb"
   },
@@ -3805,6 +4348,17 @@
     "en": "From the DarkSide,..",
     "jp": "ダークサイドから来ました…"
    },
+   "ms": {
+    "special1": "cmxsyp1bpnzd",
+    "special2": "gen_sweep",
+    "special3": "gen_slam",
+    "special4": "gen_crab",
+    "special5": "cmxt78me3gar",
+    "special6": "gen_drag",
+    "special7": "gen_scis",
+    "special8": "gen_buster",
+    "cheap": "gen_eye"
+   },
    "model": "pig-woman-brenda.glb"
   },
   {
@@ -3855,6 +4409,17 @@
     "d": "snip03",
     "en": "From Hirakata, Japan…",
     "jp": "大阪府枚方市から来ました…"
+   },
+   "ms": {
+    "special1": "gen_drag",
+    "special2": "cmxt78me3gar",
+    "special3": "gen_suplex",
+    "special4": "cmxt78l0d8ho",
+    "special5": "gen_back",
+    "special6": "gen_crab",
+    "special7": "gen_sweep",
+    "special8": "gen_scis",
+    "cheap": "gen_ear"
    },
    "model": "dark-satoshi.glb"
   },
@@ -3908,6 +4473,17 @@
     "en": "From Japan…",
     "jp": "日本から来ました…"
    },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_sweep",
+    "special3": "gen_slam",
+    "special4": "gen_drag",
+    "special5": "gen_buster",
+    "special6": "gen_ankle",
+    "special7": "gen_scis",
+    "special8": "gen_back",
+    "cheap": "gen_ear"
+   },
    "model": "keiko-onimura.glb"
   },
   {
@@ -3960,6 +4536,31 @@
     "en": "From Side-Earth, and the world’s ONLY 4-dimensional wrestler…",
     "jp": "サイドアースから来た、世界でただ一人の4次元レスラー…"
    },
+   "cheap": {
+    "on": true,
+    "name": "4D Brick",
+    "combo": [
+     "D",
+     "P"
+    ],
+    "prop": {
+     "id": "prmy5om5fo1",
+     "a": 13,
+     "b": 63
+    }
+   },
+   "ms": {
+    "special1": "gen_drag",
+    "special2": "gen_sweep",
+    "special3": "gen_suplex",
+    "special4": "cmxt78me3gar",
+    "finisher": "gen_dive",
+    "cheap": "gen_clap",
+    "special5": "gen_crab",
+    "special6": "gen_back",
+    "special7": "gen_scis",
+    "special8": "gen_buster"
+   },
    "model": "chad-flippy.glb"
   },
   {
@@ -4010,6 +4611,17 @@
     "d": "snip16",
     "en": "From SunnyLuck City, Texas…",
     "jp": "テキサス州サニーラック・シティから来ました…"
+   },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_drag",
+    "special3": "gen_bomb",
+    "special4": "gen_crab",
+    "special5": "gen_sweep",
+    "special6": "gen_buster",
+    "special7": "gen_back",
+    "special8": "gen_slam",
+    "cheap": "gen_eye"
    },
    "model": "farmer-joe-2-0.glb"
   },
@@ -4062,6 +4674,17 @@
     "en": "From Japan…",
     "jp": "日本から来ました…"
    },
+   "ms": {
+    "special1": "cmxsyp1bpnzd",
+    "special2": "gen_sweep",
+    "special3": "gen_slam",
+    "special4": "gen_crab",
+    "special5": "cmxt78me3gar",
+    "special6": "cmxt78l0d8ho",
+    "special7": "gen_scis",
+    "special8": "gen_buster",
+    "cheap": "gen_ear"
+   },
    "model": "haruto.glb"
   },
   {
@@ -4112,6 +4735,16 @@
     "d": "snip05",
     "en": "From parts unknown…",
     "jp": "出身地は不明…"
+   },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_belly",
+    "special3": "gen_slam",
+    "special4": "cmxt78l0d8ho",
+    "special5": "gen_crab",
+    "special6": "gen_back",
+    "special7": "gen_suplex",
+    "special8": "gen_bomb"
    },
    "model": "chuck-reed.glb"
   },
@@ -4165,6 +4798,17 @@
     "en": "From parts unknown…",
     "jp": "出身地は不明…"
    },
+   "ms": {
+    "special1": "gen_drag",
+    "special2": "gen_suplex",
+    "special3": "gen_bomb",
+    "special4": "gen_crab",
+    "special5": "cmxt78l0d8ho",
+    "special6": "gen_sweep",
+    "special7": "gen_slam",
+    "special8": "gen_belly",
+    "cheap": "gen_eye"
+   },
    "model": "r-splash.glb"
   },
   {
@@ -4215,6 +4859,17 @@
     "d": "snip05",
     "en": "From parts unknown…",
     "jp": "出身地は不明…"
+   },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_sweep",
+    "special3": "gen_slam",
+    "special4": "gen_drag",
+    "special5": "gen_back",
+    "special6": "gen_ankle",
+    "special7": "gen_buster",
+    "special8": "cmxt78l0d8ho",
+    "cheap": "gen_eye"
    },
    "model": "jerisa-sano.glb"
   },
@@ -4267,6 +4922,17 @@
     "en": "From the Middle East…",
     "jp": "中東から来ました…"
    },
+   "ms": {
+    "special1": "gen_suplex",
+    "special2": "gen_sweep",
+    "special3": "gen_bomb",
+    "special4": "cmxt78l0d8ho",
+    "special5": "gen_crab",
+    "special6": "gen_buster",
+    "special7": "gen_belly",
+    "special8": "cmxt78me3gar",
+    "cheap": "gen_ear"
+   },
    "model": "al-sayid-dubai.glb"
   },
   {
@@ -4317,6 +4983,17 @@
     "d": "snip05",
     "en": "From parts unknown…",
     "jp": "出身地は不明…"
+   },
+   "ms": {
+    "special1": "gen_drag",
+    "special2": "cmxt78me3gar",
+    "special3": "gen_suplex",
+    "special4": "cmxt78l0d8ho",
+    "special5": "gen_crab",
+    "special6": "gen_buster",
+    "special7": "gen_back",
+    "special8": "gen_scis",
+    "cheap": "gen_eye"
    },
    "model": "patty-cake.glb"
   },
@@ -4369,6 +5046,18 @@
     "en": "From parts unknown…",
     "jp": "出身地は不明…"
    },
+   "ms": {
+    "special1": "cmxsyp1bpnzd",
+    "special2": "gen_belly",
+    "special3": "cmxt7wylbprj",
+    "special4": "gen_crab",
+    "runDown": "gen_splash",
+    "special5": "gen_press",
+    "special6": "cmxt78me3gar",
+    "special7": "gen_bomb",
+    "special8": "gen_sweep",
+    "cheap": "gen_toe"
+   },
    "model": "the-alfred-series.glb"
   },
   {
@@ -4419,6 +5108,17 @@
     "d": "snip05",
     "en": "From parts unknown…",
     "jp": "出身地は不明…"
+   },
+   "ms": {
+    "special1": "gen_drag",
+    "special2": "gen_sweep",
+    "special3": "gen_suplex",
+    "special4": "gen_crab",
+    "special5": "cmxt78l0d8ho",
+    "special6": "gen_back",
+    "special7": "gen_scis",
+    "special8": "cmxt78me3gar",
+    "cheap": "gen_eye"
    },
    "model": "jelinda-paine.glb"
   },
@@ -4471,6 +5171,18 @@
     "d": "snip24",
     "en": "From Europe…",
     "jp": "ヨーロッパから、"
+   },
+   "ms": {
+    "special1": "gen_slam",
+    "special2": "gen_suplex",
+    "special3": "cmxt7wylbprj",
+    "special4": "cmxt78l0d8ho",
+    "runDown": "gen_splash",
+    "special5": "gen_bomb",
+    "special6": "gen_crab",
+    "special7": "cmxsyp1bpnzd",
+    "special8": "gen_buster",
+    "cheap": "gen_toe"
    },
    "model": "burt-sampsonite.glb"
   },
@@ -4543,6 +5255,18 @@
     "en": "From the Americas",
     "jp": "アメリカの大陸から、"
    },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_slam",
+    "special3": "gen_press",
+    "special4": "gen_crab",
+    "runDown": "gen_splash",
+    "special5": "gen_back",
+    "special6": "gen_sweep",
+    "special7": "gen_belly",
+    "special8": "cmxsyp1bpnzd",
+    "cheap": "gen_ear"
+   },
    "model": "dok-powers.glb"
   },
   {
@@ -4593,6 +5317,17 @@
     "d": "snip05",
     "en": "From parts unknown…",
     "jp": "出身地は不明…"
+   },
+   "ms": {
+    "special1": "gen_suplex",
+    "special2": "gen_sweep",
+    "special3": "gen_bomb",
+    "special4": "cmxt78l0d8ho",
+    "runDown": "gen_splash",
+    "special5": "gen_belly",
+    "special6": "cmxsyp1bpnzd",
+    "special7": "gen_back",
+    "special8": "cmxt78me3gar"
    },
    "model": "gus-who.glb"
   },
@@ -4645,6 +5380,18 @@
     "d": "snip05",
     "en": "From parts unknown…",
     "jp": "出身地は不明…"
+   },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_slam",
+    "special3": "gen_press",
+    "special4": "gen_crab",
+    "runDown": "gen_splash",
+    "special5": "gen_sweep",
+    "special6": "gen_back",
+    "special7": "gen_buster",
+    "special8": "cmxsyp1bpnzd",
+    "cheap": "gen_toe"
    },
    "model": "simon-thunder.glb"
   },
@@ -4700,6 +5447,17 @@
     "en": "From Japan…",
     "jp": "日本から来ました…"
    },
+   "ms": {
+    "special1": "gen_belly",
+    "special2": "gen_suplex",
+    "special3": "cmxt7wylbprj",
+    "special4": "gen_crab",
+    "runDown": "gen_splash",
+    "special5": "gen_buster",
+    "special6": "cmxt78me3gar",
+    "special7": "gen_bomb",
+    "special8": "gen_press"
+   },
    "model": "blue-oni.glb"
   },
   {
@@ -4750,6 +5508,17 @@
     "d": "snip02",
     "en": "From Japan…",
     "jp": "日本から来ました…"
+   },
+   "ms": {
+    "special1": "gen_drag",
+    "special2": "cmxt78me3gar",
+    "special3": "gen_suplex",
+    "special4": "cmxt78l0d8ho",
+    "special5": "gen_sweep",
+    "special6": "gen_ankle",
+    "special7": "gen_scis",
+    "special8": "gen_buster",
+    "cheap": "gen_toe"
    },
    "model": "mrs-hayabusa.glb"
   },
@@ -4802,6 +5571,16 @@
     "en": "From parts unknown…",
     "jp": "出身地は不明…"
    },
+   "ms": {
+    "special1": "gen_belly",
+    "special2": "gen_drag",
+    "special3": "gen_slam",
+    "special4": "gen_crab",
+    "special5": "cmxt78me3gar",
+    "special6": "gen_buster",
+    "special7": "gen_ankle",
+    "special8": "cmxt78l0d8ho"
+   },
    "model": "dirt-stink.glb"
   },
   {
@@ -4852,6 +5631,17 @@
     "d": "snip05",
     "en": "From Japan…",
     "jp": "日本から来ました…"
+   },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_suplex",
+    "special3": "gen_slam",
+    "special4": "gen_crab",
+    "special5": "gen_bomb",
+    "special6": "cmxsyp1bpnzd",
+    "special7": "cmxt78l0d8ho",
+    "special8": "gen_drag",
+    "cheap": "gen_eye"
    },
    "model": "billynosuke.glb"
   },
@@ -4904,6 +5694,17 @@
     "en": "From parts unknown…",
     "jp": "出身地は不明…"
    },
+   "ms": {
+    "special1": "gen_belly",
+    "special2": "gen_drag",
+    "special3": "gen_slam",
+    "special4": "gen_crab",
+    "special5": "gen_bomb",
+    "special6": "cmxsyp1bpnzd",
+    "special7": "cmxt78me3gar",
+    "special8": "cmxt78l0d8ho",
+    "cheap": "gen_toe"
+   },
    "model": "robert.glb"
   },
   {
@@ -4954,6 +5755,18 @@
     "d": "snip05",
     "en": "From parts unknown…",
     "jp": "出身地は不明…"
+   },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_slam",
+    "special3": "gen_press",
+    "special4": "gen_crab",
+    "runDown": "gen_splash",
+    "special5": "gen_belly",
+    "special6": "gen_back",
+    "special7": "gen_suplex",
+    "special8": "gen_sweep",
+    "cheap": "gen_eye"
    },
    "model": "greg-reed.glb"
   },
@@ -5006,6 +5819,18 @@
     "en": "From parts unknown…",
     "jp": "出身地は不明…"
    },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_sweep",
+    "special3": "gen_bomb",
+    "special4": "gen_crab",
+    "runDown": "gen_splash",
+    "special5": "gen_slam",
+    "special6": "gen_press",
+    "special7": "cmxsyp1bpnzd",
+    "special8": "gen_belly",
+    "cheap": "gen_eye"
+   },
    "model": "chuck-harrison.glb"
   },
   {
@@ -5056,6 +5881,17 @@
     "d": "snip30",
     "en": "From Planet Q…",
     "jp": "Q星から来ました…"
+   },
+   "ms": {
+    "special1": "gen_drag",
+    "special2": "gen_sweep",
+    "special3": "gen_suplex",
+    "special4": "gen_crab",
+    "special5": "gen_slam",
+    "special6": "gen_scis",
+    "special7": "gen_buster",
+    "special8": "gen_back",
+    "cheap": "gen_ear"
    },
    "model": "q-lip.glb"
   },
@@ -5108,6 +5944,18 @@
     "en": "From parts unknown…",
     "jp": "出身地は不明…"
    },
+   "ms": {
+    "special1": "gen_belly",
+    "special2": "gen_suplex",
+    "special3": "cmxt7wylbprj",
+    "special4": "gen_crab",
+    "runDown": "gen_splash",
+    "special5": "gen_back",
+    "special6": "gen_slam",
+    "special7": "gen_sweep",
+    "special8": "cmxt78me3gar",
+    "cheap": "gen_ear"
+   },
    "model": "dr-awesome.glb"
   },
   {
@@ -5158,6 +6006,16 @@
     "d": "snip05",
     "en": "From parts unknown…",
     "jp": "出身地は不明…"
+   },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_suplex",
+    "special3": "gen_slam",
+    "special4": "gen_crab",
+    "special5": "gen_bomb",
+    "special6": "gen_sweep",
+    "special7": "gen_back",
+    "special8": "gen_belly"
    },
    "model": "no-good-brandon.glb"
   },
@@ -5210,6 +6068,17 @@
     "en": "From parts unknown…",
     "jp": "出身地は不明…"
    },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_sweep",
+    "special3": "gen_slam",
+    "special4": "gen_drag",
+    "special5": "gen_scis",
+    "special6": "gen_back",
+    "special7": "gen_buster",
+    "special8": "cmxt78l0d8ho",
+    "cheap": "gen_ear"
+   },
    "model": "cylinderra.glb"
   },
   {
@@ -5260,6 +6129,17 @@
     "d": "snip05",
     "en": "From parts unknown…",
     "jp": "出身地は不明…"
+   },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_drag",
+    "special3": "gen_slam",
+    "special4": "gen_crab",
+    "special5": "cmxt78l0d8ho",
+    "special6": "gen_buster",
+    "special7": "gen_sweep",
+    "special8": "gen_scis",
+    "cheap": "gen_eye"
    },
    "model": "pauly-camilo.glb"
   },
@@ -5312,6 +6192,17 @@
     "d": "snip05",
     "en": "From parts unknown…",
     "jp": "出身地は不明…"
+   },
+   "ms": {
+    "special1": "gen_belly",
+    "special2": "gen_drag",
+    "special3": "gen_slam",
+    "special4": "gen_crab",
+    "special5": "cmxt78me3gar",
+    "special6": "gen_buster",
+    "special7": "cmxt78l0d8ho",
+    "special8": "gen_suplex",
+    "cheap": "gen_toe"
    },
    "model": "truck-simpson.glb"
   },
@@ -5367,6 +6258,17 @@
     "en": "From Florida, USA",
     "jp": "アメリカのフロリダ州から"
    },
+   "ms": {
+    "special1": "cmxsyp1bpnzd",
+    "special2": "gen_sweep",
+    "special3": "gen_suplex",
+    "special4": "cmxt78l0d8ho",
+    "special5": "gen_belly",
+    "special6": "gen_slam",
+    "special7": "cmxt78me3gar",
+    "special8": "gen_buster",
+    "cheap": "gen_toe"
+   },
    "model": "brad-honey.glb"
   },
   {
@@ -5419,6 +6321,17 @@
     "d": "snip05",
     "en": "From parts unknown…",
     "jp": "出身地は不明…"
+   },
+   "ms": {
+    "special1": "cmxt78me3gar",
+    "special2": "gen_drag",
+    "special3": "gen_slam",
+    "special4": "gen_crab",
+    "special5": "gen_buster",
+    "special6": "cmxt78l0d8ho",
+    "special7": "gen_ankle",
+    "special8": "gen_scis",
+    "cheap": "gen_ear"
    },
    "model": "palace.glb"
   }
