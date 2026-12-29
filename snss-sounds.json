@@ -2878,6 +2878,26 @@
    "vol": 2.36,
    "ev": [],
    "who": null
+  },
+  {
+   "id": "snip31",
+   "name": "Intro: underground Japan",
+   "path": "sounds/intro-underground-japan-ip31.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1.14,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snip32",
+   "name": "Intro: Puppet World",
+   "path": "sounds/intro-puppet-world-ip32.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1.44,
+   "ev": [],
+   "who": null
   }
  ],
  "moves": {}
