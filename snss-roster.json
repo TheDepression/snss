@@ -1145,7 +1145,23 @@
     "special6": "gen_sweep",
     "special7": "gen_back",
     "special8": "gen_press",
-    "cheap": "gen_ear"
+    "cheap": "gen_ear",
+    "finisher": "gen_suplex"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "smash",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "Hammer Time",
+    "mv": [
+     null,
+     "cx_bigR_m",
+     "cx_two"
+    ]
    },
    "model": "gorilla-boss.glb"
   },
@@ -1211,7 +1227,23 @@
     "special6": "gen_slam",
     "special7": "gen_suplex",
     "special8": "cmxsyp1bpnzd",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_buster"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "boxer",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "One, Two, Goodnight",
+    "mv": [
+     null,
+     "cx_hookR_m",
+     "cx_bigL"
+    ]
    },
    "model": "mummy-power.glb"
   },
@@ -1285,6 +1317,21 @@
     "en": "From HeartHeart Headquarters, in Canada…",
     "jp": "カナダのハートハート本部から来ました…"
    },
+   "cmb": {
+    "m": "own",
+    "t": "buster",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "Knock Knock, Spinebuster",
+    "mv": [
+     null,
+     "cx_bodyL_m",
+     "gen_buster"
+    ]
+   },
    "model": "herman.glb"
   },
   {
@@ -1350,7 +1397,23 @@
     "special6": "gen_suplex",
     "special7": "gen_crab",
     "special8": "gen_bomb",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_belly"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "spin",
+    "keys": [
+     "P",
+     "P",
+     "K"
+    ],
+    "name": "Spin Cycle",
+    "mv": [
+     null,
+     "cx_palm_m",
+     "cx_backk"
+    ]
    },
    "model": "howard.glb"
   },
@@ -1414,6 +1477,21 @@
     "special8": "gen_sweep",
     "cheap": "gen_ear"
    },
+   "cmb": {
+    "m": "own",
+    "t": "muay",
+    "keys": [
+     "P",
+     "P",
+     "K"
+    ],
+    "name": "Elbow and Knee",
+    "mv": [
+     null,
+     "cx_elbow_m",
+     "cx_knee"
+    ]
+   },
    "model": "demon-man.glb"
   },
   {
@@ -1473,7 +1551,23 @@
     "special6": "gen_sweep",
     "special7": "gen_buster",
     "special8": "gen_ankle",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_scis"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "fly",
+    "keys": [
+     "P",
+     "K",
+     "P"
+    ],
+    "name": "Up in the Air",
+    "mv": [
+     null,
+     "cx_high_m",
+     "cx_fly"
+    ]
    },
    "model": "daiki-daikon.glb"
   },
@@ -1534,7 +1628,23 @@
     "special6": "cmxt78l0d8ho",
     "special7": "gen_ankle",
     "special8": "gen_buster",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_scis"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "kicks",
+    "keys": [
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Kick Storm",
+    "mv": [
+     null,
+     "cx_high_m",
+     "cx_round"
+    ]
    },
    "model": "satoko-robe.glb"
   },
@@ -1616,7 +1726,23 @@
     "special5": "gen_ankle",
     "special6": "gen_scis",
     "special7": "cmxsyp1bpnzd",
-    "special8": "gen_slam"
+    "special8": "gen_slam",
+    "finisher": "gen_back"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "slam",
+    "keys": [
+     "P",
+     "K",
+     "P"
+    ],
+    "name": "Punch, Kick, Slam",
+    "mv": [
+     null,
+     "cx_front_m",
+     "gen_slam"
+    ]
    },
    "model": "big-mama.glb"
   },
@@ -1679,7 +1805,23 @@
     "special6": "cmxsyp1bpnzd",
     "special7": "cmxt78me3gar",
     "special8": "gen_press",
-    "cheap": "gen_ear"
+    "cheap": "gen_ear",
+    "finisher": "gen_buster"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "boxer",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "One, Two, Goodnight",
+    "mv": [
+     null,
+     "cx_hookR_m",
+     "cx_bigL"
+    ]
    },
    "model": "frigid-barricade.glb"
   },
@@ -1737,7 +1879,23 @@
     "special6": "gen_sweep",
     "special7": "gen_suplex",
     "special8": "gen_press",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_belly"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "smash",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "Hammer Time",
+    "mv": [
+     null,
+     "cx_bigR_m",
+     "cx_two"
+    ]
    },
    "model": "big-daddy.glb"
   },
@@ -1799,7 +1957,23 @@
     "special6": "cmxt78me3gar",
     "special7": "gen_back",
     "special8": "gen_drag",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_buster"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "slam",
+    "keys": [
+     "P",
+     "K",
+     "P"
+    ],
+    "name": "Punch, Kick, Slam",
+    "mv": [
+     null,
+     "cx_front_m",
+     "gen_slam"
+    ]
    },
    "model": "rick-heaven.glb"
   },
@@ -1859,7 +2033,25 @@
     "special6": "gen_buster",
     "special7": "gen_ankle",
     "special8": "gen_scis",
-    "cheap": "gen_ear"
+    "cheap": "gen_ear",
+    "finisher": "gen_scis"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "karate",
+    "keys": [
+     "P",
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Four Seasons",
+    "mv": [
+     null,
+     "cx_palm_m",
+     "cx_front_m",
+     "cx_rise"
+    ]
    },
    "model": "satoko-fight.glb"
   },
@@ -1921,7 +2113,23 @@
     "special6": "gen_crab",
     "special7": "gen_scis",
     "special8": "cmxt78l0d8ho",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_scis"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "sweep",
+    "keys": [
+     "P",
+     "K",
+     "P"
+    ],
+    "name": "Punch, Kick, Sweep",
+    "mv": [
+     null,
+     "cx_front_m",
+     "gen_sweep"
+    ]
    },
    "model": "dark-bully-knight.glb"
   },
@@ -1984,7 +2192,23 @@
     "special6": "gen_belly",
     "special7": "cmxt78me3gar",
     "special8": "gen_back",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_bomb"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "buster",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "Knock Knock, Spinebuster",
+    "mv": [
+     null,
+     "cx_bodyL_m",
+     "gen_buster"
+    ]
    },
    "model": "apple-johnson.glb"
   },
@@ -2054,7 +2278,8 @@
     "special4": "cmxt78l0d8ho",
     "special5": "gen_crab",
     "special6": "gen_ankle",
-    "special7": "gen_scis"
+    "special7": "gen_scis",
+    "finisher": "gen_scis"
    },
    "noGrab": true,
    "ann": {
@@ -2062,6 +2287,21 @@
     "d": "snip03",
     "en": "From Hirakata, Japan…",
     "jp": "大阪府枚方市から来ました…"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "kicks",
+    "keys": [
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Kick Storm",
+    "mv": [
+     null,
+     "cx_high_m",
+     "cx_round"
+    ]
    },
    "model": "yakiko.glb"
   },
@@ -2130,7 +2370,23 @@
     "special6": "gen_back",
     "special7": "cmxt78l0d8ho",
     "special8": "gen_buster",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_scis"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "boxer",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "One, Two, Goodnight",
+    "mv": [
+     null,
+     "cx_hookR_m",
+     "cx_bigL"
+    ]
    },
    "model": "satoshi.glb"
   },
@@ -2192,7 +2448,25 @@
     "special6": "cmxt78me3gar",
     "special7": "cmxt78l0d8ho",
     "special8": "gen_buster",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_drag"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "karate",
+    "keys": [
+     "P",
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Four Seasons",
+    "mv": [
+     null,
+     "cx_palm_m",
+     "cx_front_m",
+     "cx_rise"
+    ]
    },
    "model": "ban-banana.glb"
   },
@@ -2253,7 +2527,23 @@
     "special6": "gen_drag",
     "special7": "gen_suplex",
     "special8": "cmxsyp1bpnzd",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_bomb"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "dropk",
+    "keys": [
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Drop Kick Special",
+    "mv": [
+     null,
+     "cx_mma_m",
+     "cx_drop"
+    ]
    },
    "model": "satonosuke.glb"
   },
@@ -2314,7 +2604,23 @@
     "special6": "gen_buster",
     "special7": "gen_bomb",
     "special8": "gen_drag",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_back"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "bell",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "Bell Ringer",
+    "mv": [
+     null,
+     "cx_bodyR_m",
+     "cx_butt"
+    ]
    },
    "model": "viper-hyper.glb"
   },
@@ -2376,7 +2682,23 @@
     "special6": "gen_belly",
     "special7": "gen_buster",
     "special8": "gen_suplex",
-    "cheap": "gen_ear"
+    "cheap": "gen_ear",
+    "finisher": "gen_back"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "bell",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "Bell Ringer",
+    "mv": [
+     null,
+     "cx_bodyR_m",
+     "cx_butt"
+    ]
    },
    "model": "alex.glb"
   },
@@ -2441,6 +2763,21 @@
     "special8": "cmxt78me3gar",
     "cheap": "gen_toe"
    },
+   "cmb": {
+    "m": "own",
+    "t": "slam",
+    "keys": [
+     "P",
+     "K",
+     "P"
+    ],
+    "name": "Punch, Kick, Slam",
+    "mv": [
+     null,
+     "cx_front_m",
+     "gen_slam"
+    ]
+   },
    "model": "zeus-gr.glb"
   },
   {
@@ -2503,7 +2840,23 @@
     "special6": "cmxt78me3gar",
     "special7": "cmxt78l0d8ho",
     "special8": "gen_back",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_suplex"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "fly",
+    "keys": [
+     "P",
+     "K",
+     "P"
+    ],
+    "name": "Up in the Air",
+    "mv": [
+     null,
+     "cx_high_m",
+     "cx_fly"
+    ]
    },
    "model": "farmer-joe.glb"
   },
@@ -2566,7 +2919,23 @@
     "special6": "gen_back",
     "special7": "gen_ankle",
     "special8": "gen_buster",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_scis"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "kicks",
+    "keys": [
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Kick Storm",
+    "mv": [
+     null,
+     "cx_high_m",
+     "cx_round"
+    ]
    },
    "model": "vaxxina-clean.glb"
   },
@@ -2629,7 +2998,23 @@
     "special6": "gen_scis",
     "special7": "gen_ankle",
     "special8": "cmxt78l0d8ho",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_drag"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "spin",
+    "keys": [
+     "P",
+     "P",
+     "K"
+    ],
+    "name": "Spin Cycle",
+    "mv": [
+     null,
+     "cx_palm_m",
+     "cx_backk"
+    ]
    },
    "model": "vaxxina-goth.glb"
   },
@@ -2692,7 +3077,23 @@
     "special6": "gen_ankle",
     "special7": "gen_scis",
     "special8": "gen_buster",
-    "cheap": "gen_ear"
+    "cheap": "gen_ear",
+    "finisher": "gen_sweep"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "sweep",
+    "keys": [
+     "P",
+     "K",
+     "P"
+    ],
+    "name": "Punch, Kick, Sweep",
+    "mv": [
+     null,
+     "cx_front_m",
+     "gen_sweep"
+    ]
    },
    "model": "vaxxina-friendly.glb"
   },
@@ -2765,7 +3166,23 @@
     "special6": "gen_scis",
     "special7": "gen_ankle",
     "special8": "gen_buster",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_sweep"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "muay",
+    "keys": [
+     "P",
+     "P",
+     "K"
+    ],
+    "name": "Elbow and Knee",
+    "mv": [
+     null,
+     "cx_elbow_m",
+     "cx_knee"
+    ]
    },
    "model": "nurse-vaxxina.glb"
   },
@@ -2836,7 +3253,23 @@
     "special5": "gen_buster",
     "special6": "gen_ankle",
     "special7": "gen_back",
-    "special8": "gen_slam"
+    "special8": "gen_slam",
+    "finisher": "gen_scis"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "sweep",
+    "keys": [
+     "P",
+     "K",
+     "P"
+    ],
+    "name": "Punch, Kick, Sweep",
+    "mv": [
+     null,
+     "cx_front_m",
+     "gen_sweep"
+    ]
    },
    "model": "satomi.glb"
   },
@@ -2897,7 +3330,23 @@
     "special6": "gen_sweep",
     "special7": "cmxt78l0d8ho",
     "special8": "gen_back",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_drag"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "dropk",
+    "keys": [
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Drop Kick Special",
+    "mv": [
+     null,
+     "cx_mma_m",
+     "cx_drop"
+    ]
    },
    "model": "craig.glb"
   },
@@ -2965,7 +3414,23 @@
     "special6": "gen_scis",
     "special7": "gen_crab",
     "special8": "gen_buster",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_drag"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "sweep",
+    "keys": [
+     "P",
+     "K",
+     "P"
+    ],
+    "name": "Punch, Kick, Sweep",
+    "mv": [
+     null,
+     "cx_front_m",
+     "gen_sweep"
+    ]
    },
    "model": "pumpkin.glb"
   },
@@ -3026,13 +3491,29 @@
     "special5": "gen_suplex",
     "special6": "cmxsyp1bpnzd",
     "special7": "gen_back",
-    "special8": "gen_sweep"
+    "special8": "gen_sweep",
+    "finisher": "gen_belly"
    },
    "ann": {
     "n": "snmy7mvbys59",
     "d": "snip08",
     "en": "Escaped from the microwave…",
     "jp": "電子レンジから脱出してきました…"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "smash",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "Hammer Time",
+    "mv": [
+     null,
+     "cx_bigR_m",
+     "cx_two"
+    ]
    },
    "model": "broccoli.glb"
   },
@@ -3096,7 +3577,23 @@
     "special6": "gen_slam",
     "special7": "gen_crab",
     "special8": "gen_back",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_scis"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "muay",
+    "keys": [
+     "P",
+     "P",
+     "K"
+    ],
+    "name": "Elbow and Knee",
+    "mv": [
+     null,
+     "cx_elbow_m",
+     "cx_knee"
+    ]
    },
    "model": "smiley.glb"
   },
@@ -3168,7 +3665,23 @@
     "special6": "gen_suplex",
     "special7": "cmxsyp1bpnzd",
     "special8": "cmxt78me3gar",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_back"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "buster",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "Knock Knock, Spinebuster",
+    "mv": [
+     null,
+     "cx_bodyL_m",
+     "gen_buster"
+    ]
    },
    "model": "dr-bear.glb"
   },
@@ -3228,7 +3741,23 @@
     "special6": "cmxt78l0d8ho",
     "special7": "gen_bomb",
     "special8": "cmxt78me3gar",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_buster"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "buster",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "Knock Knock, Spinebuster",
+    "mv": [
+     null,
+     "cx_bodyL_m",
+     "gen_buster"
+    ]
    },
    "model": "dr-bear-classic.glb"
   },
@@ -3288,7 +3817,23 @@
     "special6": "gen_bomb",
     "special7": "cmxt78l0d8ho",
     "special8": "gen_sweep",
-    "cheap": "gen_ear"
+    "cheap": "gen_ear",
+    "finisher": "gen_buster"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "buster",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "Knock Knock, Spinebuster",
+    "mv": [
+     null,
+     "cx_bodyL_m",
+     "gen_buster"
+    ]
    },
    "model": "dr-bear-cute.glb"
   },
@@ -3352,7 +3897,23 @@
     "special6": "gen_drag",
     "special7": "gen_buster",
     "special8": "cmxt78l0d8ho",
-    "cheap": "gen_ear"
+    "cheap": "gen_ear",
+    "finisher": "gen_sweep"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "fly",
+    "keys": [
+     "P",
+     "K",
+     "P"
+    ],
+    "name": "Up in the Air",
+    "mv": [
+     null,
+     "cx_high_m",
+     "cx_fly"
+    ]
    },
    "model": "9-1-1.glb"
   },
@@ -3432,6 +3993,21 @@
     "special7": "gen_buster",
     "special8": "gen_suplex"
    },
+   "cmb": {
+    "m": "own",
+    "t": "slam",
+    "keys": [
+     "P",
+     "K",
+     "P"
+    ],
+    "name": "Punch, Kick, Slam",
+    "mv": [
+     null,
+     "cx_front_m",
+     "gen_slam"
+    ]
+   },
    "model": "satomaru.glb"
   },
   {
@@ -3495,7 +4071,23 @@
     "special6": "gen_press",
     "special7": "gen_suplex",
     "special8": "cmxsyp1bpnzd",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_buster"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "slam",
+    "keys": [
+     "P",
+     "K",
+     "P"
+    ],
+    "name": "Punch, Kick, Slam",
+    "mv": [
+     null,
+     "cx_front_m",
+     "gen_slam"
+    ]
    },
    "model": "cheddar-charles.glb"
   },
@@ -3559,7 +4151,25 @@
     "special6": "gen_back",
     "special7": "gen_ankle",
     "special8": "gen_scis",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_scis"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "karate",
+    "keys": [
+     "P",
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Four Seasons",
+    "mv": [
+     null,
+     "cx_palm_m",
+     "cx_front_m",
+     "cx_rise"
+    ]
    },
    "model": "master-frog.glb"
   },
@@ -3630,7 +4240,23 @@
     "special6": "gen_back",
     "special7": "gen_suplex",
     "special8": "gen_slam",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_press"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "buster",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "Knock Knock, Spinebuster",
+    "mv": [
+     null,
+     "cx_bodyL_m",
+     "gen_buster"
+    ]
    },
    "model": "bumpy.glb"
   },
@@ -3733,6 +4359,21 @@
     "en": "From ancient Europe…",
     "jp": "古代ヨーロッパから来ました…"
    },
+   "cmb": {
+    "m": "own",
+    "t": "kicks",
+    "keys": [
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Kick Storm",
+    "mv": [
+     null,
+     "cx_high_m",
+     "cx_round"
+    ]
+   },
    "model": "t-rex.glb"
   },
   {
@@ -3794,7 +4435,23 @@
     "special6": "gen_bomb",
     "special7": "gen_sweep",
     "special8": "gen_drag",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_back"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "spin",
+    "keys": [
+     "P",
+     "P",
+     "K"
+    ],
+    "name": "Spin Cycle",
+    "mv": [
+     null,
+     "cx_palm_m",
+     "cx_backk"
+    ]
    },
    "model": "badbad-gr.glb"
   },
@@ -3857,7 +4514,25 @@
     "special6": "gen_bomb",
     "special7": "gen_sweep",
     "special8": "gen_back",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_belly"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "karate",
+    "keys": [
+     "P",
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Four Seasons",
+    "mv": [
+     null,
+     "cx_palm_m",
+     "cx_front_m",
+     "cx_rise"
+    ]
    },
    "model": "prince.glb"
   },
@@ -3917,7 +4592,23 @@
     "special6": "gen_sweep",
     "special7": "gen_suplex",
     "special8": "gen_crab",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_bomb"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "boxer",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "One, Two, Goodnight",
+    "mv": [
+     null,
+     "cx_hookR_m",
+     "cx_bigL"
+    ]
    },
    "model": "ronny-gr.glb"
   },
@@ -3980,7 +4671,23 @@
     "special6": "cmxt78me3gar",
     "special7": "gen_back",
     "special8": "gen_belly",
-    "cheap": "gen_ear"
+    "cheap": "gen_ear",
+    "finisher": "gen_bomb"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "bell",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "Bell Ringer",
+    "mv": [
+     null,
+     "cx_bodyR_m",
+     "cx_butt"
+    ]
    },
    "model": "tiger.glb"
   },
@@ -4043,7 +4750,23 @@
     "special6": "cmxt78l0d8ho",
     "special7": "gen_back",
     "special8": "cmxsyp1bpnzd",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_suplex"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "muay",
+    "keys": [
+     "P",
+     "P",
+     "K"
+    ],
+    "name": "Elbow and Knee",
+    "mv": [
+     null,
+     "cx_elbow_m",
+     "cx_knee"
+    ]
    },
    "model": "albert.glb"
   },
@@ -4106,7 +4829,23 @@
     "special6": "gen_suplex",
     "special7": "gen_belly",
     "special8": "gen_sweep",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_back"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "boxer",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "One, Two, Goodnight",
+    "mv": [
+     null,
+     "cx_hookR_m",
+     "cx_bigL"
+    ]
    },
    "model": "queen-gr.glb"
   },
@@ -4169,7 +4908,23 @@
     "special6": "gen_scis",
     "special7": "gen_back",
     "special8": "gen_buster",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_drag"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "muay",
+    "keys": [
+     "P",
+     "P",
+     "K"
+    ],
+    "name": "Elbow and Knee",
+    "mv": [
+     null,
+     "cx_elbow_m",
+     "cx_knee"
+    ]
    },
    "model": "shave.glb"
   },
@@ -4228,7 +4983,23 @@
     "special5": "gen_sweep",
     "special6": "gen_slam",
     "special7": "gen_buster",
-    "special8": "cmxsyp1bpnzd"
+    "special8": "cmxsyp1bpnzd",
+    "finisher": "gen_belly"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "dropk",
+    "keys": [
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Drop Kick Special",
+    "mv": [
+     null,
+     "cx_mma_m",
+     "cx_drop"
+    ]
    },
    "model": "tom-tomato.glb"
   },
@@ -4291,7 +5062,23 @@
     "special6": "cmxt78l0d8ho",
     "special7": "gen_back",
     "special8": "gen_scis",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_sweep"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "fly",
+    "keys": [
+     "P",
+     "K",
+     "P"
+    ],
+    "name": "Up in the Air",
+    "mv": [
+     null,
+     "cx_high_m",
+     "cx_fly"
+    ]
    },
    "model": "dan.glb"
   },
@@ -4357,7 +5144,23 @@
     "special6": "gen_drag",
     "special7": "gen_scis",
     "special8": "gen_buster",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_drag"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "kicks",
+    "keys": [
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Kick Storm",
+    "mv": [
+     null,
+     "cx_high_m",
+     "cx_round"
+    ]
    },
    "model": "pig-woman-brenda.glb"
   },
@@ -4419,7 +5222,23 @@
     "special6": "gen_crab",
     "special7": "gen_sweep",
     "special8": "gen_scis",
-    "cheap": "gen_ear"
+    "cheap": "gen_ear",
+    "finisher": "gen_scis"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "spin",
+    "keys": [
+     "P",
+     "P",
+     "K"
+    ],
+    "name": "Spin Cycle",
+    "mv": [
+     null,
+     "cx_palm_m",
+     "cx_backk"
+    ]
    },
    "model": "dark-satoshi.glb"
   },
@@ -4482,7 +5301,23 @@
     "special6": "gen_ankle",
     "special7": "gen_scis",
     "special8": "gen_back",
-    "cheap": "gen_ear"
+    "cheap": "gen_ear",
+    "finisher": "gen_scis"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "sweep",
+    "keys": [
+     "P",
+     "K",
+     "P"
+    ],
+    "name": "Punch, Kick, Sweep",
+    "mv": [
+     null,
+     "cx_front_m",
+     "gen_sweep"
+    ]
    },
    "model": "keiko-onimura.glb"
   },
@@ -4561,6 +5396,21 @@
     "special7": "gen_scis",
     "special8": "gen_buster"
    },
+   "cmb": {
+    "m": "own",
+    "t": "fly",
+    "keys": [
+     "P",
+     "K",
+     "P"
+    ],
+    "name": "Up in the Air",
+    "mv": [
+     null,
+     "cx_high_m",
+     "cx_fly"
+    ]
+   },
    "model": "chad-flippy.glb"
   },
   {
@@ -4621,7 +5471,23 @@
     "special6": "gen_buster",
     "special7": "gen_back",
     "special8": "gen_slam",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_belly"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "fly",
+    "keys": [
+     "P",
+     "K",
+     "P"
+    ],
+    "name": "Up in the Air",
+    "mv": [
+     null,
+     "cx_high_m",
+     "cx_fly"
+    ]
    },
    "model": "farmer-joe-2-0.glb"
   },
@@ -4683,7 +5549,23 @@
     "special6": "cmxt78l0d8ho",
     "special7": "gen_scis",
     "special8": "gen_buster",
-    "cheap": "gen_ear"
+    "cheap": "gen_ear",
+    "finisher": "gen_drag"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "kicks",
+    "keys": [
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Kick Storm",
+    "mv": [
+     null,
+     "cx_high_m",
+     "cx_round"
+    ]
    },
    "model": "haruto.glb"
   },
@@ -4744,7 +5626,23 @@
     "special5": "gen_crab",
     "special6": "gen_back",
     "special7": "gen_suplex",
-    "special8": "gen_bomb"
+    "special8": "gen_bomb",
+    "finisher": "gen_buster"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "muay",
+    "keys": [
+     "P",
+     "P",
+     "K"
+    ],
+    "name": "Elbow and Knee",
+    "mv": [
+     null,
+     "cx_elbow_m",
+     "cx_knee"
+    ]
    },
    "model": "chuck-reed.glb"
   },
@@ -4807,7 +5705,23 @@
     "special6": "gen_sweep",
     "special7": "gen_slam",
     "special8": "gen_belly",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_back"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "kicks",
+    "keys": [
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Kick Storm",
+    "mv": [
+     null,
+     "cx_high_m",
+     "cx_round"
+    ]
    },
    "model": "r-splash.glb"
   },
@@ -4869,7 +5783,23 @@
     "special6": "gen_ankle",
     "special7": "gen_buster",
     "special8": "cmxt78l0d8ho",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_scis"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "sweep",
+    "keys": [
+     "P",
+     "K",
+     "P"
+    ],
+    "name": "Punch, Kick, Sweep",
+    "mv": [
+     null,
+     "cx_front_m",
+     "gen_sweep"
+    ]
    },
    "model": "jerisa-sano.glb"
   },
@@ -4931,7 +5861,23 @@
     "special6": "gen_buster",
     "special7": "gen_belly",
     "special8": "cmxt78me3gar",
-    "cheap": "gen_ear"
+    "cheap": "gen_ear",
+    "finisher": "gen_back"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "kicks",
+    "keys": [
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Kick Storm",
+    "mv": [
+     null,
+     "cx_high_m",
+     "cx_round"
+    ]
    },
    "model": "al-sayid-dubai.glb"
   },
@@ -4993,7 +5939,23 @@
     "special6": "gen_buster",
     "special7": "gen_back",
     "special8": "gen_scis",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_sweep"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "spin",
+    "keys": [
+     "P",
+     "P",
+     "K"
+    ],
+    "name": "Spin Cycle",
+    "mv": [
+     null,
+     "cx_palm_m",
+     "cx_backk"
+    ]
    },
    "model": "patty-cake.glb"
   },
@@ -5056,7 +6018,23 @@
     "special6": "cmxt78me3gar",
     "special7": "gen_bomb",
     "special8": "gen_sweep",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_buster"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "boxer",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "One, Two, Goodnight",
+    "mv": [
+     null,
+     "cx_hookR_m",
+     "cx_bigL"
+    ]
    },
    "model": "the-alfred-series.glb"
   },
@@ -5118,7 +6096,25 @@
     "special6": "gen_back",
     "special7": "gen_scis",
     "special8": "cmxt78me3gar",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_sweep"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "karate",
+    "keys": [
+     "P",
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Four Seasons",
+    "mv": [
+     null,
+     "cx_palm_m",
+     "cx_front_m",
+     "cx_rise"
+    ]
    },
    "model": "jelinda-paine.glb"
   },
@@ -5182,7 +6178,23 @@
     "special6": "gen_crab",
     "special7": "cmxsyp1bpnzd",
     "special8": "gen_buster",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_press"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "smash",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "Hammer Time",
+    "mv": [
+     null,
+     "cx_bigR_m",
+     "cx_two"
+    ]
    },
    "model": "burt-sampsonite.glb"
   },
@@ -5265,7 +6277,23 @@
     "special6": "gen_sweep",
     "special7": "gen_belly",
     "special8": "cmxsyp1bpnzd",
-    "cheap": "gen_ear"
+    "cheap": "gen_ear",
+    "finisher": "gen_buster"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "boxer",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "One, Two, Goodnight",
+    "mv": [
+     null,
+     "cx_hookR_m",
+     "cx_bigL"
+    ]
    },
    "model": "dok-powers.glb"
   },
@@ -5327,7 +6355,23 @@
     "special5": "gen_belly",
     "special6": "cmxsyp1bpnzd",
     "special7": "gen_back",
-    "special8": "cmxt78me3gar"
+    "special8": "cmxt78me3gar",
+    "finisher": "gen_press"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "muay",
+    "keys": [
+     "P",
+     "P",
+     "K"
+    ],
+    "name": "Elbow and Knee",
+    "mv": [
+     null,
+     "cx_elbow_m",
+     "cx_knee"
+    ]
    },
    "model": "gus-who.glb"
   },
@@ -5391,7 +6435,23 @@
     "special6": "gen_back",
     "special7": "gen_buster",
     "special8": "cmxsyp1bpnzd",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_belly"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "smash",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "Hammer Time",
+    "mv": [
+     null,
+     "cx_bigR_m",
+     "cx_two"
+    ]
    },
    "model": "simon-thunder.glb"
   },
@@ -5456,7 +6516,23 @@
     "special5": "gen_buster",
     "special6": "cmxt78me3gar",
     "special7": "gen_bomb",
-    "special8": "gen_press"
+    "special8": "gen_press",
+    "finisher": "gen_back"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "bell",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "Bell Ringer",
+    "mv": [
+     null,
+     "cx_bodyR_m",
+     "cx_butt"
+    ]
    },
    "model": "blue-oni.glb"
   },
@@ -5518,7 +6594,23 @@
     "special6": "gen_ankle",
     "special7": "gen_scis",
     "special8": "gen_buster",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_sweep"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "spin",
+    "keys": [
+     "P",
+     "P",
+     "K"
+    ],
+    "name": "Spin Cycle",
+    "mv": [
+     null,
+     "cx_palm_m",
+     "cx_backk"
+    ]
    },
    "model": "mrs-hayabusa.glb"
   },
@@ -5579,7 +6671,23 @@
     "special5": "cmxt78me3gar",
     "special6": "gen_buster",
     "special7": "gen_ankle",
-    "special8": "cmxt78l0d8ho"
+    "special8": "cmxt78l0d8ho",
+    "finisher": "gen_suplex"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "dropk",
+    "keys": [
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Drop Kick Special",
+    "mv": [
+     null,
+     "cx_mma_m",
+     "cx_drop"
+    ]
    },
    "model": "dirt-stink.glb"
   },
@@ -5641,7 +6749,23 @@
     "special6": "cmxsyp1bpnzd",
     "special7": "cmxt78l0d8ho",
     "special8": "gen_drag",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_buster"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "spin",
+    "keys": [
+     "P",
+     "P",
+     "K"
+    ],
+    "name": "Spin Cycle",
+    "mv": [
+     null,
+     "cx_palm_m",
+     "cx_backk"
+    ]
    },
    "model": "billynosuke.glb"
   },
@@ -5703,7 +6827,23 @@
     "special6": "cmxsyp1bpnzd",
     "special7": "cmxt78me3gar",
     "special8": "cmxt78l0d8ho",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_buster"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "kicks",
+    "keys": [
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Kick Storm",
+    "mv": [
+     null,
+     "cx_high_m",
+     "cx_round"
+    ]
    },
    "model": "robert.glb"
   },
@@ -5766,7 +6906,23 @@
     "special6": "gen_back",
     "special7": "gen_suplex",
     "special8": "gen_sweep",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_bomb"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "buster",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "Knock Knock, Spinebuster",
+    "mv": [
+     null,
+     "cx_bodyL_m",
+     "gen_buster"
+    ]
    },
    "model": "greg-reed.glb"
   },
@@ -5829,7 +6985,23 @@
     "special6": "gen_press",
     "special7": "cmxsyp1bpnzd",
     "special8": "gen_belly",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_buster"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "boxer",
+    "keys": [
+     "P",
+     "P",
+     "P"
+    ],
+    "name": "One, Two, Goodnight",
+    "mv": [
+     null,
+     "cx_hookR_m",
+     "cx_bigL"
+    ]
    },
    "model": "chuck-harrison.glb"
   },
@@ -5891,7 +7063,25 @@
     "special6": "gen_scis",
     "special7": "gen_buster",
     "special8": "gen_back",
-    "cheap": "gen_ear"
+    "cheap": "gen_ear",
+    "finisher": "gen_scis"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "karate",
+    "keys": [
+     "P",
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Four Seasons",
+    "mv": [
+     null,
+     "cx_palm_m",
+     "cx_front_m",
+     "cx_rise"
+    ]
    },
    "model": "q-lip.glb"
   },
@@ -5954,7 +7144,23 @@
     "special6": "gen_slam",
     "special7": "gen_sweep",
     "special8": "cmxt78me3gar",
-    "cheap": "gen_ear"
+    "cheap": "gen_ear",
+    "finisher": "gen_press"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "muay",
+    "keys": [
+     "P",
+     "P",
+     "K"
+    ],
+    "name": "Elbow and Knee",
+    "mv": [
+     null,
+     "cx_elbow_m",
+     "cx_knee"
+    ]
    },
    "model": "dr-awesome.glb"
   },
@@ -6015,7 +7221,23 @@
     "special5": "gen_bomb",
     "special6": "gen_sweep",
     "special7": "gen_back",
-    "special8": "gen_belly"
+    "special8": "gen_belly",
+    "finisher": "gen_buster"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "kicks",
+    "keys": [
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Kick Storm",
+    "mv": [
+     null,
+     "cx_high_m",
+     "cx_round"
+    ]
    },
    "model": "no-good-brandon.glb"
   },
@@ -6077,7 +7299,23 @@
     "special6": "gen_back",
     "special7": "gen_buster",
     "special8": "cmxt78l0d8ho",
-    "cheap": "gen_ear"
+    "cheap": "gen_ear",
+    "finisher": "gen_sweep"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "sweep",
+    "keys": [
+     "P",
+     "K",
+     "P"
+    ],
+    "name": "Punch, Kick, Sweep",
+    "mv": [
+     null,
+     "cx_front_m",
+     "gen_sweep"
+    ]
    },
    "model": "cylinderra.glb"
   },
@@ -6139,7 +7377,23 @@
     "special6": "gen_buster",
     "special7": "gen_sweep",
     "special8": "gen_scis",
-    "cheap": "gen_eye"
+    "cheap": "gen_eye",
+    "finisher": "gen_drag"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "sweep",
+    "keys": [
+     "P",
+     "K",
+     "P"
+    ],
+    "name": "Punch, Kick, Sweep",
+    "mv": [
+     null,
+     "cx_front_m",
+     "gen_sweep"
+    ]
    },
    "model": "pauly-camilo.glb"
   },
@@ -6202,7 +7456,23 @@
     "special6": "gen_buster",
     "special7": "cmxt78l0d8ho",
     "special8": "gen_suplex",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_back"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "dropk",
+    "keys": [
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Drop Kick Special",
+    "mv": [
+     null,
+     "cx_mma_m",
+     "cx_drop"
+    ]
    },
    "model": "truck-simpson.glb"
   },
@@ -6267,7 +7537,23 @@
     "special6": "gen_slam",
     "special7": "cmxt78me3gar",
     "special8": "gen_buster",
-    "cheap": "gen_toe"
+    "cheap": "gen_toe",
+    "finisher": "gen_back"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "spin",
+    "keys": [
+     "P",
+     "P",
+     "K"
+    ],
+    "name": "Spin Cycle",
+    "mv": [
+     null,
+     "cx_palm_m",
+     "cx_backk"
+    ]
    },
    "model": "brad-honey.glb"
   },
@@ -6331,7 +7617,23 @@
     "special6": "cmxt78l0d8ho",
     "special7": "gen_ankle",
     "special8": "gen_scis",
-    "cheap": "gen_ear"
+    "cheap": "gen_ear",
+    "finisher": "gen_sweep"
+   },
+   "cmb": {
+    "m": "own",
+    "t": "kicks",
+    "keys": [
+     "P",
+     "K",
+     "K"
+    ],
+    "name": "Kick Storm",
+    "mv": [
+     null,
+     "cx_high_m",
+     "cx_round"
+    ]
    },
    "model": "palace.glb"
   }

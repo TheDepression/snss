@@ -6,6 +6,7 @@
   "autoLock": false,
   "blend": 0.3,
   "blendMove": 0.6,
+  "c2Mix": 1,
   "climbLift": 1,
   "cmb": {
    "keys": [

@@ -2,6 +2,296 @@
  "snssExtras": 1,
  "files": [
   {
+   "ext": "heic",
+   "id": "xmy8utpu910",
+   "name": "rabbithybridsmall_still 3",
+   "note": "",
+   "path": "extras/rabbithybridsmall-still-3-xmy8utpu910.heic",
+   "size": 88604,
+   "type": "image/heic",
+   "use": ""
+  },
+  {
+   "cut": [
+    0.85,
+    3.95
+   ],
+   "ext": "mov",
+   "id": "xmy8utpu69",
+   "name": "rabbithybridsmall 5",
+   "note": "",
+   "path": "extras/rabbithybridsmall-5-xmy8utpu69.mov",
+   "size": 1518141,
+   "type": "video/quicktime",
+   "use": "montage"
+  },
+  {
+   "cut": [
+    2,
+    5.3
+   ],
+   "ext": "mov",
+   "id": "xmy8utpt28",
+   "name": "Hailuo_Video_In the stadium, Apple Man Jump_495585805050834944",
+   "note": "",
+   "path": "extras/hailuo-video-in-the-stadium-apple-man-jump-495585805050834944-xmy8utpt28.mov",
+   "size": 2547288,
+   "type": "video/quicktime",
+   "use": "montage"
+  },
+  {
+   "cut": [
+    5.45,
+    7.35
+   ],
+   "ext": "mov",
+   "id": "xmy8utpsx7",
+   "name": "grok-video-a7b4603f-8620-4371-880b-182067de7ce6",
+   "note": "",
+   "path": "extras/grok-video-a7b4603f-8620-4371-880b-182067de7ce6-xmy8utpsx7.mov",
+   "size": 3203353,
+   "type": "video/quicktime",
+   "use": "montage"
+  },
+  {
+   "ext": "mov",
+   "id": "xmy8utpst6",
+   "name": "rabbithybridsmall",
+   "note": "",
+   "path": "extras/rabbithybridsmall-xmy8utpst6.mov",
+   "size": 544542,
+   "type": "video/quicktime",
+   "use": "montage"
+  },
+  {
+   "cut": [
+    3.8,
+    7.15
+   ],
+   "ext": "mov",
+   "id": "xmy8utprp5",
+   "name": "Hailuo_Video_T-rex charges and tries to bit_495580396479033349",
+   "note": "",
+   "path": "extras/hailuo-video-t-rex-charges-and-tries-to-bit-495580396479033349-xmy8utprp5.mov",
+   "size": 2514227,
+   "type": "video/quicktime",
+   "use": "montage"
+  },
+  {
+   "cut": [
+    1.05,
+    6
+   ],
+   "ext": "mov",
+   "id": "xmy8utprj4",
+   "name": "kling_20260417_VIDEO_gorilla__I_3053_0",
+   "note": "",
+   "path": "extras/kling-20260417-video-gorilla-i-3053-0-xmy8utprj4.mov",
+   "size": 2663147,
+   "type": "video/quicktime",
+   "use": "montage"
+  },
+  {
+   "ext": "mov",
+   "id": "xmy8utprg3",
+   "name": "rabbithybridsmall 2",
+   "note": "",
+   "path": "extras/rabbithybridsmall-2-xmy8utprg3.mov",
+   "size": 973486,
+   "type": "video/quicktime",
+   "use": "montage"
+  },
+  {
+   "cut": [
+    0,
+    2.45
+   ],
+   "ext": "mov",
+   "id": "xmy8utpqv2",
+   "name": "Hailuo_Video_gorilla tosses the zebra off o_498287683220307977",
+   "note": "",
+   "path": "extras/hailuo-video-gorilla-tosses-the-zebra-off-o-498287683220307977-xmy8utpqv2.mov",
+   "size": 2385800,
+   "type": "video/quicktime",
+   "use": "montage"
+  },
+  {
+   "ext": "heic",
+   "id": "xmy8utpqt1",
+   "name": "rabbithybridsmall_still",
+   "note": "",
+   "path": "extras/rabbithybridsmall-still-xmy8utpqt1.heic",
+   "size": 118522,
+   "type": "image/heic",
+   "use": ""
+  },
+  {
+   "cut": [
+    0.25,
+    3.45
+   ],
+   "ext": "mov",
+   "id": "xmy8utpqp0",
+   "name": "rabbithybridsmall 4",
+   "note": "",
+   "path": "extras/rabbithybridsmall-4-xmy8utpqp0.mov",
+   "size": 2084196,
+   "type": "video/quicktime",
+   "use": "montage"
+  },
+  {
+   "ext": "mov",
+   "id": "xmy8ulbi30",
+   "name": "trim.8AB88749-491C-4D6B-86FD-CEEFD99C0406",
+   "note": "Breaking back stage scene of gorilla and Yakiko just after the tournament betrayal,… taking Trash to Satoshi (to the camera… Satoshi isn’t there).   (Should interrupt the event and force players to watch).     No transcript provided but should be ok… just a shocked reaction from the snss world upon the news and this video smack talk.  Gorilla basically declares he is going to win the tornament and be champ,   Bragging he stole Satoshi’s dreams and his girl.   Then Yakiko takes over in a fast paced rant in Japanese about how Satoshi is a nobody and gorilla is a real man.   Gorilla laughs and puffs on cigar while listening",
+   "path": "extras/trim-8ab88749-491c-4d6b-86fd-ceefd99c0406-xmy8ulbi30.mov",
+   "size": 2124232,
+   "sm": 1,
+   "type": "video/quicktime",
+   "use": ""
+  },
+  {
+   "ext": "heic",
+   "id": "xmy8ujnca0",
+   "name": "rabbithybridsmall_still 2",
+   "note": "Dr bear publicly releases an old photo of his surgical work on Satoko at his underground clinic -    To rant Craig before a match. ",
+   "path": "extras/rabbithybridsmall-still-2-xmy8ujnca0.heic",
+   "size": 104230,
+   "type": "image/heic",
+   "use": ""
+  },
+  {
+   "ext": "heic",
+   "id": "xmy8u9vvh0",
+   "name": "rabbithybridsmall_still",
+   "note": "A pic of a fan from SNSS audience - looking at himself in the mirror in dr bears underground clinic, shocked to see he is a rabbit hybrid.  Dr bear and nurse Vaxxina look on.    Photo captured by paparazzi spy.   Funny enough, Satonosuke does not provide any meaningful punishment.  A “warning” only.  ",
+   "path": "extras/rabbithybridsmall-still-xmy8u9vvh0.heic",
+   "size": 118522,
+   "type": "image/heic",
+   "use": ""
+  },
+  {
+   "ext": "mp4",
+   "id": "xmy8udqe8s",
+   "name": "Demon trouble ",
+   "note": "Short clip of demon man attacking a fan before a match (he has a short temper).  Hopefully the audio can be removed from it.     He gets himself suspended 4 months.    Even if player controlled, it happens anyway - at a random event match during year 3,4 or 5 once.  (Fifty percent chance).   The match never starts.  This breaking news runs instead.   And provides the clip of the attack. ",
+   "path": "extras/demon-trouble-xmy8udqe8s.mp4",
+   "size": 1492426,
+   "sm": 1,
+   "type": "video/mp4",
+   "use": ""
+  },
+  {
+   "ext": "jpg",
+   "id": "xmy8s21gl0",
+   "name": "IMG_1081",
+   "note": "Picture to be used when (if) Craig and Satoko announced marriage.  hopefully can trim off the top and bottom black framing",
+   "path": "extras/img-1081-xmy8s21gl0.jpg",
+   "size": 101162,
+   "type": "image/jpeg",
+   "use": ""
+  },
+  {
+   "ext": "mov",
+   "id": "xmy8rsyq60",
+   "name": "Bbdsmall",
+   "note": "Craig’s song for Satoko after getting a first date.  Actually in video form.  (By: Craig’s Band)\n\nLyrics:\nWhen I woke up \nI stepped out of bed\nI fell through the floor and hit my head\nBut I got back up\nThen I walked out the door \nAnd got attacked by crows\nThey pecked my ears\nAnd they scratched my nose\nBut I got back up\nAt the bus stop I was alone\nA man came and pushed me and took my phone \nBut I got back up\nMost would be upset\nBut I don’t get that way\nI won’t break a sweat\nIt is the best bad day\nLadidadida ooooooh\nI have a date with Satoko\nLadidaleleeeee eeeh\nIt is the best bad day\n\nLater at work I slipped and crashed\nGot covered in coffee and everyone laughed\nBut I got back up\nThen my boss said I’m needed no more\nHe picked me up: tossed me out the door\nBut I got back up\nYes I got back up\nMost would be upset\nBut I don’t get that way\nI won’t break a sweat\nIt is the best bad day\nLadidadida ooooooh\nI have a date with Satoko\nLadidaleleeeee eeeh\nIt is the best bad day\n\nToday is a good day\nNothing else goes my way\nAnd I’m ok\nCuz I have a date. ",
+   "path": "extras/bbdsmall-xmy8rsyq60.mov",
+   "size": 22194414,
+   "sm": 1,
+   "type": "video/quicktime",
+   "use": ""
+  },
+  {
+   "ext": "jpg",
+   "id": "xmy8r51ad0",
+   "name": "IMG_1082",
+   "note": "Photo for Craig and Satoko announced as couple.   hopefully can trim off the top and bottom black framing     (He also releases a song for her- which can be heard if played)   ",
+   "path": "extras/img-1082-xmy8r51ad0.jpg",
+   "size": 100077,
+   "type": "image/jpeg",
+   "use": ""
+  },
+  {
+   "ext": "jpg",
+   "id": "xmy8qq6e30",
+   "name": "IMG_1093",
+   "note": "Pic of Yakiko trying out singing at a concert with a broken arm - to be used upon her second (if) arm injury - not the main story broken arm.  -   Considered a new career but it didn’t work out -  so still waiting to recover.     hopefully can trim off the top and bottom black framing",
+   "path": "extras/img-1093-xmy8qq6e30.jpg",
+   "size": 72495,
+   "type": "image/jpeg",
+   "use": ""
+  },
+  {
+   "ext": "jpg",
+   "id": "xmy8qnji20",
+   "name": "IMG_1083",
+   "note": "Pic of Howard celebrating by dancing at a nightclub after defeating (if) Satonosuke for commissioner role.      hopefully can trim off the top and bottom black framing",
+   "path": "extras/img-1083-xmy8qnji20.jpg",
+   "size": 84996,
+   "type": "image/jpeg",
+   "use": ""
+  },
+  {
+   "ext": "jpg",
+   "id": "xmy8qe01f0",
+   "name": "IMG_1096",
+   "note": "Satomaru’s angry washing machine claiming he has stinky feet since retiring.   Came to SNSS to talk smack about it.   Satomaru comes out of retirement for a one-off match against washing machine - post season 20.  - hopefully can trim off the top and bottom black framing",
+   "path": "extras/img-1096-xmy8qe01f0.jpg",
+   "size": 62380,
+   "type": "image/jpeg",
+   "use": ""
+  },
+  {
+   "cut": [
+    0.6,
+    4
+   ],
+   "ext": "mp4",
+   "id": "xmy8mkiy80",
+   "name": "drbearenter1",
+   "note": "",
+   "path": "extras/drbearenter1-xmy8mkiy80.mp4",
+   "size": 3981162,
+   "sm": 1,
+   "type": "video/mp4",
+   "use": "montage"
+  },
+  {
+   "cut": [
+    1,
+    4.1
+   ],
+   "ext": "mp4",
+   "id": "xmy8mqme7s",
+   "name": "kling_20260321_Image_to_Video_banana_man_5264_0",
+   "note": "",
+   "path": "extras/kling-20260321-image-to-video-banana-man-5264-0-xmy8mqme7s.mp4",
+   "size": 1892741,
+   "sm": 1,
+   "type": "video/mp4",
+   "use": "montage"
+  },
+  {
+   "cut": [
+    1.45,
+    4.75
+   ],
+   "ext": "mp4",
+   "id": "xmy8mhih90",
+   "name": "_users_5ce36f71-bcfb-44a3-ae09-979ff7d06ec6_generated_ecf25230-cabf-4f6f-a0cf-15baf7f810fb_generated_video",
+   "note": "",
+   "path": "extras/users-5ce36f71-bcfb-44a3-ae09-979ff7d06ec6-generated-ecf25230-cabf-4f6f-a0cf-15baf7f810fb-generated-video-xmy8mhih90.mp4",
+   "size": 3233964,
+   "sm": 1,
+   "type": "video/mp4",
+   "use": "montage"
+  },
+  {
+   "cut": [
+    2.2,
+    4.1
+   ],
    "ext": "mov",
    "id": "xmy8id5r75",
    "name": "vdufix1",
@@ -12,6 +302,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    0.85,
+    4.25
+   ],
    "ext": "mp4",
    "id": "xmy8id5r24",
    "name": "vidufix55hb",
@@ -23,6 +317,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    4.6,
+    6.85
+   ],
    "ext": "mp4",
    "id": "xmy8ie8vos",
    "name": "vidufix3hb",
@@ -34,6 +332,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    7.25,
+    8.04
+   ],
    "ext": "mov",
    "id": "xmy8id5qj2",
    "name": "vidufix2",
@@ -45,6 +347,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    4.55,
+    6.55
+   ],
    "ext": "mp4",
    "id": "xmy8iemels",
    "name": "vidufix4hb",
@@ -56,6 +362,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    4.95,
+    6.25
+   ],
    "ext": "mov",
    "id": "xmy8id5ps0",
    "name": "vidufix55",
@@ -67,6 +377,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    4.35,
+    7.75
+   ],
    "ext": "mp4",
    "id": "xmy8ic54b1",
    "name": "grok-video-2e49e1fe-bcc4-4dfd-a633-10710c3ef6ad-2",
@@ -78,6 +392,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    8.55,
+    10.04
+   ],
    "ext": "mp4",
    "id": "xmy8ic53x0",
    "name": "grok-video-2e49e1fe-bcc4-4dfd-a633-10710c3ef6ad",
@@ -89,6 +407,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    0.95,
+    4.35
+   ],
    "ext": "mp4",
    "id": "xmy8ifpfks",
    "name": "grandentrance",
@@ -100,6 +422,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    8,
+    10.69
+   ],
    "ext": "mp4",
    "id": "xmy8ifxups",
    "name": "farmerenterbad",
@@ -111,6 +437,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    0,
+    1.75
+   ],
    "ext": "mp4",
    "id": "xmy8iad490",
    "name": "grok-video-f0c59aed-4ad5-4b6e-add2-7a83f8b044b2",
@@ -122,6 +452,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    7.8,
+    11.15
+   ],
    "ext": "mp4",
    "id": "xmy8i0srn4",
    "name": "grok-video-0a6167a1-53f1-4d2a-a735-af89e2d96fb6 copy",
@@ -133,6 +467,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    4.75,
+    7.6
+   ],
    "ext": "mp4",
    "id": "xmy8i0src3",
    "name": "grok-video-4de4a2f4-5778-4e21-9c7d-cf24c6862624",
@@ -144,6 +482,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    4.7,
+    6.8
+   ],
    "ext": "mp4",
    "id": "xmy8i0sr82",
    "name": "grok-video-127f820d-a728-4606-a2da-9bad68c772a6",
@@ -155,6 +497,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    2.55,
+    5.88
+   ],
    "ext": "mp4",
    "id": "xmy8i0sr41",
    "name": "bigswingonvh2",
@@ -165,6 +511,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    1.7,
+    3.95
+   ],
    "ext": "mp4",
    "id": "xmy8ih5kys",
    "name": "zeusronny2",
@@ -176,6 +526,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    1.4,
+    4.85
+   ],
    "ext": "mp4",
    "id": "xmy8i01an1",
    "name": "Zebra_DDT_Stadium_Shock",
@@ -187,6 +541,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    3.15,
+    6.4
+   ],
    "ext": "mp4",
    "id": "xmy8ihmnms",
    "name": "kling_20260321_Image_to_Video_the_man_is_5539_0",
@@ -198,6 +556,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    6.9,
+    10.71
+   ],
    "ext": "mp4",
    "id": "xmy8ihuz9s",
    "name": "kling_20260417_Image_to_Video_bald_man_p_2685_0",
@@ -209,6 +571,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    3.9,
+    4.8
+   ],
    "ext": "mp4",
    "id": "xmy8ii0zxs",
    "name": "kling_20260417_VIDEO_on_the_pla_2859_0",
@@ -227,9 +593,13 @@
    "path": "extras/stmrvsfrigid-xmy8hyv392.jpg",
    "size": 350829,
    "type": "image/jpeg",
-   "use": "montage"
+   "use": ""
   },
   {
+   "cut": [
+    5.3,
+    8.7
+   ],
    "ext": "mp4",
    "id": "xmy8ii7res",
    "name": "kling_20260417_VIDEO_oo_the_pla_2818_0",
@@ -241,6 +611,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    0.55,
+    4
+   ],
    "ext": "mp4",
    "id": "xmy8iieibs",
    "name": "kling_20260417_VIDEO_Element1_E_2640_0",
@@ -252,6 +626,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    2.9,
+    6.1
+   ],
    "ext": "mp4",
    "id": "xmy8iil9is",
    "name": "kling_20260417_VIDEO_on_the_pla_4120_0",
@@ -263,6 +641,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    3.4,
+    6.85
+   ],
    "ext": "mp4",
    "id": "xmy8iis2fs",
    "name": "kling_20260417_VIDEO_on_the_pla_4161_0",
@@ -274,6 +656,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    1.55,
+    8.2
+   ],
    "ext": "mp4",
    "id": "xmy8hxv5x0",
    "name": "PixVerse_V5.5_Image_Text_360P_the_gorilla_look-2",
@@ -284,6 +670,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    2.15,
+    7.85
+   ],
    "ext": "mp4",
    "id": "xmy8iiyr4s",
    "name": "Hailuo_Video_the 2 men battle on the stage_498532440051822601",
@@ -295,6 +685,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    1.85,
+    7.65
+   ],
    "ext": "mp4",
    "id": "xmy8hwyak4",
    "name": "Hailuo_Video_Atop the platform stage, Demon_495588974069768196",
@@ -306,6 +700,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    3.1,
+    5.85
+   ],
    "ext": "mp4",
    "id": "xmy8ijc1ws",
    "name": "Hailuo_Video_Apple Man celebrating by flexi_495582624719749125",
@@ -317,6 +715,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    2.55,
+    5.45
+   ],
    "ext": "mp4",
    "id": "xmy8ijip5s",
    "name": "Hailuo_Video_Atop the platform stage, Demon_495587759286054921",
@@ -328,6 +730,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    5.05,
+    7.6
+   ],
    "ext": "mp4",
    "id": "xmy8ijpcjs",
    "name": "Hailuo_Video_the 2 men stand on the platfor_498275140703641606",
@@ -339,6 +745,10 @@
    "use": "montage"
   },
   {
+   "cut": [
+    3.95,
+    7.35
+   ],
    "ext": "mp4",
    "id": "xmy8ijw1as",
    "name": "Hailuo_Video_The Armored wrestler sees a ha_496809110982496264",
@@ -347,13 +757,13 @@
    "size": 3127214,
    "sm": 1,
    "type": "video/mp4",
-   "use": "montage"
+   "use": ""
   },
   {
    "ext": "jpg",
    "id": "xmy8ijw2fs",
    "name": "bigger platform",
-   "note": "",
+   "note": "Just a pic of the ring in the stadium/realistic version: just in case",
    "path": "extras/bigger-platform-xmy8ijw2fs.jpg",
    "size": 252305,
    "sm": 1,
@@ -364,7 +774,7 @@
    "ext": "jpg",
    "id": "xmy8ijw2ts",
    "name": "the curtain",
-   "note": "",
+   "note": "Just a pic of the curtain/aisle in the stadium/realistic version: just in case",
    "path": "extras/the-curtain-xmy8ijw2ts.jpg",
    "size": 173491,
    "sm": 1,
@@ -386,7 +796,7 @@
    "ext": "jpg",
    "id": "xmy8ijw4ks",
    "name": "IMG_7015",
-   "note": "Pre fight - face off promo - backdrop",
+   "note": "backdrop with SNSS logo,.. can be used to show Tom’s 3d model holding a mic to a 3d model of a fighter  in a backstage interview.  Decorative canvas background for still shots of those interviews. ",
    "path": "extras/img-7015-xmy8ijw4ks.jpg",
    "size": 291609,
    "sm": 1,
@@ -397,7 +807,7 @@
    "ext": "png",
    "id": "xmy80q6gj0",
    "name": "snssperfect",
-   "note": "",
+   "note": "SNSS ring logo with trident penetrating the center of ring.  Remove checkered background.  Good for scene change flashes.  ",
    "path": "extras/snssperfect-xmy80q6gj0.png",
    "size": 1028362,
    "type": "image/png",
