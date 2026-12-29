@@ -2,6 +2,27 @@
  "snssExtras": 1,
  "files": [
   {
+   "ext": "mp4",
+   "id": "xmy8y8n1e0",
+   "name": "rabbithybridsmall (compressed by happyscribe.com)",
+   "note": "A music video of dr bear featuring nurse Vaxxina bragging about making rabbit hybrids in a dark trance techno song.   To be publicly released as a hype video before any super event where he is scheduled to have a title match.   “To my opponent,… I want you to know what I’m about.”    If he ends up in title match during first super event we can skip it- save for later - because it is meant to be a pre show thing..   but if he is scheduled to battle someone for number one 1 contender for a same night title fight, that could also trigger the hype video.   Since he is technically going for the title that night.  ",
+   "path": "extras/rabbithybridsmall-compressed-by-happyscribe-com-xmy8y8n1e0.mp4",
+   "size": 15536030,
+   "sm": 1,
+   "type": "video/mp4",
+   "use": ""
+  },
+  {
+   "ext": "heic",
+   "id": "xmy8xzxbj0",
+   "name": "rabbithybridsmall_still 3",
+   "note": "This is actually part one of the kidnapped fan.   This is  dr bear performing the rabbit hybridization surgery while  vaxxina smiles and dances in the background watching.     To be released along side the “results reveal mirror shock”  pic simultaneously.  This was taken by the same paparazzi.    I just forgot to add this one along with it.  ",
+   "path": "extras/rabbithybridsmall-still-3-xmy8xzxbj0.heic",
+   "size": 88604,
+   "type": "image/heic",
+   "use": ""
+  },
+  {
    "ext": "jpg",
    "id": "xmy8xbihfs",
    "name": "rabbithybridsmall_still 3",
@@ -37,6 +58,7 @@
    "note": "",
    "path": "extras/hailuo-video-in-the-stadium-apple-man-jump-495585805050834944-xmy8utpt28.mov",
    "size": 2547288,
+   "sm": 1,
    "type": "video/quicktime",
    "use": "montage"
   },
@@ -51,6 +73,7 @@
    "note": "",
    "path": "extras/grok-video-a7b4603f-8620-4371-880b-182067de7ce6-xmy8utpsx7.mov",
    "size": 3203353,
+   "sm": 1,
    "type": "video/quicktime",
    "use": "montage"
   },
@@ -75,6 +98,7 @@
    "note": "",
    "path": "extras/hailuo-video-t-rex-charges-and-tries-to-bit-495580396479033349-xmy8utprp5.mov",
    "size": 2514227,
+   "sm": 1,
    "type": "video/quicktime",
    "use": "montage"
   },
@@ -89,6 +113,7 @@
    "note": "",
    "path": "extras/kling-20260417-video-gorilla-i-3053-0-xmy8utprj4.mov",
    "size": 2663147,
+   "sm": 1,
    "type": "video/quicktime",
    "use": "montage"
   },
@@ -113,6 +138,7 @@
    "note": "",
    "path": "extras/hailuo-video-gorilla-tosses-the-zebra-off-o-498287683220307977-xmy8utpqv2.mov",
    "size": 2385800,
+   "sm": 1,
    "type": "video/quicktime",
    "use": "montage"
   },
@@ -138,6 +164,7 @@
    "note": "",
    "path": "extras/rabbithybridsmall-4-xmy8utpqp0.mov",
    "size": 2084196,
+   "sm": 1,
    "type": "video/quicktime",
    "use": "montage"
   },

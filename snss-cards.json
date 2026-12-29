@@ -1788,7 +1788,8 @@
    "fid": "fmy4n5rje1rn",
    "gender": "m",
    "auto": 1,
-   "fut": 1
+   "fut": 1,
+   "dv1": 1
   },
   {
    "id": "cxfmy4n5rpd72b",
@@ -1812,7 +1813,8 @@
    "fid": "fmy4n5rpd72b",
    "gender": "m",
    "auto": 1,
-   "fut": 1
+   "fut": 1,
+   "dv1": 1
   },
   {
    "id": "cxfmy4n5rv41f",
@@ -1836,7 +1838,8 @@
    "fid": "fmy4n5rv41f",
    "gender": "m",
    "auto": 1,
-   "fut": 1
+   "fut": 1,
+   "dv1": 1
   },
   {
    "id": "cxfmy4n5rwz3pj",
@@ -1860,7 +1863,8 @@
    "fid": "fmy4n5rwz3pj",
    "gender": "f",
    "auto": 1,
-   "fut": 1
+   "fut": 1,
+   "dv1": 1
   }
  ]
 }
