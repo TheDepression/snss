@@ -1147,7 +1147,7 @@
     "special7": "gen_back",
     "special8": "gen_press",
     "cheap": "gen_ear",
-    "finisher": "gen_suplex"
+    "finisher": "gen_press"
    },
    "cmb": {
     "m": "own",
@@ -1553,7 +1553,7 @@
     "special7": "gen_buster",
     "special8": "gen_ankle",
     "cheap": "gen_toe",
-    "finisher": "gen_scis"
+    "finisher": "gen_drag"
    },
    "cmb": {
     "m": "own",
@@ -2684,7 +2684,7 @@
     "special7": "gen_buster",
     "special8": "gen_suplex",
     "cheap": "gen_ear",
-    "finisher": "gen_back"
+    "finisher": "gen_belly"
    },
    "cmb": {
     "m": "own",
@@ -3471,7 +3471,7 @@
     "special7": "gen_crab",
     "special8": "gen_buster",
     "cheap": "gen_eye",
-    "finisher": "gen_drag"
+    "finisher": "gen_slam"
    },
    "cmb": {
     "m": "own",
@@ -3548,7 +3548,7 @@
     "special6": "cmxsyp1bpnzd",
     "special7": "gen_back",
     "special8": "gen_sweep",
-    "finisher": "gen_belly"
+    "finisher": "gen_bomb"
    },
    "ann": {
     "n": "snmy7mvbys59",
@@ -4767,7 +4767,7 @@
     "special7": "gen_back",
     "special8": "gen_belly",
     "cheap": "gen_ear",
-    "finisher": "gen_bomb"
+    "finisher": "gen_belly"
    },
    "cmb": {
     "m": "own",

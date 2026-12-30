@@ -23,6 +23,7 @@
   "entAnim": 1,
   "entSpd": 1,
   "entr": true,
+  "fn6": 1,
   "getMash": 1,
   "getup": 1.2,
   "gpMix": 1,
@@ -50,7 +51,8 @@
   "tips": false,
   "tough": 1,
   "walk": 0.75,
-  "x5Mix": 1
+  "x5Mix": 1,
+  "x6Mix": 1
  },
  "master": 1,
  "match": {
