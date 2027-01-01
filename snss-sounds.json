@@ -166,7 +166,7 @@
   },
   {
    "id": "snmxvs02d415",
-   "name": "Crowd - let’s go apple",
+   "name": "Female grunting sound",
    "path": "sounds/crowd-let-s-go-apple-d415.mp3",
    "a": 0,
    "b": 0,
@@ -2903,7 +2903,7 @@
    "id": "snmycs2ola0",
    "name": "Chant for dr bear",
    "path": "sounds/chant-for-dr-bear-ola0.mp3",
-   "a": 0,
+   "a": 1.5400354609929077,
    "b": 0,
    "vol": 1,
    "ev": [],
@@ -3003,8 +3003,8 @@
    "id": "snmycs2olk10",
    "name": "Chant for Satomaru ",
    "path": "sounds/chant-for-satomaru-lk10.mp3",
-   "a": 0,
-   "b": 0,
+   "a": 1.2922695035460994,
+   "b": 3.6387588652482266,
    "vol": 1,
    "ev": [],
    "who": null
