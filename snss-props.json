@@ -428,6 +428,31 @@
    "size": 172,
    "src": "Meshy_AI_Hospital_Bed_20261206_texture.glb",
    "timing": {}
+  },
+  {
+   "grip": {
+    "rx": 90,
+    "ry": 0,
+    "rz": 0,
+    "x": -0.08,
+    "y": -0.02,
+    "z": 0
+   },
+   "hand": "R",
+   "holder": "",
+   "id": "prmycsgn6c0",
+   "key": "prop:pmycsgre4t",
+   "kind": "item",
+   "name": "Sd",
+   "path": "props/sd-pmycsgre4t.snprop",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "size": 120,
+   "src": "Meshy_AI_Sd_20261128_texture.glb",
+   "timing": {}
   }
  ],
  "files": [
