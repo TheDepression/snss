@@ -378,6 +378,56 @@
    "size": 120,
    "src": "Meshy_AI_Brass_Knuckles_20261205_texture.glb",
    "timing": {}
+  },
+  {
+   "grip": {
+    "rx": 90,
+    "ry": 0,
+    "rz": 0,
+    "x": -0.08,
+    "y": -0.02,
+    "z": 0
+   },
+   "hand": "R",
+   "holder": "",
+   "id": "prmycrah4x0",
+   "key": "prop:pmycrah4w0",
+   "kind": "item",
+   "name": "Cherry Blossom Tree 10k Poly",
+   "path": "props/cherry-blossom-tree-10k-poly-pmycrah4w0.snprop",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "size": 120,
+   "src": "Meshy_AI_Cherry_Blossom_Tree_10k_Poly_20270101_texture_remesh_tri.glb",
+   "timing": {}
+  },
+  {
+   "grip": {
+    "rx": 75,
+    "ry": 10,
+    "rz": 80,
+    "x": -0.08,
+    "y": 0.025,
+    "z": -0.265
+   },
+   "hand": "W",
+   "holder": "fmxt33fjy43t",
+   "id": "prmycrahb81",
+   "key": "prop:pmycrku1co",
+   "kind": "item",
+   "name": "Hospital Bed",
+   "path": "props/hospital-bed-pmycrku1co.snprop",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "size": 172,
+   "src": "Meshy_AI_Hospital_Bed_20261206_texture.glb",
+   "timing": {}
   }
  ],
  "files": [

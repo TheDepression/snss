@@ -2898,6 +2898,176 @@
    "vol": 1.44,
    "ev": [],
    "who": null
+  },
+  {
+   "id": "snmycs2ola0",
+   "name": "Chant for dr bear",
+   "path": "sounds/chant-for-dr-bear-ola0.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmycs2olc1",
+   "name": "Clank_machine_walkin_#1-1798736156385",
+   "path": "sounds/clank-machine-walkin-1-1798736156385-olc1.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmycs2old2",
+   "name": "Zombie_growl_man_#3-1798736221924",
+   "path": "sounds/zombie-growl-man-3-1798736221924-old2.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmycs2ole3",
+   "name": "Zombie_growl_woman_#1-1798736254177",
+   "path": "sounds/zombie-growl-woman-1-1798736254177-ole3.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmycs2olf4",
+   "name": "Zombie_growl_man_#2-1798736221924",
+   "path": "sounds/zombie-growl-man-2-1798736221924-olf4.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmycs2olg5",
+   "name": "Aggressive_Animal_bi_#4-1798735926582",
+   "path": "sounds/aggressive-animal-bi-4-1798735926582-olg5.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmycs2olh6",
+   "name": "Grapple",
+   "path": "sounds/grapple-olh6.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmycs2olh7",
+   "name": "Zombie_growl_woman_#2-1798736254178",
+   "path": "sounds/zombie-growl-woman-2-1798736254178-olh7.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmycs2oli8",
+   "name": "Washing_machine_fast_#1-1798736118952",
+   "path": "sounds/washing-machine-fast-1-1798736118952-oli8.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmycs2olj9",
+   "name": "Grunting_and_struggl_#2-1798734813483",
+   "path": "sounds/grunting-and-struggl-2-1798734813483-olj9.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmycs2olk10",
+   "name": "Chant for Satomaru ",
+   "path": "sounds/chant-for-satomaru-lk10.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmycs2olk11",
+   "name": "Zombie_growl_man_#4-1798736221924",
+   "path": "sounds/zombie-growl-man-4-1798736221924-lk11.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmycs2oll12",
+   "name": "Zombie_growl_man_#1-1798736221923",
+   "path": "sounds/zombie-growl-man-1-1798736221923-ll12.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmycs2olm13",
+   "name": "Washing_machine_Spin_#2-1798736011894",
+   "path": "sounds/washing-machine-spin-2-1798736011894-lm13.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmycs2olm14",
+   "name": "Grunting_and_struggl_#1-1798734813483",
+   "path": "sounds/grunting-and-struggl-1-1798734813483-lm14.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmycs2oln15",
+   "name": "Puff_of_powder_throw_#2-1798735835897",
+   "path": "sounds/puff-of-powder-throw-2-1798735835897-ln15.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
+  },
+  {
+   "id": "snmycs2oln16",
+   "name": "Grunting_and_struggl_#3-1798734813484",
+   "path": "sounds/grunting-and-struggl-3-1798734813484-ln16.mp3",
+   "a": 0,
+   "b": 0,
+   "vol": 1,
+   "ev": [],
+   "who": null
   }
  ],
  "moves": {}
