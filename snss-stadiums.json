@@ -128,6 +128,36 @@
       "copies": 1,
       "gap": 1,
       "lift": 1.08
+     },
+     {
+      "prop": "prmycrah4x0",
+      "ang": -124.05,
+      "dist": 7.763,
+      "size": 5.96,
+      "turn": 108.2,
+      "copies": 1,
+      "gap": 1,
+      "lift": 0
+     },
+     {
+      "prop": "prmycrah4x0",
+      "ang": 123.9,
+      "dist": 8.146,
+      "size": 6.28,
+      "turn": -108.4,
+      "copies": 1,
+      "gap": 1,
+      "lift": 0
+     },
+     {
+      "prop": "prmycrah4x0",
+      "ang": -22.44,
+      "dist": 13.365,
+      "size": 4.83,
+      "turn": 12.4,
+      "copies": 1,
+      "gap": 1,
+      "lift": 0
      }
     ],
     "ann": [

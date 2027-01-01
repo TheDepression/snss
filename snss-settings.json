@@ -57,8 +57,8 @@
  "master": 1,
  "match": {
   "cpu": "7.5",
-  "falls": "3",
-  "type": "normal"
+  "falls": "1",
+  "type": "cliff"
  },
  "music": {
   "mode": "theme",
@@ -69,8 +69,8 @@
  "stage": {
   "bg": "#0b0c10",
   "bgOp": 1,
-  "cx": 479,
-  "cy": 381,
+  "cx": 1285,
+  "cy": 353,
   "dia": 8.22,
   "diaZ": 14.14,
   "edge": 0.95,
